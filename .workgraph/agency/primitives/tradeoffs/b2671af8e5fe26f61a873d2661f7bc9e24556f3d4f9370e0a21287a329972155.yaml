@@ -1,0 +1,23 @@
+id: b2671af8e5fe26f61a873d2661f7bc9e24556f3d4f9370e0a21287a329972155
+name: end-user-verification-as-completion-gate
+description: 'When forced to choose between declaring an update complete quickly and verifying the end-user procedure end-to-end: verify the end-user procedure before declaring the update complete'
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:08.280297Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  parent_ids: ''
+  agency_csv_row_idx: '325'
+  scope: task
+  agency_quality: '100'
+  domain_specificity: '0'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  domain_raw: ''

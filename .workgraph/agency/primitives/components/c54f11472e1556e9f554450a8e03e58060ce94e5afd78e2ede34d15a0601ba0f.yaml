@@ -1,0 +1,32 @@
+id: c54f11472e1556e9f554450a8e03e58060ce94e5afd78e2ede34d15a0601ba0f
+name: report-group-outputs-at-consistent-detail
+description: Report all group or participant outputs at the same level of detail; do not elevate one group's output into a named finding
+domain_specificity: 25
+domain:
+- writing
+- management
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline Report all group or participant outputs at the same level of detail; do not elevate one group's output into a named finding
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:07.130899Z
+access_control:
+  owner: bundled-starter
+  policy: open
+domain_tags:
+- writing
+- management
+metadata:
+  domain_specificity: '25'
+  agency_quality: '100'
+  parent_ids: ''
+  domain_raw: writing,management
+  scope: task
+  agency_csv_row_idx: '115'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001

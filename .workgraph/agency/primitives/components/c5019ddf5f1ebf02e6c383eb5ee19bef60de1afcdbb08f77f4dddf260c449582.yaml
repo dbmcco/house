@@ -1,0 +1,25 @@
+id: c5019ddf5f1ebf02e6c383eb5ee19bef60de1afcdbb08f77f4dddf260c449582
+name: audit-existing-infrastructure-before-composing
+description: Inventory available tools, APIs, caches, and data pipelines before designing how an agent will execute a task
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline Inventory available tools, APIs, caches, and data pipelines before designing how an agent will execute a task
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:08.695732Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  parent_ids: ''
+  agency_quality: '100'
+  domain_raw: ''
+  agency_csv_row_idx: '403'
+  scope: task
+  domain_specificity: '0'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001

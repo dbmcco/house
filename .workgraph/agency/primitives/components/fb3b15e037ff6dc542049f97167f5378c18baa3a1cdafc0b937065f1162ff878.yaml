@@ -1,0 +1,25 @@
+id: fb3b15e037ff6dc542049f97167f5378c18baa3a1cdafc0b937065f1162ff878
+name: state-reversibility-for-each-choice
+description: State whether each choice is reversible and how to reverse it
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline State whether each choice is reversible and how to reverse it
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:08.329763Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  domain_specificity: '0'
+  parent_ids: ''
+  domain_raw: ''
+  agency_csv_row_idx: '335'
+  scope: task
+  agency_quality: '100'

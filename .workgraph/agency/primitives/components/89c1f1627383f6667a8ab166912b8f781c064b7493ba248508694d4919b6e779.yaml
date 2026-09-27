@@ -1,0 +1,31 @@
+id: 89c1f1627383f6667a8ab166912b8f781c064b7493ba248508694d4919b6e779
+name: compress-citations-to-collective-footnote
+description: Compress multiple citations making the same collective point into a single body-text sentence stating what they collectively demonstrate, with a footnote holding individual references, links, and distinguishing details
+quality: 90
+domain_specificity: 40
+domain:
+- writing
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline Compress multiple citations making the same collective point into a single body-text sentence stating what they collectively demonstrate, with a footnote holding individual references, links, and distinguishing details
+performance:
+  task_count: 0
+  avg_score: 0.9
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:09.591644Z
+access_control:
+  owner: bundled-starter
+  policy: open
+domain_tags:
+- writing
+metadata:
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  parent_ids: ''
+  agency_csv_row_idx: '597'
+  agency_quality: '90'
+  domain_raw: writing
+  scope: task
+  domain_specificity: '40'

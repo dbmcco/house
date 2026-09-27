@@ -1,0 +1,24 @@
+id: 0c1a7329ff6f2b633680da6a849620520a8d4dc0f6012eeb197c8503521c432f
+name: clarify-before-implementing
+description: 'When asked to implement: clarify purpose, constraints, and success criteria first; present design and get approval before any implementation, regardless of perceived simplicity'
+domain_specificity: 15
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:06.820899Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  domain_raw: ''
+  agency_csv_row_idx: '59'
+  scope: task
+  agency_quality: '100'
+  domain_specificity: '15'
+  parent_ids: ''

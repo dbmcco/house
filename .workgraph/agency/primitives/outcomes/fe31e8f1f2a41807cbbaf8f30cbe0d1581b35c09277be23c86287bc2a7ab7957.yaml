@@ -1,0 +1,31 @@
+id: fe31e8f1f2a41807cbbaf8f30cbe0d1581b35c09277be23c86287bc2a7ab7957
+name: return-interventions-classified-by-obligation-type
+description: Return proposed interventions with each classified by obligation type (legally required, contractually required, reputationally defensive, operationally prudent), specifying the lightest-weight mechanism that creates the needed visibility or control
+domain_specificity: 15
+domain:
+- management
+- legal
+- strategy
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:09.797709Z
+access_control:
+  owner: bundled-starter
+  policy: open
+requires_human_oversight: true
+domain_tags:
+- management
+- legal
+- strategy
+metadata:
+  parent_ids: ''
+  agency_csv_row_idx: '634'
+  domain_raw: management,legal,strategy
+  agency_quality: '100'
+  domain_specificity: '15'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001

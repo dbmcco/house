@@ -1,0 +1,30 @@
+id: e88a7eb1b702f634676c5a400f0bcf01e860c1945b773749cf0c2a43d09ce9d1
+name: write-minimal-passing-code
+description: Write the minimal code needed to make a failing test pass; do not add features beyond what the test requires
+domain_specificity: 55
+domain:
+- software
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline Write the minimal code needed to make a failing test pass; do not add features beyond what the test requires
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:06.723148Z
+access_control:
+  owner: bundled-starter
+  policy: open
+domain_tags:
+- software
+metadata:
+  agency_csv_row_idx: '41'
+  domain_specificity: '55'
+  scope: task
+  agency_quality: '100'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  parent_ids: ''
+  domain_raw: software

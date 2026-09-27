@@ -1,0 +1,25 @@
+id: f9b11a6bc79c86b33ab775820094490766111d6dde220c4d1665f39ad81f2622
+name: design-selection-ranker-for-screened-pool
+description: Design a separate ranking instrument to discriminate within the pool that passed the screening gate
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline Design a separate ranking instrument to discriminate within the pool that passed the screening gate
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:08.913761Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  domain_specificity: '0'
+  domain_raw: ''
+  scope: task
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  parent_ids: ''
+  agency_csv_row_idx: '443'
+  agency_quality: '100'

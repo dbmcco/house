@@ -1,0 +1,32 @@
+id: 118319cb1c9650cd3f6bbc3afef6dcd32c43c4bc117eeff1e1a78f550e76d879
+name: sequence-sharpening-before-disagreement-before-mapping
+description: 'When designing a workshop that refines criteria, surfaces disagreements, and produces strategic mapping: sharpen criteria first (stress-test, back-test), then surface disagreements on sharpened criteria, then map strategically using tested criteria. Running any phase before its predecessor wastes effort on unrefined inputs.'
+domain_specificity: 40
+domain:
+- strategy
+- consulting
+- management
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:08.036176Z
+access_control:
+  owner: bundled-starter
+  policy: open
+domain_tags:
+- strategy
+- consulting
+- management
+metadata:
+  scope: task
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  domain_specificity: '40'
+  domain_raw: strategy,consulting,management
+  agency_quality: '100'
+  agency_csv_row_idx: '280'
+  parent_ids: ''

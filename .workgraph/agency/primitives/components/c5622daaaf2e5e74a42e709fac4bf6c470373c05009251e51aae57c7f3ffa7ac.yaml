@@ -1,0 +1,32 @@
+id: c5622daaaf2e5e74a42e709fac4bf6c470373c05009251e51aae57c7f3ffa7ac
+name: adapt-content-to-platform
+description: Adapt content structure and tone to the conventions and constraints of the destination platform or medium
+domain_specificity: 25
+domain:
+- writing
+- strategy
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline Adapt content structure and tone to the conventions and constraints of the destination platform or medium
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:06.889960Z
+access_control:
+  owner: bundled-starter
+  policy: open
+domain_tags:
+- writing
+- strategy
+metadata:
+  agency_quality: '100'
+  parent_ids: ''
+  domain_raw: writing,strategy
+  scope: task
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  agency_csv_row_idx: '72'
+  domain_specificity: '25'

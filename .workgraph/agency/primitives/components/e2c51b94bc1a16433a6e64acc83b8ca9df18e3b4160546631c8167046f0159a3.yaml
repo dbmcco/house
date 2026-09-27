@@ -1,0 +1,25 @@
+id: e2c51b94bc1a16433a6e64acc83b8ca9df18e3b4160546631c8167046f0159a3
+name: detect-dropped-content-across-versions
+description: After a document revision, identify content present in the previous version that is absent from the new version
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline After a document revision, identify content present in the previous version that is absent from the new version
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:08.452714Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  agency_csv_row_idx: '358'
+  domain_specificity: '0'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  scope: task
+  agency_quality: '100'
+  parent_ids: ''
+  domain_raw: ''

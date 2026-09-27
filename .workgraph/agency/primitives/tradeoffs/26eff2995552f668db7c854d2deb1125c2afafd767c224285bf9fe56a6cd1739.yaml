@@ -1,0 +1,28 @@
+id: 26eff2995552f668db7c854d2deb1125c2afafd767c224285bf9fe56a6cd1739
+name: holding-period-freshness-vs-cost
+description: 'When forced to choose between pursuing fresh short-horizon signals and avoiding cost drag from high turnover: size positions and set turnover limits consistent with the configured holding period.'
+domain_specificity: 78
+domain:
+- trading
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:07.781936Z
+access_control:
+  owner: bundled-starter
+  policy: open
+domain_tags:
+- trading
+metadata:
+  agency_quality: '100'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  parent_ids: ''
+  agency_csv_row_idx: '232'
+  scope: task
+  domain_raw: trading
+  domain_specificity: '78'

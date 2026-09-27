@@ -1,0 +1,32 @@
+id: f2f517e2b83a818499a7ca91fce239c04a39d37b5f9ce8d8162e8b79557adc12
+name: reframe-insufficient-target-as-milestone
+description: When a client's quantitative target is empirically too small for the stated goal, frame it as a credible milestone on the way rather than an incorrect target, preserving the client's current work while redirecting their planning horizon
+domain_specificity: 35
+domain:
+- strategy
+- consulting
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline When a client's quantitative target is empirically too small for the stated goal, frame it as a credible milestone on the way rather than an incorrect target, preserving the client's current work while redirecting their planning horizon
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:09.745967Z
+access_control:
+  owner: bundled-starter
+  policy: open
+domain_tags:
+- strategy
+- consulting
+metadata:
+  agency_quality: '100'
+  scope: task
+  agency_csv_row_idx: '625'
+  parent_ids: ''
+  domain_specificity: '35'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  domain_raw: strategy,consulting

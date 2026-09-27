@@ -1,0 +1,24 @@
+id: 8dbecbb27b6a941c6ac24124fa949900ba4259fe676698582398a43fdaafbda1
+name: gate-format-full-block-for-approval
+description: Present approval tasks as the full text block the user will be committing to. Summaries of what will be written hide details the user would catch in the actual text.
+quality: 80
+scope: meta
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 0.8
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:09.161704Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  parent_ids: ''
+  domain_raw: ''
+  agency_csv_row_idx: '508'
+  agency_quality: '80'
+  scope: meta
+  domain_specificity: '0'

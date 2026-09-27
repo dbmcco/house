@@ -1,0 +1,21 @@
+id: c594a42767ac5c16887887aaf1b0aa2cff0c86e9b5a91e9c59ba1db473d5d165
+name: output-format-matches-consumer-type
+description: 'When the task consumer is a human decision-maker: produce markdown with tables and headers. When the consumer is a machine or data pipeline: produce structured JSON. Never default to JSON for human-facing deliverables'
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:09.809120Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  agency_csv_row_idx: '636'
+  parent_ids: ''
+  domain_specificity: '0'
+  domain_raw: ''
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  agency_quality: '100'

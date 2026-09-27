@@ -1,0 +1,54 @@
+id: 12736189122d51c404fac9026fe806ba0535a3cee209bc9b978eb40090f13ea6
+name: Calibrated evaluation grade
+description: A calibrated grade (0.0–1.0) for the actor-agent's task performance, with dimension scores, rationale sufficient for meta-evaluation, and a flag if the task rubric was underspecified.
+domain_specificity: 10
+domain:
+- general
+scope: meta:evaluator
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+success_criteria:
+- Grade is calibrated and accurate
+- Dimension scores provided
+- Rationale sufficient for meta-evaluation
+performance:
+  task_count: 6
+  avg_score: 1.0
+  evaluations:
+  - score: 1.0
+    task_id: .evaluate-aeac-root
+    timestamp: 2026-06-21T22:19:24.345007+00:00
+    context_id: 5f5f9e1ac73378e8fc64f7603d5ad052f5e6e30285efe8415814579e618bd37d
+  - score: 1.0
+    task_id: .evaluate-aeac-root
+    timestamp: 2026-06-21T22:19:24.490966+00:00
+    context_id: 5f5f9e1ac73378e8fc64f7603d5ad052f5e6e30285efe8415814579e618bd37d
+  - score: 1.0
+    task_id: .evaluate-aeac-00-registry-preflight
+    timestamp: 2026-06-21T22:24:27.621230+00:00
+    context_id: 5f5f9e1ac73378e8fc64f7603d5ad052f5e6e30285efe8415814579e618bd37d
+  - score: 1.0
+    task_id: .evaluate-aeac-00-registry-preflight
+    timestamp: 2026-06-21T22:24:27.761953+00:00
+    context_id: 5f5f9e1ac73378e8fc64f7603d5ad052f5e6e30285efe8415814579e618bd37d
+  - score: 1.0
+    task_id: .evaluate-aeac-01-enphase-upstream-audit
+    timestamp: 2026-06-21T22:32:32.403275+00:00
+    context_id: 5f5f9e1ac73378e8fc64f7603d5ad052f5e6e30285efe8415814579e618bd37d
+  - score: 1.0
+    task_id: .evaluate-aeac-01-enphase-upstream-audit
+    timestamp: 2026-06-21T22:32:32.542257+00:00
+    context_id: 5f5f9e1ac73378e8fc64f7603d5ad052f5e6e30285efe8415814579e618bd37d
+lineage:
+  generation: 0
+  created_by: human
+  created_at: 2026-06-21T22:07:06.047189Z
+access_control:
+  owner: local
+  policy: open
+requires_human_oversight: true
+domain_tags:
+- general
+metadata:
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  scope: meta:evaluator
+  domain_specificity: '10'

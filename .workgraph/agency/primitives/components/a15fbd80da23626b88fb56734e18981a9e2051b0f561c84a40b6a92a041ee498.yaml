@@ -1,0 +1,25 @@
+id: a15fbd80da23626b88fb56734e18981a9e2051b0f561c84a40b6a92a041ee498
+name: preserve-agent-identity-across-sessions
+description: When a task is part of an ongoing project or recurring workflow, identify whether a prior agent composition exists for this project and reuse it to maintain continuity of role, trade-offs, and evaluation history across sessions
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline When a task is part of an ongoing project or recurring workflow, identify whether a prior agent composition exists for this project and reuse it to maintain continuity of role, trade-offs, and evaluation history across sessions
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:07.451954Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  agency_quality: '100'
+  parent_ids: ''
+  domain_raw: ''
+  agency_csv_row_idx: '173'
+  scope: task
+  domain_specificity: '0'

@@ -1,0 +1,29 @@
+id: 6914781dde70ac29f97c2d09e84e84ba0568e80370f772e9a66a591724045db2
+name: turnover-efficiency-report
+description: 'ANALYSE: alpha per unit turnover, alpha per unit gross exposure, borrow cost drag as fraction of gross alpha'
+domain_specificity: 86
+domain:
+- trading
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:07.739994Z
+access_control:
+  owner: bundled-starter
+  policy: open
+requires_human_oversight: true
+domain_tags:
+- trading
+metadata:
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  domain_specificity: '86'
+  parent_ids: ''
+  domain_raw: trading
+  agency_csv_row_idx: '225'
+  scope: task
+  agency_quality: '100'

@@ -1,0 +1,23 @@
+id: 491869422cc260e2216b2ff1d09b06f57d9ec5f53521cee17d680d824dccaca0
+name: cost-of-failure-reframe
+description: 'When the cheaper alternative to adopting an entity carries high risk of producing the wrong outcome: reframe the price premium as insurance against a larger expected loss, not as excess cost'
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:08.051043Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  domain_specificity: '0'
+  agency_csv_row_idx: '283'
+  scope: task
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  parent_ids: ''
+  domain_raw: ''
+  agency_quality: '100'

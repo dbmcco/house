@@ -1,0 +1,32 @@
+id: 8314e509faa7347d2226d7c97a19b5d52c5287be206ed36538a1be03a4139057
+name: assess-ecosystem-parameters-for-capital-intensive-industry
+description: When evaluating an industry ecosystem's readiness for self-sustainability, identify the industry's capital intensity (development cycle length, per-unit cost, failure rate, regulatory burden) and adjust all general ecosystem thresholds upward proportionally
+domain_specificity: 55
+domain:
+- strategy
+- analysis
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline When evaluating an industry ecosystem's readiness for self-sustainability, identify the industry's capital intensity (development cycle length, per-unit cost, failure rate, regulatory burden) and adjust all general ecosystem thresholds upward proportionally
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:09.721667Z
+access_control:
+  owner: bundled-starter
+  policy: open
+domain_tags:
+- strategy
+- analysis
+metadata:
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  domain_raw: strategy,analysis
+  parent_ids: ''
+  agency_quality: '100'
+  domain_specificity: '55'
+  scope: task
+  agency_csv_row_idx: '621'

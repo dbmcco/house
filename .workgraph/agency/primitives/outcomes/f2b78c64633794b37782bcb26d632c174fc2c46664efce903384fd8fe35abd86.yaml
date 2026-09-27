@@ -1,0 +1,25 @@
+id: f2b78c64633794b37782bcb26d632c174fc2c46664efce903384fd8fe35abd86
+name: dimension-scored-comparison-report
+description: 'Return a comparison report containing: for each rubric dimension, both agents'' scores with level names and justifications, the per-dimension winner, and an aggregate summary with total scores, overall winner, and margin of victory'
+domain_specificity: 5
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:07.934977Z
+access_control:
+  owner: bundled-starter
+  policy: open
+requires_human_oversight: true
+metadata:
+  parent_ids: ''
+  agency_quality: '100'
+  domain_specificity: '5'
+  domain_raw: ''
+  scope: task
+  agency_csv_row_idx: '260'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001

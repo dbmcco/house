@@ -1,0 +1,32 @@
+id: ce36049e48d203c011f4509bc302745a0e0dbf20443e9a266ffeff9d06560f36
+name: audit-internal-cross-references
+description: Exhaustively verify numbering sequences, classification enums, schema field names against API examples, and cross-references between sections for internal consistency
+domain_specificity: 60
+domain:
+- software
+- writing
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline Exhaustively verify numbering sequences, classification enums, schema field names against API examples, and cross-references between sections for internal consistency
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:07.178931Z
+access_control:
+  owner: bundled-starter
+  policy: open
+domain_tags:
+- software
+- writing
+metadata:
+  agency_csv_row_idx: '123'
+  domain_raw: software,writing
+  domain_specificity: '60'
+  scope: task
+  agency_quality: '100'
+  parent_ids: ''
+  origin_instance_id: 00000000-0000-7000-8000-000000000001

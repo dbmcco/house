@@ -1,0 +1,30 @@
+id: 391308ec58a0c405424d60add0e2e00388bdfce7de85a642e49cc81f1ee0eeb1
+name: prove-underlying-tool-before-integration
+description: Verify that a tool, API, or tech-stack assumption works directly before modifying any integration layer or drafting specifications that depend on it; mark unverified assumptions explicitly
+domain_specificity: 15
+domain:
+- software
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline Verify that a tool, API, or tech-stack assumption works directly before modifying any integration layer or drafting specifications that depend on it; mark unverified assumptions explicitly
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:08.473660Z
+access_control:
+  owner: bundled-starter
+  policy: open
+domain_tags:
+- software
+metadata:
+  agency_csv_row_idx: '362'
+  domain_specificity: '15'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  scope: task
+  domain_raw: software
+  agency_quality: '100'
+  parent_ids: ''

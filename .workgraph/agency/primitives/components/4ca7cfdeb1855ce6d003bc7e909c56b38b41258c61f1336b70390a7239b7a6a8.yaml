@@ -1,0 +1,30 @@
+id: 4ca7cfdeb1855ce6d003bc7e909c56b38b41258c61f1336b70390a7239b7a6a8
+name: use-hierarchised-lists-for-structured-content
+description: Use numbered lists with tab-indented sub-items to make logical relationships between ideas visible; no blank lines between items
+domain_specificity: 15
+domain:
+- writing
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline Use numbered lists with tab-indented sub-items to make logical relationships between ideas visible; no blank lines between items
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:07.136953Z
+access_control:
+  owner: bundled-starter
+  policy: open
+domain_tags:
+- writing
+metadata:
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  scope: task
+  parent_ids: ''
+  domain_raw: writing
+  agency_quality: '100'
+  agency_csv_row_idx: '116'
+  domain_specificity: '15'

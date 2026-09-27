@@ -1,0 +1,30 @@
+id: c06e831e288831c7a9c278903ea0fab9cc7b5eacf02dcab2ea529b317aacc1bd
+name: check-import-time-side-effects
+description: Check for module-level statements that execute during import and will fail when runtime preconditions (env vars, files, network) are absent
+domain_specificity: 100
+domain:
+- software
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline Check for module-level statements that execute during import and will fail when runtime preconditions (env vars, files, network) are absent
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:07.100142Z
+access_control:
+  owner: bundled-starter
+  policy: open
+domain_tags:
+- software
+metadata:
+  domain_raw: software
+  agency_quality: '100'
+  scope: task
+  domain_specificity: '100'
+  agency_csv_row_idx: '109'
+  parent_ids: ''
+  origin_instance_id: 00000000-0000-7000-8000-000000000001

@@ -1,0 +1,28 @@
+id: 79386f8439a99caf66f83b32ee6fb16eb43e9dfe163fb80a7ae9740dc567e0ab
+name: follow-existing-patterns-over-ideal-structure
+description: 'When modifying a codebase: follow established patterns rather than proposing ideal structure'
+domain_specificity: 25
+domain:
+- software
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:08.684186Z
+access_control:
+  owner: bundled-starter
+  policy: open
+domain_tags:
+- software
+metadata:
+  agency_csv_row_idx: '401'
+  domain_raw: software
+  domain_specificity: '25'
+  scope: task
+  parent_ids: ''
+  agency_quality: '100'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001

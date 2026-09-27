@@ -1,0 +1,30 @@
+id: 016a5bb178e0e1302fc1881e2f3d5b69ffe86c965d88e823dc40df56e911a253
+name: flag-orphaned-state-transitions
+description: Flag any function with zero call sites that implements a specified state transition. This is a missing integration, not dead code.
+domain_specificity: 55
+domain:
+- software
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline Flag any function with zero call sites that implements a specified state transition. This is a missing integration, not dead code.
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:08.250695Z
+access_control:
+  owner: bundled-starter
+  policy: open
+domain_tags:
+- software
+metadata:
+  agency_quality: '100'
+  domain_specificity: '55'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  parent_ids: ''
+  domain_raw: software
+  agency_csv_row_idx: '319'
+  scope: task

@@ -1,0 +1,26 @@
+id: 1c9c326da03faf480c16eeab44a4874b7dca70a0688231ad9b911209aa2ea2a0
+name: identify-evaluation-dimensions-from-task
+description: Analyse a task description and identify the distinct dimensions on which output quality should be evaluated, returning each dimension with a name, definition, and importance weight
+domain_specificity: 5
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline Analyse a task description and identify the distinct dimensions on which output quality should be evaluated, returning each dimension with a name, definition, and importance weight
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:07.884797Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  agency_csv_row_idx: '251'
+  scope: task
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  agency_quality: '100'
+  domain_specificity: '5'
+  parent_ids: ''
+  domain_raw: ''

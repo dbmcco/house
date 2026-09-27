@@ -1,0 +1,23 @@
+id: e1d8a89984465edd9594c353f171a375eaf8fe8ab68758c1aeab2daea63f37d3
+name: automated-compatibility-over-manual-polish
+description: 'When forced to choose between polishing the manual-user experience and ensuring automated-process compatibility: ensure automated-process compatibility first'
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:08.295065Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  parent_ids: ''
+  agency_csv_row_idx: '328'
+  scope: task
+  agency_quality: '100'
+  domain_raw: ''
+  domain_specificity: '0'

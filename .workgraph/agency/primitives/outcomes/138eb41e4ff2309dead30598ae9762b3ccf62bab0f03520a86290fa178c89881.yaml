@@ -1,0 +1,29 @@
+id: 138eb41e4ff2309dead30598ae9762b3ccf62bab0f03520a86290fa178c89881
+name: coupling-annotated-feature-list
+description: 'For each coupled pair: feature names, coupling type, one-sentence rationale'
+domain_specificity: 30
+domain:
+- software
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:08.605799Z
+access_control:
+  owner: bundled-starter
+  policy: open
+requires_human_oversight: true
+domain_tags:
+- software
+metadata:
+  parent_ids: ''
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  agency_quality: '100'
+  scope: task
+  domain_raw: software
+  agency_csv_row_idx: '387'
+  domain_specificity: '30'

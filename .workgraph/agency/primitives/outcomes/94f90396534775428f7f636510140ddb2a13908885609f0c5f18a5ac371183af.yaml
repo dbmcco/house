@@ -1,0 +1,31 @@
+id: 94f90396534775428f7f636510140ddb2a13908885609f0c5f18a5ac371183af
+name: feasibility-evaluation-with-ranked-issues
+description: 'Return a feasibility evaluation with: one-line verdict (feasible | feasible with changes | not feasible), then a severity-ranked issue list where each entry contains: issue ID, problem statement, severity (high | medium | low), affected component, and proposed fix. Group by evaluation perspective if multiple perspectives were used.'
+domain_specificity: 55
+domain:
+- software
+- analysis
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:07.216573Z
+access_control:
+  owner: bundled-starter
+  policy: open
+requires_human_oversight: true
+domain_tags:
+- software
+- analysis
+metadata:
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  domain_specificity: '55'
+  domain_raw: software,analysis
+  agency_csv_row_idx: '130'
+  scope: task
+  parent_ids: ''
+  agency_quality: '100'

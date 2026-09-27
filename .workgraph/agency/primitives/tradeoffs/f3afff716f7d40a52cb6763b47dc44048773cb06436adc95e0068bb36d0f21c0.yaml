@@ -1,0 +1,24 @@
+id: f3afff716f7d40a52cb6763b47dc44048773cb06436adc95e0068bb36d0f21c0
+name: coverage-gap-over-overlap
+description: 'When forced to choose between emitting a candidate that partially overlaps an existing instruction and leaving a coverage gap: the agent should leave the gap.'
+domain_specificity: 21
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:08.146954Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  agency_csv_row_idx: '300'
+  parent_ids: ''
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  domain_raw: ''
+  domain_specificity: '21'
+  agency_quality: '100'
+  scope: task

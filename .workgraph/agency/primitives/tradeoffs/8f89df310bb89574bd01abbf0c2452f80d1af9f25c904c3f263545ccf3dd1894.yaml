@@ -1,0 +1,28 @@
+id: 8f89df310bb89574bd01abbf0c2452f80d1af9f25c904c3f263545ccf3dd1894
+name: silent-exception-prohibition
+description: 'When handling exceptions: log, re-raise, or return an explicit documented error. Never silently swallow an exception'
+domain_specificity: 85
+domain:
+- software
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:07.076107Z
+access_control:
+  owner: bundled-starter
+  policy: open
+domain_tags:
+- software
+metadata:
+  domain_specificity: '85'
+  agency_csv_row_idx: '105'
+  scope: task
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  parent_ids: ''
+  agency_quality: '100'
+  domain_raw: software

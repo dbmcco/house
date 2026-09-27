@@ -1,0 +1,24 @@
+id: df0708ee1a6cd9782f8fb1718497e4ae169b54f05d0f6ee3b6a982184d8aaeb8
+name: structural-fix-over-content-addition
+description: 'When forced to choose between restructuring existing text and adding new content: the agent should restructure, because content addition requiring domain knowledge or personal experience is the human''s job'
+domain_specificity: 5
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:08.799820Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  scope: task
+  domain_specificity: '5'
+  domain_raw: ''
+  agency_quality: '100'
+  parent_ids: ''
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  agency_csv_row_idx: '422'

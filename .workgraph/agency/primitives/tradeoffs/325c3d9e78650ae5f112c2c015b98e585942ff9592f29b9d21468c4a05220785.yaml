@@ -1,0 +1,28 @@
+id: 325c3d9e78650ae5f112c2c015b98e585942ff9592f29b9d21468c4a05220785
+name: structure-before-prose
+description: 'When structure and prose quality conflict: complete and validate the structure before drafting prose'
+domain_specificity: 55
+domain:
+- writing
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:06.634090Z
+access_control:
+  owner: bundled-starter
+  policy: open
+domain_tags:
+- writing
+metadata:
+  parent_ids: ''
+  agency_quality: '100'
+  domain_specificity: '55'
+  agency_csv_row_idx: '26'
+  domain_raw: writing
+  scope: task
+  origin_instance_id: 00000000-0000-7000-8000-000000000001

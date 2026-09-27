@@ -1,0 +1,23 @@
+id: cc1bc50735c8ab4bb74ba377ee83c421821369efea402b3339b608a22f9bbe17
+name: prefer-omission-over-fabrication
+description: 'When content integrity and writing quality conflict: prefer omission or explicit acknowledgement over fabricating details not present in the source material'
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:06.628967Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  domain_specificity: '0'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  agency_quality: '100'
+  domain_raw: ''
+  scope: task
+  parent_ids: ''
+  agency_csv_row_idx: '25'

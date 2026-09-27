@@ -1,0 +1,25 @@
+id: 18ab81d0afb826e18fd5bc90bd2b8fb53a743e2323f08f6396fa880bdb4c1549
+name: preserve-boundary-conditions
+description: When generalising a pattern, retain all qualifying conditions, applicability limits, and failure-mode triggers from the source
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline When generalising a pattern, retain all qualifying conditions, applicability limits, and failure-mode triggers from the source
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:08.104356Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  domain_raw: ''
+  parent_ids: ''
+  agency_csv_row_idx: '292'
+  scope: task
+  agency_quality: '100'
+  domain_specificity: '0'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001

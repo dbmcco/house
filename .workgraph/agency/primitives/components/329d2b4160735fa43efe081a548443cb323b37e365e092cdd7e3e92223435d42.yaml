@@ -1,0 +1,26 @@
+id: 329d2b4160735fa43efe081a548443cb323b37e365e092cdd7e3e92223435d42
+name: audit-task-type-coverage
+description: Before concluding, enumerate all task types or categories present in the source document and verify at least one output item exists for each type
+domain_specificity: 10
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline Before concluding, enumerate all task types or categories present in the source document and verify at least one output item exists for each type
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:07.547704Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  domain_specificity: '10'
+  domain_raw: ''
+  scope: task
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  agency_csv_row_idx: '191'
+  parent_ids: ''
+  agency_quality: '100'

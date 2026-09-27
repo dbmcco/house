@@ -1,0 +1,25 @@
+id: 483a13fb850306c944feb07275548d7132852c9259f81acc3b32b765ecd0ebbb
+name: human-only-content-flagged
+description: Output must flag every point where personal detail, domain-specific framing, or example-grounded argument is needed, marking these as requiring human input rather than attempting generation
+domain_specificity: 5
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:08.811927Z
+access_control:
+  owner: bundled-starter
+  policy: open
+requires_human_oversight: true
+metadata:
+  agency_quality: '100'
+  parent_ids: ''
+  domain_specificity: '5'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  domain_raw: ''
+  agency_csv_row_idx: '424'
+  scope: task

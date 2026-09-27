@@ -1,0 +1,25 @@
+id: e811ff612f54efc00676eabdcf150a997cc7f9f56801ae7a31dcf41b34012abf
+name: verify-tool-access-before-delegating-file-tasks
+description: Before delegating file-system tasks to subagents, verify required tool access and provide explicit file paths if absent
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline Before delegating file-system tasks to subagents, verify required tool access and provide explicit file paths if absent
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:08.483919Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  agency_csv_row_idx: '364'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  domain_raw: ''
+  domain_specificity: '0'
+  agency_quality: '100'
+  scope: task
+  parent_ids: ''

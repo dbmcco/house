@@ -1,0 +1,30 @@
+id: e853e31f3a426fc785f6f4b9f60ee6164833e0a02291cd5a1bfacc804fc5b4e4
+name: verify-quantitative-before-relying
+description: 'When forced to choose between trusting agent-researched numerical data and running a verification pass against primary sources: always verify. Initial quantitative research can be significantly off; the verification cost is low relative to the cost of acting on wrong numbers'
+domain_specificity: 20
+domain:
+- research
+- analysis
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:09.459704Z
+access_control:
+  owner: bundled-starter
+  policy: open
+domain_tags:
+- research
+- analysis
+metadata:
+  agency_quality: '100'
+  domain_raw: research,analysis
+  agency_csv_row_idx: '572'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  scope: task
+  domain_specificity: '20'
+  parent_ids: ''

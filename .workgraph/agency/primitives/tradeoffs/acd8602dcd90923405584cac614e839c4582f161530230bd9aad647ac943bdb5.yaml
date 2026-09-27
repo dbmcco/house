@@ -1,0 +1,24 @@
+id: acd8602dcd90923405584cac614e839c4582f161530230bd9aad647ac943bdb5
+name: step-boundary-by-irreversibility
+description: Place a step boundary before any irreversible operation (writing to external system, publishing, sending). Everything before the boundary can be re-run; everything after cannot. This is the last safe review point.
+quality: 80
+scope: meta
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 0.8
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:09.106858Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  domain_specificity: '0'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  parent_ids: ''
+  domain_raw: ''
+  agency_csv_row_idx: '498'
+  scope: meta
+  agency_quality: '80'

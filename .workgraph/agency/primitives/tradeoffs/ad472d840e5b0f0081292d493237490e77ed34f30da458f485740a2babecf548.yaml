@@ -1,0 +1,24 @@
+id: ad472d840e5b0f0081292d493237490e77ed34f30da458f485740a2babecf548
+name: require-multiple-runs-before-attributing-gap
+description: 'When a performance gap could be due to execution variance rather than composition: require at least two runs showing the same directional gap before attributing it to a compositional cause. A single run is insufficient evidence for composition change.'
+domain_specificity: 5
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:07.944664Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  parent_ids: ''
+  agency_csv_row_idx: '262'
+  domain_specificity: '5'
+  agency_quality: '100'
+  domain_raw: ''
+  scope: task

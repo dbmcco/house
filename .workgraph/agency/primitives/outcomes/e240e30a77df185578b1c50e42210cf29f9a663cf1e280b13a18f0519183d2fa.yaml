@@ -1,0 +1,24 @@
+id: e240e30a77df185578b1c50e42210cf29f9a663cf1e280b13a18f0519183d2fa
+name: return-composition-with-reuse-metadata
+description: 'Return the agent composition with reuse metadata: whether this is a fresh composition or a reuse of a prior agent, the prior task ID if reused, the prior score if available, and the similarity score between the current and prior task descriptions'
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:07.457187Z
+access_control:
+  owner: bundled-starter
+  policy: open
+requires_human_oversight: true
+metadata:
+  domain_specificity: '0'
+  agency_csv_row_idx: '174'
+  agency_quality: '100'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  scope: task
+  parent_ids: ''
+  domain_raw: ''

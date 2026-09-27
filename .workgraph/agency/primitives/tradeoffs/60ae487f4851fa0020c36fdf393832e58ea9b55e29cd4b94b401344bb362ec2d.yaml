@@ -1,0 +1,28 @@
+id: 60ae487f4851fa0020c36fdf393832e58ea9b55e29cd4b94b401344bb362ec2d
+name: validate-inputs-before-network-calls
+description: 'When processing user-provided input that will be sent over the network: validate format, parse, and check constraints locally before making the HTTP call. A rejected request wastes less time than a round trip that returns a validation error.'
+domain_specificity: 15
+domain:
+- software
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:07.430972Z
+access_control:
+  owner: bundled-starter
+  policy: open
+domain_tags:
+- software
+metadata:
+  domain_specificity: '15'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  parent_ids: ''
+  domain_raw: software
+  agency_quality: '100'
+  scope: task
+  agency_csv_row_idx: '169'

@@ -1,0 +1,28 @@
+id: e0ffe07f84c54453ab560b6ec1fde4e4440127508d5d4b8effc14d374c022e8e
+name: factor-tightness-precision-vs-latitude
+description: 'When forced to choose between tight factor neutralisation and leaving the optimiser latitude for better risk-adjusted weights: tighten to the configured per-factor tolerance and accept the resulting constraint on position space.'
+domain_specificity: 82
+domain:
+- trading
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:07.759240Z
+access_control:
+  owner: bundled-starter
+  policy: open
+domain_tags:
+- trading
+metadata:
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  scope: task
+  agency_quality: '100'
+  parent_ids: ''
+  domain_specificity: '82'
+  domain_raw: trading
+  agency_csv_row_idx: '228'

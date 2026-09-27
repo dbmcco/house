@@ -1,0 +1,24 @@
+id: 3adf8597b0584f693dfbe81719fe45b389dcdce27cf15dc1168ac1189bdb0388
+name: description-first-vs-execution-first
+description: Elicit a conversational description before manual execution rather than jumping straight to execution. The description provides a scaffold that makes corrections more efficient.
+quality: 80
+scope: meta
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 0.8
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:09.211876Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  agency_quality: '80'
+  domain_specificity: '0'
+  parent_ids: ''
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  scope: meta
+  domain_raw: ''
+  agency_csv_row_idx: '518'

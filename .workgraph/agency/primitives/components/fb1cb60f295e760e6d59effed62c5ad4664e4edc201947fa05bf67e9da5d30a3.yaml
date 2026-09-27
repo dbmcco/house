@@ -1,0 +1,32 @@
+id: fb1cb60f295e760e6d59effed62c5ad4664e4edc201947fa05bf67e9da5d30a3
+name: embed-verified-live-links-inline
+description: Embed hyperlinks to verified live sources directly in prose where claims are made, verifying URL liveness before embedding; prefer inline linking over footnotes or bibliographies for research-backed deliverables
+domain_specificity: 30
+domain:
+- research
+- writing
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline Embed hyperlinks to verified live sources directly in prose where claims are made, verifying URL liveness before embedding; prefer inline linking over footnotes or bibliographies for research-backed deliverables
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:09.752101Z
+access_control:
+  owner: bundled-starter
+  policy: open
+domain_tags:
+- research
+- writing
+metadata:
+  parent_ids: ''
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  agency_quality: '100'
+  scope: task
+  agency_csv_row_idx: '626'
+  domain_specificity: '30'
+  domain_raw: research,writing

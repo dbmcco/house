@@ -1,0 +1,24 @@
+id: db716b5bff8b1c50bc879a83709fb13ac04ccfd2fdbc7796d30db71e3c80ec48
+name: fix-at-source-not-symptom
+description: 'When a failure has a known root cause: fix at the source; do not address symptoms while the cause remains'
+domain_specificity: 15
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:06.795392Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  scope: task
+  domain_raw: ''
+  agency_quality: '100'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  domain_specificity: '15'
+  parent_ids: ''
+  agency_csv_row_idx: '54'

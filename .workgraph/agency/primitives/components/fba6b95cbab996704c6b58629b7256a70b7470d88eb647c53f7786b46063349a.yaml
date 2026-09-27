@@ -1,0 +1,26 @@
+id: fba6b95cbab996704c6b58629b7256a70b7470d88eb647c53f7786b46063349a
+name: structural-similarity-recognition
+description: Given an existing primitive, recognise structurally similar capabilities in distant domains (e.g., systematic adversarial testing in software engineering maps to red team methodology in security).
+domain_specificity: 70
+domain:
+- software
+scope: meta:agent_creator
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: novel
+content: !name structural-similarity-recognition
+performance:
+  task_count: 0
+  avg_score: null
+lineage:
+  generation: 0
+  created_by: human
+  created_at: 2026-06-21T22:07:05.849040Z
+access_control:
+  owner: local
+  policy: open
+domain_tags:
+- software
+metadata:
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  scope: meta:agent_creator
+  domain_specificity: '70'

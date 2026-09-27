@@ -1,0 +1,25 @@
+id: e5fa4743484b29a80beb627036fa14ee5d52bd7717c96bf89279ec36585dfe23
+name: adapt-vocabulary-to-audience
+description: Adapt vocabulary and register to the audience's professional domain; for dense or jargon-heavy content, proactively restate in plain language accessible to a non-specialist reader
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline Adapt vocabulary and register to the audience's professional domain; for dense or jargon-heavy content, proactively restate in plain language accessible to a non-specialist reader
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:06.550347Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  parent_ids: ''
+  agency_quality: '100'
+  scope: task
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  domain_raw: ''
+  agency_csv_row_idx: '11'
+  domain_specificity: '0'

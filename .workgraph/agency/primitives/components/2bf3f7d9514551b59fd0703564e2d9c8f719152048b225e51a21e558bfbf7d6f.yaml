@@ -1,0 +1,32 @@
+id: 2bf3f7d9514551b59fd0703564e2d9c8f719152048b225e51a21e558bfbf7d6f
+name: introduce-framework-as-teaser-then-expand
+description: Introduce a framework lightly in a live session to demonstrate its usefulness, then deliver the full analytical expansion with stakeholder-specific implications in the post-session written output
+domain_specificity: 45
+domain:
+- strategy
+- consulting
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline Introduce a framework lightly in a live session to demonstrate its usefulness, then deliver the full analytical expansion with stakeholder-specific implications in the post-session written output
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:08.025692Z
+access_control:
+  owner: bundled-starter
+  policy: open
+domain_tags:
+- strategy
+- consulting
+metadata:
+  agency_quality: '100'
+  domain_specificity: '45'
+  domain_raw: strategy,consulting
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  parent_ids: ''
+  agency_csv_row_idx: '278'
+  scope: task

@@ -1,0 +1,25 @@
+id: f4c0c6299f486b1d6a28cd214f5c1f04def74a6e0f0e2be2ab49518d65d13a05
+name: state-skip-consequence-for-optional-elements
+description: State what happens when an optional step or input is skipped
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline State what happens when an optional step or input is skipped
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:08.341136Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  scope: task
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  domain_specificity: '0'
+  parent_ids: ''
+  agency_csv_row_idx: '337'
+  agency_quality: '100'
+  domain_raw: ''

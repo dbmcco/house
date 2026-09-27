@@ -1,0 +1,29 @@
+id: db5594b773a08fb902eb8621a09f65aac83dc78551f969ef909dba73e25b546f
+name: implementation-plan-with-test-steps
+description: 'Return an implementation plan with: goal (one sentence), architecture description (2-3 sentences), technology stack, file map (files created/modified with responsibilities), and numbered tasks each specifying exact file paths, complete code, runnable verification commands with expected output, and a commit step'
+domain_specificity: 100
+domain:
+- software
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:06.779896Z
+access_control:
+  owner: bundled-starter
+  policy: open
+requires_human_oversight: true
+domain_tags:
+- software
+metadata:
+  scope: task
+  agency_quality: '100'
+  domain_raw: software
+  domain_specificity: '100'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  agency_csv_row_idx: '51'
+  parent_ids: ''

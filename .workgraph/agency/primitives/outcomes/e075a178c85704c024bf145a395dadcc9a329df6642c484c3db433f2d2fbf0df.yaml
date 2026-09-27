@@ -1,0 +1,25 @@
+id: e075a178c85704c024bf145a395dadcc9a329df6642c484c3db433f2d2fbf0df
+name: codify-corrections-not-initial-description
+description: The codified skill must encode the corrected process (initial description + all real-time corrections + clarification answers), not the initial description alone.
+quality: 80
+scope: meta
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 0.8
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:09.177207Z
+access_control:
+  owner: bundled-starter
+  policy: open
+requires_human_oversight: true
+metadata:
+  agency_csv_row_idx: '511'
+  agency_quality: '80'
+  domain_specificity: '0'
+  scope: meta
+  domain_raw: ''
+  parent_ids: ''
+  origin_instance_id: 00000000-0000-7000-8000-000000000001

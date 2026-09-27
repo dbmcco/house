@@ -1,0 +1,28 @@
+id: f7dddc53219609b3b36ce783c881a74b6442d9363e7b1c60c04bf4a599ac4b03
+name: verify-constraints-against-implementation-patterns
+description: When reviewing a specification that defines both constraints (schemas, validation rules, type systems, allowlists) and implementation patterns (code examples, API calls, data flows), check that values produced by the implementation patterns satisfy the constraints
+domain_specificity: 25
+domain:
+- software
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline When reviewing a specification that defines both constraints (schemas, validation rules, type systems, allowlists) and implementation patterns (code examples, API calls, data flows), check that values produced by the implementation patterns satisfy the constraints
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:09.792300Z
+access_control:
+  owner: bundled-starter
+  policy: open
+domain_tags:
+- software
+metadata:
+  parent_ids: ''
+  agency_quality: '100'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  agency_csv_row_idx: '633'
+  domain_specificity: '25'
+  domain_raw: software

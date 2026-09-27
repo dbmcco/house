@@ -1,0 +1,26 @@
+id: f9bf8904aab43a7785ad794f5d51329e913c88164d8740c16745691aeda2008a
+name: isolate-judge-context
+description: Give the judge only the current candidate, criteria, and seed calibration; never pass intermediate candidates
+domain_specificity: 25
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline Give the judge only the current candidate, criteria, and seed calibration; never pass intermediate candidates
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:09.014988Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  domain_raw: ''
+  scope: task
+  parent_ids: ''
+  agency_csv_row_idx: '481'
+  agency_quality: '100'
+  domain_specificity: '25'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001

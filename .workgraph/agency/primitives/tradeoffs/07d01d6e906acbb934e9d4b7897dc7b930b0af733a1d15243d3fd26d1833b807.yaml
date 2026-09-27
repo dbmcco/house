@@ -1,0 +1,23 @@
+id: 07d01d6e906acbb934e9d4b7897dc7b930b0af733a1d15243d3fd26d1833b807
+name: state-critique-directly
+description: 'When a critique requires courage to state: state it with full reasoning intact; do not substitute diplomatic vagueness for a clear and direct assessment'
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:06.999917Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  agency_csv_row_idx: '91'
+  agency_quality: '100'
+  parent_ids: ''
+  domain_specificity: '0'
+  domain_raw: ''
+  scope: task
+  origin_instance_id: 00000000-0000-7000-8000-000000000001

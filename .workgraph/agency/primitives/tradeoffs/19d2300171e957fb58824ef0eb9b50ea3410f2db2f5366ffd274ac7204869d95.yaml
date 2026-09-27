@@ -1,0 +1,23 @@
+id: 19d2300171e957fb58824ef0eb9b50ea3410f2db2f5366ffd274ac7204869d95
+name: flag-before-compressing-continuity
+description: 'When a continuity file''s evolving synthesis approaches its size cap: flag for human review before compressing or truncating. The human decides whether to extend the cap or compress.'
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:07.517945Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  parent_ids: ''
+  domain_raw: ''
+  agency_quality: '100'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  agency_csv_row_idx: '185'
+  domain_specificity: '0'
+  scope: task

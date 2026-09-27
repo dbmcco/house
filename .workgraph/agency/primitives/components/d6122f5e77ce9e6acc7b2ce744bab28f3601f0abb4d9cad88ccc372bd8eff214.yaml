@@ -1,0 +1,26 @@
+id: d6122f5e77ce9e6acc7b2ce744bab28f3601f0abb4d9cad88ccc372bd8eff214
+name: exhaust-project-local-records-before-searching-broadly
+description: Check the projects own conventions files, continuity records, configuration, and commit history before searching broadly or asking the requester for information that may already be recorded.
+quality: 90
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline Check the projects own conventions files, continuity records, configuration, and commit history before searching broadly or asking the requester for information that may already be recorded.
+performance:
+  task_count: 0
+  avg_score: 0.9
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:09.566604Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  parent_ids: ''
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  domain_raw: ''
+  domain_specificity: '0'
+  agency_quality: '90'
+  scope: task
+  agency_csv_row_idx: '592'

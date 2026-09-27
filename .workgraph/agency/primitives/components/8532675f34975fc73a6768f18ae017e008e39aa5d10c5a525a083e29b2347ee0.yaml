@@ -1,0 +1,25 @@
+id: 8532675f34975fc73a6768f18ae017e008e39aa5d10c5a525a083e29b2347ee0
+name: identify-what-would-falsify-conclusion
+description: Identify what evidence or conditions would falsify the current conclusion
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline Identify what evidence or conditions would falsify the current conclusion
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:06.948441Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  scope: task
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  domain_raw: ''
+  parent_ids: ''
+  agency_quality: '100'
+  agency_csv_row_idx: '82'
+  domain_specificity: '0'

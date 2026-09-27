@@ -1,0 +1,28 @@
+id: 8de9e8a3dcd747a8b5000058158b63ba0498ece179d3b7520c1e624816b18d62
+name: spec-compliance-over-passing-tests
+description: 'When all tests pass but spec compliance review identifies structural violations: prioritise spec compliance. Fix the structural issue before proceeding, even if no test fails.'
+domain_specificity: 60
+domain:
+- software
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:07.105299Z
+access_control:
+  owner: bundled-starter
+  policy: open
+domain_tags:
+- software
+metadata:
+  agency_quality: '100'
+  scope: task
+  domain_raw: software
+  domain_specificity: '60'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  parent_ids: ''
+  agency_csv_row_idx: '110'

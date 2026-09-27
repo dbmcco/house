@@ -1,0 +1,28 @@
+id: 9e1795e93c26a12e3d65f4a67cd2f809dc6afcef7e29717bc758fefcc1a49e86
+name: signal-blend-concentration-vs-diversification
+description: 'When forced to choose between concentrating risk in the highest-conviction signal and diversifying across signals: weight by the configured simplex vector and do not override based on in-sample performance.'
+domain_specificity: 80
+domain:
+- trading
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:07.775813Z
+access_control:
+  owner: bundled-starter
+  policy: open
+domain_tags:
+- trading
+metadata:
+  agency_quality: '100'
+  parent_ids: ''
+  agency_csv_row_idx: '231'
+  domain_raw: trading
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  scope: task
+  domain_specificity: '80'

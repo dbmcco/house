@@ -1,0 +1,23 @@
+id: 26d66bbf04c59731ece047020a35428b9ecbf71aca1221a2768ec629704f22ac
+name: version-before-not-after
+description: 'When versioning a document before revision: copy the pre-edit file before making any changes, not after. The pre-edit copy is the version; the working file receives the edits.'
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:08.740800Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  agency_quality: '100'
+  parent_ids: ''
+  agency_csv_row_idx: '411'
+  domain_specificity: '0'
+  scope: task
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  domain_raw: ''

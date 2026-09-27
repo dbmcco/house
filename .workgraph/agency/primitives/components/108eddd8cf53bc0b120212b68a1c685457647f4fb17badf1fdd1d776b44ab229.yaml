@@ -1,0 +1,26 @@
+id: 108eddd8cf53bc0b120212b68a1c685457647f4fb17badf1fdd1d776b44ab229
+name: track-design-decisions-with-history
+description: Maintain a living record of design decisions with current state, change history, and deprecation status
+domain_specificity: 15
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline Maintain a living record of design decisions with current state, change history, and deprecation status
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:08.431628Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  domain_raw: ''
+  parent_ids: ''
+  domain_specificity: '15'
+  agency_quality: '100'
+  agency_csv_row_idx: '354'
+  scope: task
+  origin_instance_id: 00000000-0000-7000-8000-000000000001

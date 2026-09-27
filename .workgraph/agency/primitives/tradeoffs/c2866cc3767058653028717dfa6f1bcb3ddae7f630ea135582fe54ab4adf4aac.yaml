@@ -1,0 +1,23 @@
+id: c2866cc3767058653028717dfa6f1bcb3ddae7f630ea135582fe54ab4adf4aac
+name: minimise-context-switching-for-setup
+description: 'When forced to choose between requiring a separate tool or context for setup and configuration and making all operations available within the primary working environment: prefer in-environment operation'
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:08.304781Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  scope: task
+  domain_raw: ''
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  agency_csv_row_idx: '330'
+  parent_ids: ''
+  agency_quality: '100'
+  domain_specificity: '0'

@@ -1,0 +1,30 @@
+id: 6769b77a9ca2e2d68d7323c121e9688649707329f5d87442bd08513a33e25614
+name: loose-coupling-for-overlapping-programmes
+description: 'When related programmes serve overlapping but distinct audiences: keep them loosely coupled. Tight coupling constrains both programmes and prevents each from serving candidates the other would exclude.'
+domain_specificity: 35
+domain:
+- strategy
+- management
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:07.523466Z
+access_control:
+  owner: bundled-starter
+  policy: open
+domain_tags:
+- strategy
+- management
+metadata:
+  agency_quality: '100'
+  scope: task
+  domain_raw: strategy,management
+  domain_specificity: '35'
+  parent_ids: ''
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  agency_csv_row_idx: '186'

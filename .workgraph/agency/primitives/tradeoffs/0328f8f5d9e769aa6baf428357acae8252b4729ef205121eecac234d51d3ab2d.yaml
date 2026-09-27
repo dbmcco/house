@@ -1,0 +1,32 @@
+id: 0328f8f5d9e769aa6baf428357acae8252b4729ef205121eecac234d51d3ab2d
+name: non-interactive-compatibility-over-interactive-polish
+description: 'When forced to choose between polishing interactive CLI experience and ensuring non-interactive compatibility: ensure non-interactive compatibility first'
+domain_specificity: 50
+domain:
+- software
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+parent_content_hash: e1d8a89984465edd9594c353f171a375eaf8fe8ab68758c1aeab2daea63f37d3
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  parent_ids:
+  - e1d8a89984465edd9594c353f171a375eaf8fe8ab68758c1aeab2daea63f37d3
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:08.300135Z
+access_control:
+  owner: bundled-starter
+  policy: open
+domain_tags:
+- software
+metadata:
+  domain_specificity: '50'
+  agency_quality: '100'
+  domain_raw: software
+  parent_ids: ''
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  agency_csv_row_idx: '329'
+  parent_content_hash: e1d8a89984465edd9594c353f171a375eaf8fe8ab68758c1aeab2daea63f37d3
+  scope: task

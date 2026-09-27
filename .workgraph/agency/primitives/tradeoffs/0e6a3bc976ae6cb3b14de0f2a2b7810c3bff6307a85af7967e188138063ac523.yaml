@@ -1,0 +1,23 @@
+id: 0e6a3bc976ae6cb3b14de0f2a2b7810c3bff6307a85af7967e188138063ac523
+name: composition-cost-over-runtime-cost
+description: 'When composition effort and runtime efficiency conflict: invest more in composition design. A cheap-to-compose agent that wastes runtime resources is more expensive than a carefully composed agent that reuses existing infrastructure.'
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:08.707235Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  domain_raw: ''
+  agency_csv_row_idx: '405'
+  parent_ids: ''
+  domain_specificity: '0'
+  agency_quality: '100'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  scope: task

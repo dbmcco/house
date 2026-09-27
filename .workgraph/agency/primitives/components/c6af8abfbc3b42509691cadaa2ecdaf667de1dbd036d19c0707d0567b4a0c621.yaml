@@ -1,0 +1,30 @@
+id: c6af8abfbc3b42509691cadaa2ecdaf667de1dbd036d19c0707d0567b4a0c621
+name: decompose-system-into-single-purpose-units
+description: Break a system into units with one clear purpose, defined interfaces, independently testable
+domain_specificity: 30
+domain:
+- software
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline Break a system into units with one clear purpose, defined interfaces, independently testable
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:08.575206Z
+access_control:
+  owner: bundled-starter
+  policy: open
+domain_tags:
+- software
+metadata:
+  scope: task
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  agency_quality: '100'
+  parent_ids: ''
+  domain_raw: software
+  agency_csv_row_idx: '381'
+  domain_specificity: '30'

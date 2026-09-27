@@ -1,0 +1,30 @@
+id: c68993f7d37512a32293796fbd562500606bbc5c3d46e555ffad041e659b355f
+name: name-actor-in-operationalisation-claims
+description: 'When specifying that a primitive is operationalised by an endpoint or interface: state whether the endpoint''s code consumes the primitive or the requester applies it as reasoning. Do not leave the acting subject implicit.'
+domain_specificity: 60
+domain:
+- software
+- writing
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:08.751197Z
+access_control:
+  owner: bundled-starter
+  policy: open
+domain_tags:
+- software
+- writing
+metadata:
+  agency_quality: '100'
+  domain_specificity: '60'
+  domain_raw: software,writing
+  agency_csv_row_idx: '413'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  scope: task
+  parent_ids: ''

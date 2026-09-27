@@ -1,0 +1,30 @@
+id: de708a071d83e0eae8372794349a70707df7b457dcb5dff5786ca3f02f6ecac8
+name: enforce-single-source-constants-in-code
+description: Ensure every PRD registry constant has a corresponding entry in constants module; no literal value hardcoded at call sites
+domain_specificity: 50
+domain:
+- software
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline Ensure every PRD registry constant has a corresponding entry in constants module; no literal value hardcoded at call sites
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:08.535670Z
+access_control:
+  owner: bundled-starter
+  policy: open
+domain_tags:
+- software
+metadata:
+  agency_csv_row_idx: '374'
+  agency_quality: '100'
+  scope: task
+  domain_specificity: '50'
+  domain_raw: software
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  parent_ids: ''

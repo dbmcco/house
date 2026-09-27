@@ -1,0 +1,25 @@
+id: e446fb7b591aca94b48d2325b0cc55477edfddb92cb188073b2d075064884bdc
+name: identify-load-bearing-assumption
+description: Identify the assumption doing the most work in the current argument and test it explicitly
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline Identify the assumption doing the most work in the current argument and test it explicitly
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:06.929889Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  agency_quality: '100'
+  scope: task
+  agency_csv_row_idx: '79'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  parent_ids: ''
+  domain_raw: ''
+  domain_specificity: '0'

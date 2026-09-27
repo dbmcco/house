@@ -1,0 +1,24 @@
+id: 0394f1f77b679bb9fedc2a1f98b0412a6487d269df4a1e3e5201288af45fc5aa
+name: gate-format-before-after-for-transformation
+description: Present transformation approvals as before/after pairs so the user can see exactly what changed.
+quality: 80
+scope: meta
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 0.8
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:09.156247Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  domain_raw: ''
+  parent_ids: ''
+  agency_csv_row_idx: '507'
+  agency_quality: '80'
+  scope: meta
+  domain_specificity: '0'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001

@@ -1,0 +1,28 @@
+id: 9299dfbdfe7e3bd08b9797dffe3e8b4631390a9f2e10864788769e173f33029c
+name: composite-for-classification-pairwise-for-preference
+description: 'When a multi-dimensional composite score and a holistic preference judgement disagree on which candidate won: use the composite for formal classification (it accounts for cost dimensions) and the preference for ranking (it reflects what the evaluator would actually choose). Report both; do not force agreement.'
+domain_specificity: 15
+domain:
+- analysis
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:09.692085Z
+access_control:
+  owner: bundled-starter
+  policy: open
+domain_tags:
+- analysis
+metadata:
+  domain_specificity: '15'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  parent_ids: ''
+  agency_csv_row_idx: '615'
+  scope: task
+  domain_raw: analysis
+  agency_quality: '100'

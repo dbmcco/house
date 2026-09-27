@@ -1,0 +1,31 @@
+id: 2afbe265a74d1416a7866aacf64857eed96d99a0e17e71265d06a55fe5ded875
+name: claim-verification-report
+description: 'Return a verification report classifying each claim as: Verified (2+ high-reputation sources), Questionable (1 high-reputation or multiple lower-quality sources), or Not Verifiable (no credible sources found), with source links for each'
+domain_specificity: 75
+domain:
+- research
+- analysis
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:06.581938Z
+access_control:
+  owner: bundled-starter
+  policy: open
+requires_human_oversight: true
+domain_tags:
+- research
+- analysis
+metadata:
+  domain_raw: research,analysis
+  agency_quality: '100'
+  domain_specificity: '75'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  parent_ids: ''
+  agency_csv_row_idx: '17'
+  scope: task

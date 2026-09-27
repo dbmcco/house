@@ -1,0 +1,32 @@
+id: dc69de92301369d00361ee90cceee83e489413b155b724fd53eda8740ec7b6d9
+name: extract-chronological-structure
+description: Extract chronological structure from transcripts or meeting notes
+domain_specificity: 40
+domain:
+- analysis
+- management
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline Extract chronological structure from transcripts or meeting notes
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:06.554876Z
+access_control:
+  owner: bundled-starter
+  policy: open
+domain_tags:
+- analysis
+- management
+metadata:
+  domain_specificity: '40'
+  agency_quality: '100'
+  agency_csv_row_idx: '12'
+  scope: task
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  parent_ids: ''
+  domain_raw: analysis,management

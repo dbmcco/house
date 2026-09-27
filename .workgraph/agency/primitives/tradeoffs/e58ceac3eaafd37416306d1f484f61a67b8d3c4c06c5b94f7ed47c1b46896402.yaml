@@ -1,0 +1,23 @@
+id: e58ceac3eaafd37416306d1f484f61a67b8d3c4c06c5b94f7ed47c1b46896402
+name: escalate-to-human-after-review-loop-stalls
+description: 'When an automated review loop is not converging: escalate to human rather than continuing to iterate'
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:08.689821Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  parent_ids: ''
+  domain_specificity: '0'
+  agency_csv_row_idx: '402'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  domain_raw: ''
+  agency_quality: '100'
+  scope: task

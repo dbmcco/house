@@ -1,0 +1,25 @@
+id: 7d27baf21d0d4a63b9abb27073b9934364b9c94aa83c3a51f21a3726bc5ece12
+name: distinguish-system-status-from-user-action
+description: Visually or structurally separate system progress messages from points where the user must act or decide
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline Visually or structurally separate system progress messages from points where the user must act or decide
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:09.278068Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  agency_quality: '100'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  agency_csv_row_idx: '530'
+  domain_raw: ''
+  scope: task
+  domain_specificity: '0'
+  parent_ids: ''

@@ -1,0 +1,23 @@
+id: 4d6dcd307f5274aa6fb069452e448081578f7558376dc9fbb19d34f8aaec8f8b
+name: one-good-example-over-many-partial
+description: 'When choosing between one fully worked example and several partially worked examples: complete the single example'
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:09.424566Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  parent_ids: ''
+  domain_raw: ''
+  agency_csv_row_idx: '564'
+  domain_specificity: '0'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  scope: task
+  agency_quality: '100'

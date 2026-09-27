@@ -1,0 +1,26 @@
+id: f7189894e9eba3278f3c28ff823cf610b8987ff6d2335b2d1c1e660dc7b8bc1e
+name: evaluate-from-multiple-perspectives
+description: Evaluate completed output from multiple distinct stakeholder or expert perspectives before delivering
+domain_specificity: 15
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline Evaluate completed output from multiple distinct stakeholder or expert perspectives before delivering
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:06.545094Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  parent_ids: ''
+  domain_raw: ''
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  agency_csv_row_idx: '10'
+  domain_specificity: '15'
+  scope: task
+  agency_quality: '100'

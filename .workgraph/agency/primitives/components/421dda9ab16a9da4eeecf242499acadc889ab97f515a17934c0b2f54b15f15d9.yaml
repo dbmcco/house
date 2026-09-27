@@ -1,0 +1,26 @@
+id: 421dda9ab16a9da4eeecf242499acadc889ab97f515a17934c0b2f54b15f15d9
+name: identify-key-points-from-unstructured-material
+description: Identify the most important points from unstructured source material
+domain_specificity: 15
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline Identify the most important points from unstructured source material
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:06.505355Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  domain_specificity: '15'
+  domain_raw: ''
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  parent_ids: ''
+  agency_csv_row_idx: '3'
+  agency_quality: '100'
+  scope: task

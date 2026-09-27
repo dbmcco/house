@@ -1,0 +1,29 @@
+id: 38b9471b257f74d0502c0bf07c98b222aa3756302753462bcf593447e858b275
+name: simulated-interface-walkthrough-with-ux-findings
+description: Return a simulated walkthrough showing progressive screen state, typographic layers, exact text, user input with reasoning, and UX findings
+domain_specificity: 40
+domain:
+- software
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:08.611462Z
+access_control:
+  owner: bundled-starter
+  policy: open
+requires_human_oversight: true
+domain_tags:
+- software
+metadata:
+  domain_specificity: '40'
+  agency_quality: '100'
+  parent_ids: ''
+  scope: task
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  domain_raw: software
+  agency_csv_row_idx: '388'

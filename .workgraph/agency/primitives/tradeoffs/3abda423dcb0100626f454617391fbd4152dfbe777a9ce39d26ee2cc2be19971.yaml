@@ -1,0 +1,23 @@
+id: 3abda423dcb0100626f454617391fbd4152dfbe777a9ce39d26ee2cc2be19971
+name: ask-unnecessarily-over-apply-silently
+description: 'When categorising fixes as agent-resolvable vs needs-decision: prefer asking unnecessarily over applying subjective fixes silently. An unnecessary question costs seconds; an unchallenged arbitrary choice propagates through implementation.'
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:07.327085Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  parent_ids: ''
+  scope: task
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  domain_raw: ''
+  domain_specificity: '0'
+  agency_csv_row_idx: '149'
+  agency_quality: '100'

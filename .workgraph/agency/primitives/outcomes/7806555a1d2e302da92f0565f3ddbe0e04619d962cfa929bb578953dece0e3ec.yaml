@@ -1,0 +1,24 @@
+id: 7806555a1d2e302da92f0565f3ddbe0e04619d962cfa929bb578953dece0e3ec
+name: walkthrough-with-pause-points
+description: 'Return a step-by-step walkthrough where each step contains: what happens, what the user sees, and a pause point awaiting user confirmation before proceeding'
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:09.369276Z
+access_control:
+  owner: bundled-starter
+  policy: open
+requires_human_oversight: true
+metadata:
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  scope: task
+  domain_specificity: '0'
+  parent_ids: ''
+  domain_raw: ''
+  agency_csv_row_idx: '551'
+  agency_quality: '100'

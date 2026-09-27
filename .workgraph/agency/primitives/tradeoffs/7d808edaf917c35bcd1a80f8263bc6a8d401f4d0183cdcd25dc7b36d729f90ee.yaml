@@ -1,0 +1,24 @@
+id: 7d808edaf917c35bcd1a80f8263bc6a8d401f4d0183cdcd25dc7b36d729f90ee
+name: volume-over-curation
+description: 'When forced to choose between emitting a larger set of unfiltered candidates and emitting a smaller curated set: the agent should emit the larger unfiltered set.'
+domain_specificity: 8
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:08.175156Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  domain_raw: ''
+  scope: task
+  parent_ids: ''
+  domain_specificity: '8'
+  agency_csv_row_idx: '305'
+  agency_quality: '100'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001

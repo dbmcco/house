@@ -1,0 +1,29 @@
+id: ceb7aaf2701a9b52726b34e82f0f4d6da95f8199bf0fa242ca122ebc7f84f9f3
+name: stat-arb-pair-basket
+description: 'Pairs/baskets for stat-arb: Engle-Granger cointegration p<=0.05 over configured lookback; mean-reverting spread at target holding period; both legs borrowable and liquid'
+domain_specificity: 90
+domain:
+- trading
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:07.715943Z
+access_control:
+  owner: bundled-starter
+  policy: open
+requires_human_oversight: true
+domain_tags:
+- trading
+metadata:
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  domain_raw: trading
+  scope: task
+  domain_specificity: '90'
+  agency_quality: '100'
+  parent_ids: ''
+  agency_csv_row_idx: '221'

@@ -1,0 +1,30 @@
+id: b2720a8e85bc1a3bb91d0c3f608f9b86c1845b2a28d5c4bc2ce0a8471d0d8ebd
+name: solve-portfolio-optimisation
+description: Solve constrained mean-variance optimisation given alpha vector, covariance model, factor exposures, and active constraints; output target weight vector
+domain_specificity: 88
+domain:
+- trading
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline Solve constrained mean-variance optimisation given alpha vector, covariance model, factor exposures, and active constraints; output target weight vector
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:07.670001Z
+access_control:
+  owner: bundled-starter
+  policy: open
+domain_tags:
+- trading
+metadata:
+  agency_quality: '100'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  domain_raw: trading
+  domain_specificity: '88'
+  agency_csv_row_idx: '213'
+  scope: task
+  parent_ids: ''

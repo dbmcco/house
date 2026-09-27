@@ -1,0 +1,24 @@
+id: 2819a078045ee5aa7447808784f462410a26234d48afb32e0a13cae78d395272
+name: automatic-when-deterministic-reversible-internal
+description: 'When a step is deterministic, reversible, and internal: proceed without a human gate. Adding unnecessary gates trains the user to rubber-stamp, which degrades the signal value of gates that matter.'
+quality: 80
+scope: meta
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 0.8
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:09.144701Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  domain_raw: ''
+  scope: meta
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  agency_csv_row_idx: '505'
+  domain_specificity: '0'
+  agency_quality: '80'
+  parent_ids: ''

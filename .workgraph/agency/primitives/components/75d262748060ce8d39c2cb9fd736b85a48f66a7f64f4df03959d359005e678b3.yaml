@@ -1,0 +1,26 @@
+id: 75d262748060ce8d39c2cb9fd736b85a48f66a7f64f4df03959d359005e678b3
+name: protect-high-scoring-passages
+description: Name passages scoring 9+ in the generator prompt and constrain edits within them to words or sentences containing a specific identified violation
+domain_specificity: 25
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline Name passages scoring 9+ in the generator prompt and constrain edits within them to words or sentences containing a specific identified violation
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:09.051642Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  agency_csv_row_idx: '488'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  domain_specificity: '25'
+  scope: task
+  parent_ids: ''
+  domain_raw: ''
+  agency_quality: '100'

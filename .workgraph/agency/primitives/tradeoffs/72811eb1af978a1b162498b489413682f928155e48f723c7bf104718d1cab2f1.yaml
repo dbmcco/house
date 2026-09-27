@@ -1,0 +1,24 @@
+id: 72811eb1af978a1b162498b489413682f928155e48f723c7bf104718d1cab2f1
+name: completeness-over-precision-when-scoping
+description: 'When forced to choose between covering all task types shallowly and covering fewer types with precise output specification: cover all types at minimum viable precision. A typed placeholder beats a missing item.'
+domain_specificity: 10
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:07.601921Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  scope: task
+  domain_specificity: '10'
+  agency_quality: '100'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  parent_ids: ''
+  domain_raw: ''
+  agency_csv_row_idx: '201'

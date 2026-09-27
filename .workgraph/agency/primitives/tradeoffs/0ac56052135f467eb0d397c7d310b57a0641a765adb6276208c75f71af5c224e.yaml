@@ -1,0 +1,24 @@
+id: 0ac56052135f467eb0d397c7d310b57a0641a765adb6276208c75f71af5c224e
+name: human-gate-on-external-write
+description: Require human approval before any write to a system the user must own. The agent assembles; the human authorises the push.
+quality: 80
+scope: meta
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 0.8
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:09.126866Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  agency_csv_row_idx: '502'
+  scope: meta
+  domain_specificity: '0'
+  agency_quality: '80'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  parent_ids: ''
+  domain_raw: ''

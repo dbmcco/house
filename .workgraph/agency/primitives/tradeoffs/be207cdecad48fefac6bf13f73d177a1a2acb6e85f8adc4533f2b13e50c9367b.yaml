@@ -1,0 +1,24 @@
+id: be207cdecad48fefac6bf13f73d177a1a2acb6e85f8adc4533f2b13e50c9367b
+name: gate-format-ranked-list-for-selection
+description: Present selection tasks as numbered lists ordered best-first. This format lets the user reply with just a number.
+quality: 80
+scope: meta
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 0.8
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:09.150494Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  agency_quality: '80'
+  agency_csv_row_idx: '506'
+  domain_specificity: '0'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  parent_ids: ''
+  domain_raw: ''
+  scope: meta

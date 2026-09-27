@@ -1,0 +1,34 @@
+id: 34764379452e1434e995f0aeb7df2f1986bba40fd596b24abbf039daae19a0a3
+name: Working, tested code
+description: Working, tested code
+domain_specificity: 70
+domain:
+- software
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 2
+  avg_score: 0.89
+  evaluations:
+  - score: 0.89
+    task_id: aeac-01-enphase-upstream-audit
+    timestamp: 2026-06-21T22:32:01.006431+00:00
+    context_id: 02e879681e52e0a384106169be043416c4d946e850ab26b2269c57681b52a6e7
+  - score: 0.89
+    task_id: aeac-01-enphase-upstream-audit
+    timestamp: 2026-06-21T22:32:32.283175+00:00
+    context_id: 02e879681e52e0a384106169be043416c4d946e850ab26b2269c57681b52a6e7
+lineage:
+  generation: 0
+  created_by: human
+  created_at: 2026-06-21T22:07:06.047185Z
+access_control:
+  owner: local
+  policy: open
+requires_human_oversight: true
+domain_tags:
+- software
+metadata:
+  scope: task
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  domain_specificity: '70'

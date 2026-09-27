@@ -1,0 +1,30 @@
+id: 378e42a7ecd41359ee8645ab80e96592d19197641c385dc91fca44c81f25f803
+name: assess-auction-liquidity
+description: 'Score each name''s expected auction quality: projected volume, participation rate, spread, and impact cost per unit'
+domain_specificity: 88
+domain:
+- trading
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline 'Score each name''s expected auction quality: projected volume, participation rate, spread, and impact cost per unit'
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:07.639796Z
+access_control:
+  owner: bundled-starter
+  policy: open
+domain_tags:
+- trading
+metadata:
+  agency_quality: '100'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  parent_ids: ''
+  domain_raw: trading
+  agency_csv_row_idx: '208'
+  domain_specificity: '88'
+  scope: task

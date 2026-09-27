@@ -1,0 +1,51 @@
+id: e0730d786dc2a955250f22a1724cfb7bef9fa4d3aa835ceb23b41a4bfe8cec20
+name: rubric-interpretation
+description: Parse and apply an explicit rubric provided with the task. Maps to rubric specification spectrum levels 1–4.
+domain_specificity: 10
+domain:
+- general
+scope: meta:evaluator
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: novel
+content: !name rubric-interpretation
+performance:
+  task_count: 6
+  avg_score: 1.0
+  evaluations:
+  - score: 1.0
+    task_id: .evaluate-aeac-root
+    timestamp: 2026-06-21T22:19:24.345007+00:00
+    context_id: fb055c2d9dd6a1feebdb5310814794efcdb8b9df7ba434379bda6bea520b11cd
+  - score: 1.0
+    task_id: .evaluate-aeac-root
+    timestamp: 2026-06-21T22:19:24.490966+00:00
+    context_id: fb055c2d9dd6a1feebdb5310814794efcdb8b9df7ba434379bda6bea520b11cd
+  - score: 1.0
+    task_id: .evaluate-aeac-00-registry-preflight
+    timestamp: 2026-06-21T22:24:27.621230+00:00
+    context_id: fb055c2d9dd6a1feebdb5310814794efcdb8b9df7ba434379bda6bea520b11cd
+  - score: 1.0
+    task_id: .evaluate-aeac-00-registry-preflight
+    timestamp: 2026-06-21T22:24:27.761953+00:00
+    context_id: fb055c2d9dd6a1feebdb5310814794efcdb8b9df7ba434379bda6bea520b11cd
+  - score: 1.0
+    task_id: .evaluate-aeac-01-enphase-upstream-audit
+    timestamp: 2026-06-21T22:32:32.403275+00:00
+    context_id: fb055c2d9dd6a1feebdb5310814794efcdb8b9df7ba434379bda6bea520b11cd
+  - score: 1.0
+    task_id: .evaluate-aeac-01-enphase-upstream-audit
+    timestamp: 2026-06-21T22:32:32.542257+00:00
+    context_id: fb055c2d9dd6a1feebdb5310814794efcdb8b9df7ba434379bda6bea520b11cd
+lineage:
+  generation: 0
+  created_by: human
+  created_at: 2026-06-21T22:07:05.849032Z
+access_control:
+  owner: local
+  policy: open
+domain_tags:
+- general
+metadata:
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  domain_specificity: '10'
+  scope: meta:evaluator

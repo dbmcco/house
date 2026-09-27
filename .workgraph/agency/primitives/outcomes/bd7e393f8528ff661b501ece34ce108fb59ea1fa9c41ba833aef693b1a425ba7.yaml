@@ -1,0 +1,25 @@
+id: bd7e393f8528ff661b501ece34ce108fb59ea1fa9c41ba833aef693b1a425ba7
+name: common-mistakes-from-manual-run
+description: Document common mistakes in the skill based on actual errors made during the manual execution, not hypothetical ones.
+quality: 80
+scope: meta
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 0.8
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:09.206715Z
+access_control:
+  owner: bundled-starter
+  policy: open
+requires_human_oversight: true
+metadata:
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  agency_csv_row_idx: '517'
+  parent_ids: ''
+  scope: meta
+  domain_specificity: '0'
+  agency_quality: '80'
+  domain_raw: ''

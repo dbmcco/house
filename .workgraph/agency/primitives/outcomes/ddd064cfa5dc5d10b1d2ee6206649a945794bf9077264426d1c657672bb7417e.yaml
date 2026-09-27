@@ -1,0 +1,31 @@
+id: ddd064cfa5dc5d10b1d2ee6206649a945794bf9077264426d1c657672bb7417e
+name: delivery-risk-assessment
+description: 'Return a delivery risk assessment with: hidden scope items (unlisted tasks), test breakage surface (file count and names), rollback plan (reversible | irreversible per change), and integration seam gaps between parallel build steps. End with a verdict: ready to ship or what must be resolved first.'
+domain_specificity: 55
+domain:
+- software
+- management
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:07.279113Z
+access_control:
+  owner: bundled-starter
+  policy: open
+requires_human_oversight: true
+domain_tags:
+- software
+- management
+metadata:
+  agency_quality: '100'
+  scope: task
+  parent_ids: ''
+  domain_raw: software,management
+  agency_csv_row_idx: '141'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  domain_specificity: '55'

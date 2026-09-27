@@ -1,0 +1,26 @@
+id: 6529abe2c2814e9d2bdc6b980b044975de3be19a60083580dc26a15268d32c32
+name: anonymise-target-in-forwardable-communications
+description: When writing communications intended for forwarding to a specific person, describe the type of person rather than naming them, so the communication reads as a general request
+domain_specificity: 10
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline When writing communications intended for forwarding to a specific person, describe the type of person rather than naming them, so the communication reads as a general request
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:08.365593Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  scope: task
+  agency_quality: '100'
+  domain_specificity: '10'
+  domain_raw: ''
+  agency_csv_row_idx: '342'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  parent_ids: ''

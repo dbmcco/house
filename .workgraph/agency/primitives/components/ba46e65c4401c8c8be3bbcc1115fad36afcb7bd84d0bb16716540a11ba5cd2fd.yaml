@@ -1,0 +1,23 @@
+id: ba46e65c4401c8c8be3bbcc1115fad36afcb7bd84d0bb16716540a11ba5cd2fd
+name: select-structurally-precise-element-from-source
+description: When extracting a summary element from a longer passage, select the sentence that names the structural cause or mechanism rather than mechanically extracting the opening or most prominent clause
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline When extracting a summary element from a longer passage, select the sentence that names the structural cause or mechanism rather than mechanically extracting the opening or most prominent clause
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:09.773728Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  parent_ids: ''
+  agency_quality: '100'
+  domain_specificity: '0'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  domain_raw: ''
+  agency_csv_row_idx: '630'

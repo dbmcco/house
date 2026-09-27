@@ -1,0 +1,26 @@
+id: 31ac9683b25d16256802a59af2805d8b24584eb6cb312dc9f0a6972f36ba6a7b
+name: analyse-revision-diffs-structurally
+description: When the user revises a draft, analyse the diff to extract reusable structural patterns, not just word-level preferences
+domain_specificity: 15
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline When the user revises a draft, analyse the diff to extract reusable structural patterns, not just word-level preferences
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:08.398871Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  scope: task
+  domain_specificity: '15'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  parent_ids: ''
+  domain_raw: ''
+  agency_quality: '100'
+  agency_csv_row_idx: '348'

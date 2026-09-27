@@ -1,0 +1,30 @@
+id: 4f47aa108a45594327f72fa6459c1f5b082c992e829854099dadb7efe1d9bbe4
+name: attribute-insights-to-actual-scope
+description: 'When a cross-session insight appears during description of a specific session: attribute it to the cross-session scope, not to the specific session where it is mentioned'
+domain_specificity: 25
+domain:
+- writing
+- analysis
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:07.148373Z
+access_control:
+  owner: bundled-starter
+  policy: open
+domain_tags:
+- writing
+- analysis
+metadata:
+  domain_raw: writing,analysis
+  agency_quality: '100'
+  domain_specificity: '25'
+  scope: task
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  agency_csv_row_idx: '118'
+  parent_ids: ''

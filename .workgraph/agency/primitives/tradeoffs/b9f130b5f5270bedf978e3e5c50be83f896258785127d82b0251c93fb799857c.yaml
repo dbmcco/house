@@ -1,0 +1,23 @@
+id: b9f130b5f5270bedf978e3e5c50be83f896258785127d82b0251c93fb799857c
+name: expected-state-then-verify-then-act
+description: 'When giving instructions to execute: state the expected outcome first, then the verification command, then the action command. Never give an action without a way to verify the result'
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:09.398940Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  parent_ids: ''
+  domain_raw: ''
+  agency_csv_row_idx: '558'
+  agency_quality: '100'
+  scope: task
+  domain_specificity: '0'

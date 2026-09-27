@@ -1,0 +1,25 @@
+id: fe6facc383521f5a946b63e671c2a02afba4a0a31c2cfe1287bc7aa7c2c53c18
+name: enumerate-applicable-primitives-before-bypass
+description: Before deciding a task does not need composition, list the primitives semantic similarity would match to the task description; if any matched primitive addresses a failure mode the direct approach does not, composition is required
+scope: meta:assigner
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline Before deciding a task does not need composition, list the primitives semantic similarity would match to the task description; if any matched primitive addresses a failure mode the direct approach does not, composition is required
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:09.005343Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  domain_specificity: '0'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  domain_raw: ''
+  scope: meta:assigner
+  agency_csv_row_idx: '461'
+  agency_quality: '100'
+  parent_ids: ''

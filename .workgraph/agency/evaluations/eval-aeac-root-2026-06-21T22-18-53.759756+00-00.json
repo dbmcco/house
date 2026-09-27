@@ -1,0 +1,19 @@
+{
+  "id": "flip-aeac-root-2026-06-21T22-18-53.759756+00-00",
+  "task_id": "aeac-root",
+  "agent_id": "79ba3db989872efc9eba2fab3611f28d3d518e782e53684539c3212bb661a9f8",
+  "role_id": "08c5ab2817b91a9cf55f6d32dff666c2ec08d264d5d573e26b1c2741278f6ff0",
+  "tradeoff_id": "05fcbcd2a9341fc90a6f8cdd87bbedbf0cead0a35b75d7cf8cf26cee6432675a",
+  "score": 0.45,
+  "dimensions": {
+    "semantic_match": 0.74,
+    "requirement_coverage": 0.24,
+    "hallucination_rate": 0.82,
+    "specificity_match": 0.38
+  },
+  "notes": "Same broad AEAC planning-anchor task and the key constraints of validating the final plan and not editing application code are present. However, the inferred version invents many implementation-oriented requirements and plan contents that are not in the actual contract, while missing several explicit contract details like the specific read-first files, drift commands, agency profile/fallback, and rollback guidance.\n\nFLIP metadata: {\"comparison_model\":\"gpt-5.4-mini\",\"comparison_source\":\"task-model\",\"inference_model\":\"gpt-5.4-mini\",\"inference_source\":\"task-model\",\"inferred_prompt\":\"Prepare the AEAC final implementation root contract for the House repo: anchor the approved PlanForge plan for the Adaptive Enphase Autonomous Controller in the energy module, and do not edit application code in this turn. Validate the final plan artifact at `.workgraph/planforge/20260621-175434/plan.final.json` and make sure it becomes the executable Speedrift workgraph for later implementation.\\n\\nThe plan must be Speedrift-native and tests-first. It should start with preflight validation of the central model-route registry and official Enphase API/auth/endpoint capabilities before any control implementation can run. It must split the work into small, paired test and implementation nodes for each AEAC layer: local state freshness/monotonicity, conditioning hysteresis/dwell, rule arbitration, adaptive stability, command idempotency/expiry, and simulator integration.\\n\\nThe plan must constrain command dispatch to verified Enphase configuration intents only. Unsupported raw hardware switching must be downgraded to simulator-only or no-op intent behavior. It must preserve House repo boundaries: transient event bus only, energy-local persistence only, explicit module contracts/events, and no hidden imports into property, finance, or core domain logic. It must also avoid creating `energy/src/aeint` or any other out-of-scope AEAC path.\\n\\nInclude explicit repo-shape and cleanup safeguards for known hazards such as simulator prototype defects, module boundary drift, and the aeint typo risk. Because V1 has no UI, the plan must record an explicit UX waiver rather than omit UX coverage. It must also include Agency usage and fallback, roborev/review obligations, a bounded adversarial review focused on fail-safe behavior, endpoint overclaims, oscillation prevention, and cross-module coupling, plus fix loops, drift gates, and final handoff criteria.\\n\\nAcceptance criteria: the final PlanForge plan validates successfully, the plan remains consistent with the AEAC end-state contract, and no application code is edited by this planning node.\"}",
+  "evaluator": "flip:gpt-5.4-mini+gpt-5.4-mini",
+  "timestamp": "2026-06-21T22:18:53.759756+00:00",
+  "model": "gpt-5.4-mini",
+  "source": "flip"
+}

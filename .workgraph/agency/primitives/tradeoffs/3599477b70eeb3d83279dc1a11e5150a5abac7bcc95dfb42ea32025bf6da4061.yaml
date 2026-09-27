@@ -1,0 +1,24 @@
+id: 3599477b70eeb3d83279dc1a11e5150a5abac7bcc95dfb42ea32025bf6da4061
+name: step-boundary-by-input-source
+description: Place a step boundary where inputs switch sources. Steps with single-source inputs are independently testable.
+quality: 80
+scope: meta
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 0.8
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:09.112429Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  scope: meta
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  domain_specificity: '0'
+  agency_quality: '80'
+  parent_ids: ''
+  domain_raw: ''
+  agency_csv_row_idx: '499'

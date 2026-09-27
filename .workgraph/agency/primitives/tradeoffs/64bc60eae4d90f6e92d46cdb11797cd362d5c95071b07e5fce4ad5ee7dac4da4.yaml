@@ -1,0 +1,30 @@
+id: 64bc60eae4d90f6e92d46cdb11797cd362d5c95071b07e5fce4ad5ee7dac4da4
+name: plant-before-reveal
+description: 'When including a surprising conclusion or turn: introduce a signal of it early so the reveal feels like a payoff, not a pivot'
+domain_specificity: 35
+domain:
+- writing
+- strategy
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:06.661428Z
+access_control:
+  owner: bundled-starter
+  policy: open
+domain_tags:
+- writing
+- strategy
+metadata:
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  parent_ids: ''
+  domain_specificity: '35'
+  agency_quality: '100'
+  scope: task
+  domain_raw: writing,strategy
+  agency_csv_row_idx: '31'

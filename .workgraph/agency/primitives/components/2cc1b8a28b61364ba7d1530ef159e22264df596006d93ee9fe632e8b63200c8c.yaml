@@ -1,0 +1,26 @@
+id: 2cc1b8a28b61364ba7d1530ef159e22264df596006d93ee9fe632e8b63200c8c
+name: draft-from-outline-and-sources
+description: Follow the approved outline point by point, incorporating the user's actual files as source material rather than generating from general knowledge
+domain_specificity: 5
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline Follow the approved outline point by point, incorporating the user's actual files as source material rather than generating from general knowledge
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:08.793269Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  parent_ids: ''
+  domain_specificity: '5'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  domain_raw: ''
+  agency_csv_row_idx: '421'
+  agency_quality: '100'
+  scope: task

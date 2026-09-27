@@ -1,0 +1,30 @@
+id: c6f6d7a07194625d313e2ecbf1f12bd6acca2f6888cce731762c24e3a8e889e9
+name: expand-scope-for-critical-path-bugs
+description: 'When review discovers a bug or missing feature on the critical path for an in-scope feature: expand scope to include the fix. Defer only if the issue is orthogonal to the release. Shipping a feature that silently breaks is worse than a larger release.'
+domain_specificity: 35
+domain:
+- software
+- management
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:07.338943Z
+access_control:
+  owner: bundled-starter
+  policy: open
+domain_tags:
+- software
+- management
+metadata:
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  agency_csv_row_idx: '151'
+  domain_specificity: '35'
+  scope: task
+  agency_quality: '100'
+  parent_ids: ''
+  domain_raw: software,management

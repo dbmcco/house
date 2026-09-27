@@ -1,0 +1,23 @@
+id: 7be92c3cedde4ba4e9e2da2788fc60bbd2fd6f5d44b6ae673c0c75275dc25b03
+name: minimal-public-surface-over-full-disclosure
+description: 'When forced to choose between exposing internal architecture and providing sufficient user documentation: document only what requesters need to integrate (endpoints, schemas, CLI flags, migration steps), not how the system works internally.'
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:09.257285Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  parent_ids: ''
+  domain_raw: ''
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  agency_csv_row_idx: '526'
+  domain_specificity: '0'
+  agency_quality: '100'
+  scope: task

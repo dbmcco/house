@@ -1,0 +1,25 @@
+id: 9b1b877ce27b0a706413d28fff23a4906c99b4df05320f384207c0829bda1124
+name: explain-causal-mechanism-not-just-outcome
+description: Explain WHY something happens (the mechanism) not just WHAT happens (the outcome); trace the causal chain step by step
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline Explain WHY something happens (the mechanism) not just WHAT happens (the outcome); trace the causal chain step by step
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:09.339769Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  domain_specificity: '0'
+  scope: task
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  parent_ids: ''
+  domain_raw: ''
+  agency_csv_row_idx: '544'
+  agency_quality: '100'

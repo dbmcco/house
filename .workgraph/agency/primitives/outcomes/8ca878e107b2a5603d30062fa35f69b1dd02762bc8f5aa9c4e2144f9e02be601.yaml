@@ -1,0 +1,29 @@
+id: 8ca878e107b2a5603d30062fa35f69b1dd02762bc8f5aa9c4e2144f9e02be601
+name: documentation-release-review-report
+description: Return review covering routing, accuracy, completeness, and cross-doc consistency
+domain_specificity: 25
+domain:
+- software
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:08.627842Z
+access_control:
+  owner: bundled-starter
+  policy: open
+requires_human_oversight: true
+domain_tags:
+- software
+metadata:
+  agency_csv_row_idx: '391'
+  agency_quality: '100'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  domain_raw: software
+  domain_specificity: '25'
+  scope: task
+  parent_ids: ''

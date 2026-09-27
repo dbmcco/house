@@ -1,0 +1,30 @@
+id: 8be4426d1914b85158d05c872580fb3b684b956e0e76950fe276daaee3a0331e
+name: report-without-editorial-admiration
+description: 'When tempted to comment on how an insight was reached or the quality of a group''s process: report what happened and what was concluded; do not add evaluative framing about the process itself'
+domain_specificity: 25
+domain:
+- writing
+- management
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:07.159999Z
+access_control:
+  owner: bundled-starter
+  policy: open
+domain_tags:
+- writing
+- management
+metadata:
+  agency_csv_row_idx: '120'
+  scope: task
+  agency_quality: '100'
+  domain_raw: writing,management
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  domain_specificity: '25'
+  parent_ids: ''

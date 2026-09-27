@@ -1,0 +1,29 @@
+id: 52a4bd280c65a7f2fd755336ba85e5192604238dfafdcbafbe51ed5d1d7eb160
+name: pause-for-author-on-subjective-editorial-choices
+description: 'When a proposed editorial change could be resolved by the agent or requires a subjective authorial choice: present it as a decision question with 2-3 options and trade-offs rather than choosing autonomously, because wasted prose work on a wrong subjective assumption costs more than the delay of asking'
+quality: 90
+domain_specificity: 20
+domain:
+- writing
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 0.9
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:09.605588Z
+access_control:
+  owner: bundled-starter
+  policy: open
+domain_tags:
+- writing
+metadata:
+  scope: task
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  agency_quality: '90'
+  domain_specificity: '20'
+  domain_raw: writing
+  agency_csv_row_idx: '600'
+  parent_ids: ''

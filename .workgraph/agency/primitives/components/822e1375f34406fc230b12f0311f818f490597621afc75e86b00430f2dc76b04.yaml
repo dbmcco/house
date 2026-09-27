@@ -1,0 +1,25 @@
+id: 822e1375f34406fc230b12f0311f818f490597621afc75e86b00430f2dc76b04
+name: connect-to-audience-motivation
+description: State why the audience should care about this explanation before delivering it; link the concept to a problem they face or a question they have
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline State why the audience should care about this explanation before delivering it; link the concept to a problem they face or a question they have
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:09.356730Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  domain_raw: ''
+  agency_quality: '100'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  domain_specificity: '0'
+  parent_ids: ''
+  agency_csv_row_idx: '548'
+  scope: task

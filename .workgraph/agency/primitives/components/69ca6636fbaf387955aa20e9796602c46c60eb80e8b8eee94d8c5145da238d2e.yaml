@@ -1,0 +1,91 @@
+id: 69ca6636fbaf387955aa20e9796602c46c60eb80e8b8eee94d8c5145da238d2e
+name: composition-cache-search
+description: Query the composition cache for pre-composed agents, rank by fit score, return best match. Used in performance mode.
+domain_specificity: 10
+domain:
+- general
+scope: meta:assigner
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: novel
+content: !name composition-cache-search
+performance:
+  task_count: 16
+  avg_score: 0.44175
+  evaluations:
+  - score: 0.5
+    task_id: .assign-aeac-05-conditioning-tests
+    timestamp: 2026-06-21T22:17:24.159298+00:00
+    context_id: 08c5ab2817b91a9cf55f6d32dff666c2ec08d264d5d573e26b1c2741278f6ff0
+  - score: 0.5
+    task_id: .assign-aeac-02-contract-tests
+    timestamp: 2026-06-21T22:17:42.933368+00:00
+    context_id: 08c5ab2817b91a9cf55f6d32dff666c2ec08d264d5d573e26b1c2741278f6ff0
+  - score: 0.45
+    task_id: aeac-root
+    timestamp: 2026-06-21T22:18:53.759756+00:00
+    context_id: 08c5ab2817b91a9cf55f6d32dff666c2ec08d264d5d573e26b1c2741278f6ff0
+  - score: 0.45
+    task_id: aeac-root
+    timestamp: 2026-06-21T22:18:53.938898+00:00
+    context_id: experiment:novel:79ba3db989872efc9eba2fab3611f28d3d518e782e53684539c3212bb661a9f8
+  - score: 0.76
+    task_id: aeac-root
+    timestamp: 2026-06-21T22:19:24.155241+00:00
+    context_id: 08c5ab2817b91a9cf55f6d32dff666c2ec08d264d5d573e26b1c2741278f6ff0
+  - score: 0.76
+    task_id: aeac-root
+    timestamp: 2026-06-21T22:19:24.327514+00:00
+    context_id: experiment:novel:79ba3db989872efc9eba2fab3611f28d3d518e782e53684539c3212bb661a9f8
+  - score: 0.934
+    task_id: aeac-00-registry-preflight
+    timestamp: 2026-06-21T22:23:36.761358+00:00
+    context_id: 08c5ab2817b91a9cf55f6d32dff666c2ec08d264d5d573e26b1c2741278f6ff0
+  - score: 0.934
+    task_id: aeac-00-registry-preflight
+    timestamp: 2026-06-21T22:23:36.939464+00:00
+    context_id: experiment:novel:79ba3db989872efc9eba2fab3611f28d3d518e782e53684539c3212bb661a9f8
+  - score: 0.89
+    task_id: aeac-00-registry-preflight
+    timestamp: 2026-06-21T22:24:27.404817+00:00
+    context_id: 08c5ab2817b91a9cf55f6d32dff666c2ec08d264d5d573e26b1c2741278f6ff0
+  - score: 0.89
+    task_id: aeac-00-registry-preflight
+    timestamp: 2026-06-21T22:24:27.599343+00:00
+    context_id: experiment:novel:79ba3db989872efc9eba2fab3611f28d3d518e782e53684539c3212bb661a9f8
+  - score: 0.0
+    task_id: aeac-02-contract-tests
+    timestamp: 2026-06-21T22:33:03.244671+00:00
+    context_id: 08c5ab2817b91a9cf55f6d32dff666c2ec08d264d5d573e26b1c2741278f6ff0
+  - score: 0.0
+    task_id: aeac-02-contract-tests
+    timestamp: 2026-06-21T22:33:03.440531+00:00
+    context_id: experiment:novel:79ba3db989872efc9eba2fab3611f28d3d518e782e53684539c3212bb661a9f8
+  - score: 0.0
+    task_id: aeac-11-dispatch-tests
+    timestamp: 2026-06-21T22:33:10.028594+00:00
+    context_id: 08c5ab2817b91a9cf55f6d32dff666c2ec08d264d5d573e26b1c2741278f6ff0
+  - score: 0.0
+    task_id: aeac-11-dispatch-tests
+    timestamp: 2026-06-21T22:33:10.221706+00:00
+    context_id: experiment:novel:79ba3db989872efc9eba2fab3611f28d3d518e782e53684539c3212bb661a9f8
+  - score: 0.0
+    task_id: aeac-02-contract-tests
+    timestamp: 2026-06-21T22:33:23.762738+00:00
+    context_id: 08c5ab2817b91a9cf55f6d32dff666c2ec08d264d5d573e26b1c2741278f6ff0
+  - score: 0.0
+    task_id: aeac-02-contract-tests
+    timestamp: 2026-06-21T22:33:23.942993+00:00
+    context_id: experiment:novel:79ba3db989872efc9eba2fab3611f28d3d518e782e53684539c3212bb661a9f8
+lineage:
+  generation: 0
+  created_by: human
+  created_at: 2026-06-21T22:07:05.849027Z
+access_control:
+  owner: local
+  policy: open
+domain_tags:
+- general
+metadata:
+  scope: meta:assigner
+  domain_specificity: '10'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001

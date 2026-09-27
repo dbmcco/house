@@ -1,0 +1,32 @@
+id: 7d51a219b3323f69c7979b5ab1cccebf543dc0c292ad03d2efd833208496b50e
+name: consolidate-specification-constants
+description: Surface all literal values that appear in more than one location in a specification and consolidate them into a single named registry
+domain_specificity: 50
+domain:
+- software
+- writing
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline Surface all literal values that appear in more than one location in a specification and consolidate them into a single named registry
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:07.027936Z
+access_control:
+  owner: bundled-starter
+  policy: open
+domain_tags:
+- software
+- writing
+metadata:
+  domain_raw: software,writing
+  scope: task
+  agency_csv_row_idx: '96'
+  agency_quality: '100'
+  domain_specificity: '50'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  parent_ids: ''

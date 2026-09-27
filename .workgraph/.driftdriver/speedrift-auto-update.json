@@ -1,0 +1,18 @@
+{
+  "refresh_result": {
+    "wrote_agents_md": false,
+    "wrote_amplifier_adapter": false,
+    "wrote_amplifier_autostart_hook": false,
+    "wrote_amplifier_autostart_hooks_json": false,
+    "wrote_claude_code_hooks": false,
+    "wrote_claude_md": false,
+    "wrote_opencode_hooks": false,
+    "wrote_session_driver_executor": true,
+    "wrote_session_driver_runner": false
+  },
+  "signature": {
+    "head": "a3003ce5bf6e3e2f25273ca1eeaa59a36971a927",
+    "mode": "git",
+    "status_hash": "5ae974dd710bab669bc553943ed9d4f40d3bc8f176e4a6e475d5545816123209"
+  }
+}

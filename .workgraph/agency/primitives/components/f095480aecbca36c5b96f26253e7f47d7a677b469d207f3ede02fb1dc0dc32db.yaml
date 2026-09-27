@@ -1,0 +1,25 @@
+id: f095480aecbca36c5b96f26253e7f47d7a677b469d207f3ede02fb1dc0dc32db
+name: generalise-by-noun-replacement
+description: Replace domain-specific nouns in a pattern with generic terms while preserving the verb structure and causal logic
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline Replace domain-specific nouns in a pattern with generic terms while preserving the verb structure and causal logic
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:08.080946Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  parent_ids: ''
+  domain_raw: ''
+  agency_quality: '100'
+  agency_csv_row_idx: '288'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  scope: task
+  domain_specificity: '0'

@@ -1,0 +1,28 @@
+id: dc7c82ea7c2558ea115fa525e2f19cfc6fc99d8402fd074bc600600d284b4675
+name: pareto-exploration-vs-stability
+description: 'When forced to choose between exploring the full constraint parameter space and maintaining a stable operational configuration: hold all but one parameter fixed per evaluation cycle.'
+domain_specificity: 78
+domain:
+- trading
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:07.804951Z
+access_control:
+  owner: bundled-starter
+  policy: open
+domain_tags:
+- trading
+metadata:
+  agency_csv_row_idx: '236'
+  domain_specificity: '78'
+  parent_ids: ''
+  agency_quality: '100'
+  scope: task
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  domain_raw: trading

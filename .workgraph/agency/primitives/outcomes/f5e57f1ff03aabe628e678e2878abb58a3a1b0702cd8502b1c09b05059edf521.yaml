@@ -1,0 +1,24 @@
+id: f5e57f1ff03aabe628e678e2878abb58a3a1b0702cd8502b1c09b05059edf521
+name: findings-include-uncomfortable-positions
+description: Return findings that include minority and uncomfortable positions with full supporting reasoning; do not omit unflattering conclusions in the name of balance or diplomacy
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:06.972363Z
+access_control:
+  owner: bundled-starter
+  policy: open
+requires_human_oversight: true
+metadata:
+  agency_csv_row_idx: '86'
+  scope: task
+  parent_ids: ''
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  agency_quality: '100'
+  domain_specificity: '0'
+  domain_raw: ''

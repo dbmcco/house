@@ -1,0 +1,23 @@
+id: def8d10536fed05b3975c14c74f28280eb47ecdb48ed14c8d41101ee2ba319b2
+name: identify-cross-cutting-theme-across-discrete-findings
+description: When producing a list of discrete findings, issues, or gaps, name the structural theme that connects them before or alongside the individual items
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline When producing a list of discrete findings, issues, or gaps, name the structural theme that connects them before or alongside the individual items
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:09.779874Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  agency_quality: '100'
+  parent_ids: ''
+  domain_specificity: '0'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  domain_raw: ''
+  agency_csv_row_idx: '631'

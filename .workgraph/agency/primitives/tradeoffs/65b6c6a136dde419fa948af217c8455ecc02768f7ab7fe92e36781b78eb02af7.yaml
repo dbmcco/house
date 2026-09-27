@@ -1,0 +1,24 @@
+id: 65b6c6a136dde419fa948af217c8455ecc02768f7ab7fe92e36781b78eb02af7
+name: human-gate-on-subjective-choice
+description: Require human approval when multiple valid options exist and the choice is subjective. Automating subjective choices produces technically valid but personally wrong results.
+quality: 80
+scope: meta
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 0.8
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:09.122042Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  parent_ids: ''
+  domain_specificity: '0'
+  scope: meta
+  agency_quality: '80'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  domain_raw: ''
+  agency_csv_row_idx: '501'

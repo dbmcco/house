@@ -1,0 +1,26 @@
+id: 669a3ea64268c76540018f109e76c40a04632fe874fde3a637f956190c8087eb
+name: decompose-into-small-tasks
+description: Decompose work into tasks small enough to complete and verify independently
+domain_specificity: 15
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline Decompose work into tasks small enough to complete and verify independently
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:06.747181Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  domain_specificity: '15'
+  parent_ids: ''
+  domain_raw: ''
+  scope: task
+  agency_quality: '100'
+  agency_csv_row_idx: '45'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001

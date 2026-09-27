@@ -1,0 +1,25 @@
+id: d6630fb1140cdec2e71139c0fecb4ccce703d07441d10593ba2af39009a84935
+name: signal-fully-inert-composition
+description: The output must include a signal when no selected primitive has semantic relevance to the task, indicating the entire composition is functioning as a passthrough
+domain_specificity: 10
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:08.361143Z
+access_control:
+  owner: bundled-starter
+  policy: open
+requires_human_oversight: true
+metadata:
+  domain_raw: ''
+  agency_csv_row_idx: '341'
+  scope: task
+  agency_quality: '100'
+  parent_ids: ''
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  domain_specificity: '10'

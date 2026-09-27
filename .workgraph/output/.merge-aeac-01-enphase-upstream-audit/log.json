@@ -1,0 +1,19 @@
+[
+  {
+    "timestamp": "2026-06-21T22:31:37.263358+00:00",
+    "actor": "merge-defer",
+    "message": "Deferred merge created: branch=wg/agent-22/aeac-01-enphase-upstream-audit, conflicts=[], agent=agent-22"
+  },
+  {
+    "timestamp": "2026-06-21T22:31:39.515241+00:00",
+    "actor": "agent-23",
+    "user": "braydon",
+    "message": "Spawned by coordinator --executor codex --model default"
+  },
+  {
+    "timestamp": "2026-06-21T22:31:43.395462+00:00",
+    "actor": "agent-23",
+    "user": "braydon",
+    "message": "Agent exited without wg done — entering failed-pending-eval for rescue evaluation"
+  }
+]

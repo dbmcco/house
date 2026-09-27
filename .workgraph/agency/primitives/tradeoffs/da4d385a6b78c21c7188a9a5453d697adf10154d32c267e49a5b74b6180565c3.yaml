@@ -1,0 +1,23 @@
+id: da4d385a6b78c21c7188a9a5453d697adf10154d32c267e49a5b74b6180565c3
+name: resolve-or-defer-never-ignore
+description: 'When an ambiguity is identified: resolve it with a clear spec or explicitly defer it with a forward-compatible placeholder. Never leave it unaddressed.'
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:08.640765Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  parent_ids: ''
+  domain_raw: ''
+  agency_csv_row_idx: '393'
+  scope: task
+  agency_quality: '100'
+  domain_specificity: '0'

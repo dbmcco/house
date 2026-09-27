@@ -1,0 +1,23 @@
+id: 0f54fbd3d1c948af180e73284a4c41d2d8b71c56f52bf6fff95791257363cc45
+name: precision-tooling-over-brute-force
+description: 'When a specialised tool and a general-purpose agent can both complete a subtask: use the specialised tool. Dispatch a general-purpose agent only when no existing tool covers the requirement.'
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:08.712652Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  agency_quality: '100'
+  scope: task
+  domain_specificity: '0'
+  domain_raw: ''
+  parent_ids: ''
+  agency_csv_row_idx: '406'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001

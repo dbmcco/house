@@ -1,0 +1,28 @@
+id: a7fda44a5a2775d643614b4e3f2a0e4bd086030e70f0f580402f479a4cd29af1
+name: provide-context-not-hedges
+description: 'When tempted to hedge a claim: provide specific conditions or caveats instead; vague hedges obscure rather than calibrate precision'
+domain_specificity: 40
+domain:
+- writing
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:06.918111Z
+access_control:
+  owner: bundled-starter
+  policy: open
+domain_tags:
+- writing
+metadata:
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  domain_specificity: '40'
+  domain_raw: writing
+  agency_csv_row_idx: '77'
+  agency_quality: '100'
+  scope: task
+  parent_ids: ''

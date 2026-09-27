@@ -1,0 +1,237 @@
+{
+  "active_agents": {
+    "tmux_monitor": {
+      "available": true,
+      "command": [
+        "tmux-monitor",
+        "status",
+        "--all"
+      ],
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "Repo: house\nRelevant agents: 2 of 36\n\n*** [unknown] house:1.1 (house)\n    title: pi \u00b7 house\n    cwd: ~/projects/experiments/house\n    control: tmux send-keys -t %220\n\n*** [unknown] house:2.1 (house)\n    title: pi\n    cwd: ~/projects/experiments/house\n    control: tmux send-keys -t %221\n\n *  [opencode] folio:1.1 (folio)\n    title: \u03c0 - folio\n    cwd: ~/projects/experiments/paia-program\n    control: tmux send-keys -t %34\n\n *  [unknown] infra:1.1 (infra)\n    title: pi \u00b7 experiments\n    cwd: ~/projects/experiments\n    control: tmux send-keys -t %128\n\n *  [unknown] infra:2.1 (infra)\n    title: pi \u00b7 projects\n    cwd: ~/projects\n    control: tmux send-keys -t %129\n\n *  [codex] keynote:1.1 (keynote)\n    title: keynote-slides-skill | 5h 91% left | weekly 38% left\n    task:   Use the keynote-slides skill to update a deck in /work/synth so it includes the new Edit mode runtime.\n    summary: The agent has been discussing how to make an existing deck editable using the keynote-slides skill. It also explored ensuring the deck is based on the\n    cwd: ~/projects/experiments/keynote-slides-skill\n    control: tmux send-keys -t %56\n\n *  [codex] lfw:1.1 (lfw)\n    title: work | 5h 98% left | weekly 69% left\n    task:   Accessing directory at ~/projects (main)\n    summary: The agent has been working on the 'Dolphin' project, switching between tmux sessions and navigating directories. The current task is accessing the dir\n    cwd: ~/projects/work/lfw\n    control: tmux send-keys -t %20\n\n *  [codex] lfw:2.1 (lfw)\n    title: work | 5h 83% left | weekly 74% left\n    task:   Discussing whether any ReviewFlag should be a true blocker in V1 or if it should just mean 'LFW likely cannot scope/deploy until resolved'.\n    summary: The coding agent has been discussing the implementation of ReviewFlag as a blocker in V1. It suggests that 'blocker' should be advisory/status only, n\n    cwd: ~/projects/work/lfw\n    control: tmux send-keys -t %45\n\n *  [codex] lfw:3.1 (lfw)\n    title: work | 5h 96% left | weekly 65% left\n    task:   handling multiple tmux sessions\n    summary: The coding agent monitor has been working on fixing issues and preparing for deployment. It has been checking local dev servers, running post-checks, \n    cwd: ~/projects/work/lfw\n    control: tmux send-keys -t %55\n\n *  [codex] lfw:4.1 (lfw)\n    title: work | 5h 87% left | weekly 79% left\n    task:   reviewing and editing changes\n    summary: The agent has been working on reviewing and editing changes related to NetSuite/XLSX updates, considering the impact on broader production language. I\n    cwd: ~/projects/work/lfw\n    control: tmux send-keys -t %85\n\n *  [unknown] money:1.1 (money)\n    title: Ga=d,d=A,q=2\n    cwd: ~/projects/experiments/founder-finance\n    control: tmux send-keys -t %82\n\n *  [unknown] mus:1.1 (mus)\n    title: pi\n    cwd: ~/projects\n    control: tmux send-keys -t %182\n\n *  [codex] nav:1.1 (nav)\n    title: work | 5h 89% left | weekly 75% left\n    task:   Round-trip verification of the updated Drive workbook\n    summary: The coding agent has been working on a project to add explicit year bands to charts and convert source-year values to text categories. It verifies the\n    cwd: ~/projects/work/navicyte\n    control: tmux send-keys -t %35\n\n *  [unknown] nav:2.1 (nav)\n    title: pi \u00b7 navicyte\n    cwd: ~/projects/work/navicyte\n    control: tmux send-keys -t %136\n\n *  [unknown] paia:1.1 (paia)\n    title: pi \u00b7 projects\n    cwd: ~/projects\n    control: tmux send-keys -t %132\n\n *  [unknown] paia:2.1 (paia)\n    title: pi\n    cwd: ~/projects\n    control: tmux send-keys -t %133\n\n *  [unknown] paia:3.1 (paia)\n    title: pi \u00b7 projects\n    cwd: ~/projects\n    control: tmux send-keys -t %134\n\n *  [unknown] pi-manager:1.1 (pi-manager)\n    title: pi \u00b7 projects\n    cwd: ~/projects\n    control: tmux send-keys -t %144\n\n *  [codex] speed:1.1 (speed)\n    title: speedrift-ecosystem | 5h 83% left | weekly 82% left\n    task:   compiling Python script\n    summary: Working on a project at ~/projects, switched between tasks, current task: compiling Python script\n    cwd: ~/projects/experiments/speedrift-ecosystem\n    control: tmux send-keys -t %24\n\n *  [codex] state:1.1 (state)\n    title: state-system | 5h 82% left | weekly 51% left\n    task:   Handling freshness and watermarks\n    summary: The agent has been working on the state-system project, focusing on handling freshness and watermarks within the system. It discussed adapters that em\n    cwd: ~/projects/experiments/state-system\n    control: tmux send-keys -t %42\n\n *  [codex] supernote:1.1 (supernote)\n    title: paia-supernote | 5h 58% left | weekly 47% left\n    task:   running final Speedrift check and logging browser verification\n    summary: The coding agent has been working on fixing the refresh button issue in Supernote Organizer. It clicked the Refresh button, ran tests, and committed t\n    cwd: ~/projects/experiments/paia-supernote\n    control: tmux send-keys -t %37\n\n *  [codex] supernote:2.1 (supernote)\n    title: paia-supernote | 5h 77% left | weekly 30% left\n    task:   cleaning up temporary review artifacts\n    summary: The agent has been continuously moving filed pages out of Quick once accepted, keeping only one active scratch page in Quick, and regenerating an inde\n    cwd: ~/projects/experiments/paia-supernote\n    control: tmux send-keys -t %60\n\n *  [unknown] supernote:3.1 (supernote)\n    title: mac.lan\n    cwd: ~/projects/experiments/paia-supernote\n    control: tmux send-keys -t %62\n\n *  [unknown] syn:1.1 (syn)\n    title: pi \u00b7 synth\n    cwd: ~/projects/work/synth\n    control: tmux send-keys -t %135\n\n *  [unknown] syn:2.1 (syn)\n    title: pi \u00b7 synth\n    cwd: ~/projects/work/synth\n    control: tmux send-keys -t %145\n\n *  [unknown] syn:3.1 (syn)\n    title: \u2733 Format Synthyra Seed Deck v3 to match v2\n    cwd: ~/projects/work/synth\n    control: tmux send-keys -t %184\n\n *  [unknown] task:1.1 (task)\n    title: pi \u00b7 wkm\n    cwd: ~/projects/wkm\n    control: tmux send-keys -t %59\n\n *  [codex] task:2.1 (task)\n    title: projects | 5h 99% left | weekly 78% left\n    task:   checking the running processes now to confirm task:3 was already inside Codex\n    summary: The coding agent monitor has been investigating a situation where 'task:3' was already inside Codex when it received that text. The agent updated WKM \n    cwd: ~/projects/wkm\n    control: tmux send-keys -t %79\n\n *  [unknown] task:3.1 (task)\n    title: pi \u00b7 wkm\n    cwd: ~/projects/wkm\n    control: tmux send-keys -t %219\n\n *  [unknown] train:1.1 (train)\n    title: pi\n    cwd: ~/projects/experiments/training-assistant\n    control: tmux send-keys -t %185\n\n *  [codex] ward:1.1 (ward)\n    title: projects | 5h 67% left | weekly 87% left\n    task:   fixing issues\n    summary: The agent has been working on fixing issues related to the gap between controller behavior and stalled/long specialist launches, as well as async fall\n    cwd: ~/projects/experiments/ai-simulations\n    control: tmux send-keys -t %44\n\n *  [codex] ward:2.1 (ward)\n    title: terrain-panel | 5h 80% left | weekly 50% left\n    task:   monitoring the progress of typecheck\n    summary: The agent has been monitoring the progress of a task called 'typecheck' for several hours. The task is related to a project named 'terrain-panel', whi\n    cwd: ~/projects/experiments/ai-simulations/terrain-panel\n    control: tmux send-keys -t %46\n\n *  [unknown] women:1.1 (women)\n    title: pi \u00b7 whealth\n    cwd: ~/projects/experiments/whealth\n    control: tmux send-keys -t %127\n\n *  [unknown] write:1.1 (write)\n    title: pi \u00b7 projects\n    cwd: ~/projects\n    control: tmux send-keys -t %141\n\n *  [unknown] write:2.1 (write)\n    title: pi \u00b7 projects\n    cwd: ~/projects\n    control: tmux send-keys -t %142\n\n *  [unknown] write:3.1 (write)\n    title: pi \u00b7 projects\n    cwd: ~/projects\n    control: tmux send-keys -t %143\n\n"
+    }
+  },
+  "collected_at": "2026-06-21T21:54:10.040747+00:00",
+  "git": {
+    "branch": {
+      "available": true,
+      "command": [
+        "git",
+        "branch",
+        "--show-current"
+      ],
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "main\n"
+    },
+    "recent_commits": {
+      "available": true,
+      "command": [
+        "git",
+        "log",
+        "--oneline",
+        "-5"
+      ],
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "a3003ce docs: align house agent guidance with workspace pattern\n2bf3a92 Initial commit: House ecosystem structure and North Stars\n"
+    },
+    "root": {
+      "available": true,
+      "command": [
+        "git",
+        "rev-parse",
+        "--show-toplevel"
+      ],
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "/Users/braydon/projects/experiments/house\n"
+    },
+    "status": {
+      "available": true,
+      "command": [
+        "git",
+        "status",
+        "--short",
+        "--branch"
+      ],
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "## main...origin/main\n?? core/bus.py\n?? core/bus/\n?? core/docs/\n?? docs/\n?? energy/src/\n"
+    }
+  },
+  "goal": "Implement the Adaptive Enphase Autonomous Controller (AEAC) for the house energy module using the full Speedrift suite, repairing the prior small-model plan end-to-end before implementation.",
+  "guidance_files": [
+    {
+      "content": "# AGENTS.md\n\n- Scope: Applies to this repository subtree.\n- Precedence: Deeper `AGENTS.md` files override this file. System, developer, and user prompts take precedence.\n- Purpose: Agent guidance for the House Digital Twin ecosystem.\n- Practices: Keep edits minimal and scoped; preserve module boundaries; discuss and design before building new behavior.\n- Validation: Documentation-only changes require clarity review. Code changes should use precise repo/module checks relevant to the changed module.\n\n## Planning Gate\n\n- For brainstorm, design, architecture, feature, or module work, read and follow `/Users/braydon/.superpowers/skills/brainstorming/SKILL.md` before implementation.\n- Do not implement, scaffold, edit code, commit, or push feature work until the design direction is approved.\n- If the user says \u201cbrainstorm,\u201d \u201cdiscuss,\u201d \u201cdesign,\u201d \u201cuse superpowers,\u201d or \u201cwe are not building,\u201d stop implementation and return to design discussion.\n\n## Application Boundary\n\nThis repo owns the House Digital Twin ecosystem: a modular home orchestration system that synchronizes domestic operations, energy, finance, property state, and situational awareness.\n\nEach subdirectory is a bounded module with its own domain, state, and purpose. Keep module-local logic inside the module unless a shared contract is explicitly designed.\n\n## Top-Level North Star\n\n**The Ecosystem Orchestrator**\n\n> To orchestrate a unified, event-driven Digital Twin that synchronizes domestic operations, maximizes resource efficiency (energy, finance, time), and provides total situational awareness for the home ecosystem.\n\n## Working Rules\n\n- Keep the event bus transient; do not use it as historical storage.\n- Prefer explicit events and module contracts over cross-module imports or hidden coupling.\n- Keep persistence local to the owning module unless a shared storage boundary is designed.\n- Preserve alignment between root ecosystem purpose and each module\u2019s North Star.\n",
+      "exists": true,
+      "path": "/Users/braydon/projects/experiments/house/AGENTS.md",
+      "type": "file"
+    },
+    {
+      "content": "@../../claude-workspace/memories/base/interaction-style.md\n@../../claude-workspace/memories/base/core-principles.md\n@../../claude-workspace/memories/base/code-standards.md\n@../../claude-workspace/memories/base/version-control.md\n@../../claude-workspace/memories/workflows/tdd.md\n@../../claude-workspace/memories/workflows/llm-driven-development.md\n@../../claude-workspace/memories/workflows/rifts.md\n\n# House Digital Twin\n\nProject context for agents working on the House ecosystem.\n\n## Purpose\n\nBuild a modular home Digital Twin that coordinates energy, property, finance, and core orchestration signals to improve household efficiency, cost, safety, and situational awareness.\n\n## Current Phase\n\nEarly bootstrap and design. Prefer discussion, brainstorming, and clear module contracts before implementation.\n\n## Modules\n\n- `core`: lightweight event routing, module registry, and shared contracts.\n- `energy`: solar, battery, demand, weather, and tariff-aware optimization.\n- `finance`: home expense auditing and total cost of ownership analysis.\n- `property`: maintenance, physical assets, sensors, security, and environmental state.\n\n## Working Rules\n\n- Use the brainstorming superpower before new feature/module work.\n- Keep module state and logic isolated unless a shared boundary is explicitly designed.\n- Treat the event bus as transient coordination, not historical storage.\n- Prefer explicit data contracts and provenance over informal string matching or hidden coupling.\n- Do not optimize one module at the expense of the root House North Star.\n\n## Tech Notes\n\n- Runtime may vary by module: Node.js, Python, or shell as appropriate.\n- Persistence should be module-local until a shared store is designed.\n- Finance integrations should align with TillerHQ / Founder Finance boundaries.\n",
+      "exists": true,
+      "path": "/Users/braydon/projects/experiments/house/CLAUDE.md",
+      "type": "file"
+    },
+    {
+      "content": "# House Project\n\nWelcome to the Home Digital Twin workspace. This project is an orchestrated collection of lightweight, autonomous agents designed to manage and optimize a modern smart home environment.\n\n## Modules\n\n*   **`core`**: The Infrastructure/Kernel (Event routing & registry).\n*   **_`energy`_**: The Energy Observer (Solar/Battery telemetry).\n*   **`property`**: The Property Guardian (Maintenance, Sensors, IoT).\n*   **`finance`**: The Finance Auditor (TillerHQ integration, expense verification).\n\n## Architecture Principles\n- **Event-Driven**: Communication occurs via transient signals on the `workgraph` bus.\n- **Agent-Centric**: Each agent is self-contained and owns its own persistent state.\n- **Lightweight**: Minimal overhead; no centralized heavy database.\n",
+      "exists": true,
+      "path": "/Users/braydon/projects/experiments/house/README.md",
+      "type": "file"
+    },
+    {
+      "content": "# Core Agent (House Kernel)\n\n- Scope: Applies to the `core` module subtree.\n- Precedence: This file adds module-specific guidance under the root House `AGENTS.md`.\n- Purpose: Guidance for the House infrastructure/orchestration module.\n- Practices: Keep the core lightweight; define contracts before implementations; avoid domain logic that belongs in energy, finance, or property.\n- Validation: Use precise module-local checks for changed code.\n\n## Planning Gate\n\nFollow the root House planning gate. For brainstorm, design, architecture, feature, or module work, read and follow `/Users/braydon/.superpowers/skills/brainstorming/SKILL.md` before implementation.\n\n## Alignment\n\n**Aligned with Top-Level North Star:** orchestrate a unified, event-driven Digital Twin for domestic operations, resource efficiency, and situational awareness.\n\n## Sub-Agent North Star\n\n**The Infrastructure Orchestrator**\n\n> To provide a reliable, lightweight coordination layer and registry that enables seamless communication between autonomous home agents via the transient event bus.\n\n## Boundary\n\nThe `core` module owns event routing, module registration, and shared contracts. It does not own energy optimization, financial interpretation, or property-specific decisions.\n",
+      "exists": true,
+      "path": "/Users/braydon/projects/experiments/house/core/AGENTS.md",
+      "type": "file"
+    },
+    {
+      "content": "# Core Development Standards\n\n## Responsibility\nMaintain the transient, high-speed routing of signals without introducing stateful bloat or indexing heavy payloads.\n\n## Guidelines\n1.  **Transient Only**: Do not attempt to persist event history in this module.\n2.  **Schema Integrity**: Ensure events published by agents follow a consistent, lightweight structure.\n3.  **Registry Management**: Handle agent registration/deregistration with minimal latency.\n",
+      "exists": true,
+      "path": "/Users/braydon/projects/experiments/house/core/CLAUDE.md",
+      "type": "file"
+    },
+    {
+      "content": "# Core Module\n\nThe foundation of the House Digital Twin. This module handles the transient event-driven routing and agent registry.\n",
+      "exists": true,
+      "path": "/Users/braydon/projects/experiments/house/core/README.md",
+      "type": "file"
+    },
+    {
+      "content": "# Energy Agent (Enphase Observer)\n\n- Scope: Applies to the `energy` module subtree.\n- Precedence: This file adds module-specific guidance under the root House `AGENTS.md`.\n- Purpose: Guidance for the House energy optimization module.\n- Practices: Design energy models before coding; keep assumptions explicit; preserve source/provenance for telemetry, forecasts, tariffs, and simulated values.\n- Validation: Use precise module-local checks for changed code.\n\n## Planning Gate\n\nFollow the root House planning gate. For brainstorm, design, architecture, feature, or module work, read and follow `/Users/braydon/.superpowers/skills/brainstorming/SKILL.md` before implementation.\n\n## Alignment\n\n**Aligned with Top-Level North Star:** orchestrate a unified, event-driven Digital Twin for domestic operations, resource efficiency, and situational awareness.\n\n## Sub-Agent North Star\n\n**The Energy Optimizer**\n\n> To maximize the yield and efficiency of renewable energy assets through solar-to-load optimization, battery-aware planning, and cost-aware demand shaping.\n\n## Boundary\n\nThe `energy` module owns solar, battery, load, weather, tariff, and energy-control concepts. It should publish explicit signals to the rest of House rather than reaching into other modules directly.\n",
+      "exists": true,
+      "path": "/Users/braydon/projects/experiments/house/energy/AGENTS.md",
+      "type": "file"
+    },
+    {
+      "content": "# Energy Development Standards\n\n## Responsibility\nAnalyze energy telemetry and publish actionable optimization events.\n\n## Guidelines\n1.  **High-Frequency Processing**: Handle frequent production signals efficiently.\n2.  **Stateful Analysis**: Maintain local time-series data for usage trends.\n3.  **Integration**: Ensure compatibility with the `core` event routing system.\n",
+      "exists": true,
+      "path": "/Users/braydon/projects/experiments/house/energy/CLAUDE.md",
+      "type": "file"
+    },
+    {
+      "content": "# Energy Module\n\nMonitors solar production and battery state-of-charge (SoC) from Enphase systems to optimize household electricity usage.\n",
+      "exists": true,
+      "path": "/Users/braydon/projects/experiments/house/energy/README.md",
+      "type": "file"
+    },
+    {
+      "content": "# Finance Agent (The Auditor)\n\n- Scope: Applies to the `finance` module subtree.\n- Precedence: This file adds module-specific guidance under the root House `AGENTS.md`.\n- Purpose: Guidance for the House finance and cost-analysis module.\n- Practices: Preserve financial provenance; keep source data distinct from interpretations; avoid hidden coupling to non-finance modules.\n- Validation: Use precise module-local checks for changed code.\n\n## Planning Gate\n\nFollow the root House planning gate. For brainstorm, design, architecture, feature, or module work, read and follow `/Users/braydon/.superpowers/skills/brainstorming/SKILL.md` before implementation.\n\n## Alignment\n\n**Aligned with Top-Level North Star:** orchestrate a unified, event-driven Digital Twin for domestic operations, resource efficiency, and situational awareness.\n\n## Sub-Agent North Star\n\n**The Finance Auditor**\n\n> To minimize total cost of ownership by auditing home expenses against service delivery, asset state, and market conditions, integrated with TillerHQ / Founder Finance boundaries.\n\n## Boundary\n\nThe `finance` module owns household cost, transaction, vendor, budget, and total-cost-of-ownership concepts. It consumes explicit events from other modules rather than inferring their private state.\n",
+      "exists": true,
+      "path": "/Users/braydon/projects/experiments/house/finance/AGENTS.md",
+      "type": "file"
+    },
+    {
+      "content": "# Finance Development Standards\n\n## Responsibility\nIntegrate financial transaction data and perform auditing against maintenance events.\n\n## Guidelines\n1.  **Data Ingestion**: Interface with TillerHQ / Founder Finance API/CSV.\n2.  **Audit Logic**: Correlate expense transactions with `property` module event logs.\n3.  **Cost Accuracy**: Maintain a clean, verifiable ledger of home-related costs.\n",
+      "exists": true,
+      "path": "/Users/braydon/projects/experiments/house/finance/CLAUDE.md",
+      "type": "file"
+    },
+    {
+      "content": "# Finance Module\n\nAudits home-related expenses and integrates with TillerHQ to track and optimize household spending and asset costs.\n",
+      "exists": true,
+      "path": "/Users/braydon/projects/experiments/house/finance/README.md",
+      "type": "file"
+    },
+    {
+      "content": "# Property Agent (The Guardian)\n\n- Scope: Applies to the `property` module subtree.\n- Precedence: This file adds module-specific guidance under the root House `AGENTS.md`.\n- Purpose: Guidance for the House property, maintenance, and physical asset module.\n- Practices: Preserve asset provenance; keep maintenance/security decisions explicit; avoid hidden coupling to energy or finance internals.\n- Validation: Use precise module-local checks for changed code.\n\n## Planning Gate\n\nFollow the root House planning gate. For brainstorm, design, architecture, feature, or module work, read and follow `/Users/braydon/.superpowers/skills/brainstorming/SKILL.md` before implementation.\n\n## Alignment\n\n**Aligned with Top-Level North Star:** orchestrate a unified, event-driven Digital Twin for domestic operations, resource efficiency, and situational awareness.\n\n## Sub-Agent North Star\n\n**The Property Guardian**\n\n> To preserve asset value and safety by coordinating maintenance lifecycles, physical asset state, and environmental/security monitoring.\n\n## Boundary\n\nThe `property` module owns physical assets, maintenance state, sensor/security concepts, and environmental property context. It should publish explicit signals to other modules rather than encoding their decisions.\n",
+      "exists": true,
+      "path": "/Users/braydon/projects/experiments/house/property/AGENTS.md",
+      "type": "file"
+    },
+    {
+      "content": "# Property Development Standards\n\n## Responsibility\nMonitor environmental sensors and manage the maintenance lifecycle of home assets.\n\n## Guidelines\n1.  **Sensor Integration**: Implement lightweight drivers for Nest, etc.\n2.  **Asset Registry**: Maintain a local database of all physical components (serial numbers, installation dates).\n3.  **Event Emission**: Publish clear, actionable alerts regarding property health or security.\n",
+      "exists": true,
+      "path": "/Users/braydon/projects/experiments/house/property/CLAUDE.md",
+      "type": "file"
+    },
+    {
+      "content": "# Property Module\n\nManages the maintenance, security, and sensor-based monitoring of all physical home assets.\n",
+      "exists": true,
+      "path": "/Users/braydon/projects/experiments/house/property/README.md",
+      "type": "file"
+    }
+  ],
+  "model_registry": {
+    "content": "",
+    "exists": false,
+    "path": "/Users/braydon/projects/paia-agent-runtime/config/cognition-presets.toml"
+  },
+  "package_files": [],
+  "policy": {
+    "claude_default_allowed": false,
+    "code_owner": "evidence_schema_policy_audit_execution",
+    "default_execution_route": "codex_or_codexd_registry_route",
+    "semantic_selection_owner": "model"
+  },
+  "repo": "/Users/braydon/projects/experiments/house",
+  "repo_files": {
+    "guidance": [
+      "AGENTS.md",
+      "CLAUDE.md",
+      "README.md",
+      "core/AGENTS.md",
+      "core/CLAUDE.md",
+      "core/README.md",
+      "energy/AGENTS.md",
+      "energy/CLAUDE.md",
+      "energy/README.md",
+      "finance/AGENTS.md",
+      "finance/CLAUDE.md",
+      "finance/README.md",
+      "property/AGENTS.md",
+      "property/CLAUDE.md",
+      "property/README.md"
+    ],
+    "packages": [],
+    "workgraph_present": false
+  },
+  "schema_version": "planforge.evidence.v1",
+  "session": "20260621-175410",
+  "skill": {
+    "flow_path": "/Users/braydon/projects/experiments/braydon-workspace-skills/skills/planforge/references/planforge-v2-flow.md",
+    "persona_path": "/Users/braydon/projects/experiments/braydon-workspace-skills/skills/planforge/prompts/planforge-v2-persona.md",
+    "schema_path": "/Users/braydon/projects/experiments/braydon-workspace-skills/skills/planforge/schemas/planforge-plan-v2.schema.json"
+  },
+  "speedriftd": {
+    "status": {
+      "available": true,
+      "command": [
+        "driftdriver",
+        "--dir",
+        "/Users/braydon/projects/experiments/house",
+        "--json",
+        "speedriftd",
+        "status",
+        "--refresh"
+      ],
+      "returncode": 1,
+      "stderr": "Traceback (most recent call last):\n  File \"/opt/homebrew/bin/driftdriver\", line 6, in <module>\n    sys.exit(main())\n             ~~~~^^\n  File \"/Users/braydon/projects/experiments/driftdriver/driftdriver/cli/__init__.py\", line 1952, in main\n    return int(args.func(args))\n               ~~~~~~~~~^^^^^^\n  File \"/Users/braydon/projects/experiments/driftdriver/driftdriver/cli/__init__.py\", line 1041, in cmd_speedriftd\n    wg_dir = find_workgraph_dir(Path(args.dir) if args.dir else None)\n  File \"/Users/braydon/projects/experiments/driftdriver/driftdriver/workgraph.py\", line 37, in find_workgraph_dir\n    raise FileNotFoundError(f\"Workgraph not found from: {explicit}\")\nFileNotFoundError: Workgraph not found from: /Users/braydon/projects/experiments/house\n",
+      "stdout": ""
+    }
+  },
+  "workgraph": {
+    "ready": {
+      "available": true,
+      "command": [
+        "wg",
+        "ready"
+      ],
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "Ready tasks:\n  mm-next-consumer - mm-next-consumer-contract: preserve media-manager statuses through paia-media\n  .evaluate-.flip-chat-media-paia-media-translation - Evaluate: FLIP: chat-media-paia-media-translation\n  .evaluate-mm-next-caroline - Evaluate: mm-next-caroline-browser: validate Caroline browser chat path with media-manager-backed clarification flow\n  .evaluate-model-registry-prospecting-migration - Evaluate: Migrate prospecting-partner model clients to registry routes\n  .evaluate-model-registry-lodestar-migration - Evaluate: Migrate Lodestar LLM adapters and direct calls to registry routes\n  .evaluate-model-registry-grok-dop-route-probe - Evaluate: Add route-level probe for Grok DoP media planner\n  .evaluate-model-registry-caroline-zai-capacity-diagnosis - Evaluate: Diagnose Caroline media Z.ai quota and rate-limit failures\n  .evaluate-.flip-mm-phase1-paia-2 - Evaluate: FLIP: mm-phase1-paia-2\n  .evaluate-model-registry-audit-guard - Evaluate: Add scanner guard for unapproved runtime model literals\n  .evaluate-drift-self-update-planforge-p1-synthesis-2 - Evaluate: self-update decision: planforge-p1-synthesis-2\n  drift:experiments:northstar:missing-repo-north-star - northstardrift: high missing-repo-north-star\n  .evaluate-.flip-chat-media-aurora-explicit-routing - Evaluate: FLIP: chat-media-aurora-explicit-routing\n  .evaluate-model-registry-paia-agent-zai-credentials - Evaluate: Assign PAIA named agents to PAIA Z.ai credential alias\n  .evaluate-.flip-mm-phase1c-promotion - Evaluate: FLIP: mm-phase1c-promotion\n  .evaluate-model-registry-crm-migration - Evaluate: Replace CRM model env pins with semantic route/profile config\n  .evaluate-.registry-refresh-0 - Evaluate: Registry Refresh 0\n  .evaluate-.flip-mm-phase1c-session - Evaluate: FLIP: mm-phase1c-session\n  .evaluate-model-registry-e2e-verification - Evaluate: Verify registry rollout across migrated apps\n  .evaluate-.flip-mm-phase1-session - Evaluate: FLIP: mm-phase1-session\n  .evaluate-model-registry-runtime-core - Evaluate: Implement generic runtime route resolution in paia-agent-runtime\n  .evaluate-model-registry-provider-metadata - Evaluate: Bridge provider metadata from Workgraph and paia-os into registry\n  .evaluate-.flip-chat-media-ingress-contract - Evaluate: FLIP: chat-media-ingress-contract\n  .assign-msgvault-docs-update - Assign agent for: Update agent NORTH_STAR docs with msgvault dependency\n  msgvault-tool - Create MsgVaultTool \u2014 email search via msgvault HTTP API\n  .evaluate-.flip-hermes-paia-local-capabilities - Evaluate: FLIP: hermes-paia-local-capabilities\n  .evaluate-.flip-mm-next-events - Evaluate: FLIP: mm-next-events\n  .evaluate-.user-braydon-0 - Evaluate: User board: braydon\n  .evaluate-model-registry-shell-and-interview-cleanup - Evaluate: Clean up paia-shell and paia-interview residual model pins\n"
+    },
+    "status": {
+      "available": true,
+      "command": [
+        "wg",
+        "status"
+      ],
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "Service: stopped\nDispatcher: max=4, executor=codex, model=default, poll=60s\n\nAgents (0 alive, 343 dead):\n\nTasks: 1 in-progress, 3 ready, 23 blocked, 5 done (today: 0)\n\nCycles:\n  .coordinator-0 [in-progress] iter 1/unlimited \u2014 last: never\n\n\u001b[33m\u26a0 Attention:\u001b[0m 3 task(s) have unresolved dependencies:\n  browser-live-scenario \u2192 \u001b[31maurora-explicit-anchor-route\u001b[0m (missing)\n  aurora-explicit-anchor \u2192 \u001b[31mmedia-manager-single-planner\u001b[0m (missing)\n  media-manager-single \u2192 \u001b[31mshell-agent-structured-media-contract\u001b[0m (missing)\n  Run 'wg check' for details.\n\nRecent:\n  17:31  Design production model-mediated evaluator [done]\n  22:37  Final review for model-mediated Speedrift rollout [done]\n  19:06  mm-phase1-bootstrap [done]\n  20:22  Implement Hermes PAIA local capabilities [done]\n  21:08  Implement verify-first tool discipline across a... [done]\n"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+id: 0b1885abaa5573c56f27a5a66eb8d9dc4945b36cc883bbd488bfb35684d34a5a
+name: value-framing-over-price-transparency
+description: 'When forced to choose between leading with price transparency and leading with value framing: lead with value framing. The evaluator should understand what they get and what they lose before encountering cost.'
+domain_specificity: 15
+domain:
+- strategy
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:08.062613Z
+access_control:
+  owner: bundled-starter
+  policy: open
+domain_tags:
+- strategy
+metadata:
+  domain_specificity: '15'
+  parent_ids: ''
+  scope: task
+  agency_quality: '100'
+  domain_raw: strategy
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  agency_csv_row_idx: '285'

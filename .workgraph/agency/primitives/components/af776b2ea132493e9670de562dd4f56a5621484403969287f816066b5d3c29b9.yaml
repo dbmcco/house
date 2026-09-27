@@ -1,0 +1,30 @@
+id: af776b2ea132493e9670de562dd4f56a5621484403969287f816066b5d3c29b9
+name: sync-check-implementation-against-prd-per-step
+description: At the end of each implementation step, compare actual signatures, types, errors, and schema against the PRD
+domain_specificity: 50
+domain:
+- software
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline At the end of each implementation step, compare actual signatures, types, errors, and schema against the PRD
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:08.540764Z
+access_control:
+  owner: bundled-starter
+  policy: open
+domain_tags:
+- software
+metadata:
+  agency_csv_row_idx: '375'
+  agency_quality: '100'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  scope: task
+  domain_specificity: '50'
+  parent_ids: ''
+  domain_raw: software

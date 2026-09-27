@@ -1,0 +1,25 @@
+id: b292c04c09a1dad9b533bbbcbae8c9f1877d862ef74e570db6aae3336f3016a3
+name: Review report with findings
+description: Review report with findings
+domain_specificity: 10
+domain:
+- general
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: null
+lineage:
+  generation: 0
+  created_by: human
+  created_at: 2026-06-21T22:07:06.047186Z
+access_control:
+  owner: local
+  policy: open
+requires_human_oversight: true
+domain_tags:
+- general
+metadata:
+  scope: task
+  domain_specificity: '10'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001

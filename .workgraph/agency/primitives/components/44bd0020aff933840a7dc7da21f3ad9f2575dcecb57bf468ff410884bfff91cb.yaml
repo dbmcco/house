@@ -1,0 +1,43 @@
+id: 44bd0020aff933840a7dc7da21f3ad9f2575dcecb57bf468ff410884bfff91cb
+name: debugging
+description: Diagnoses and fixes bugs.
+domain_specificity: 70
+domain:
+- software
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !name debugging
+performance:
+  task_count: 4
+  avg_score: 0.89
+  evaluations:
+  - score: 0.89
+    task_id: aeac-01-enphase-upstream-audit
+    timestamp: 2026-06-21T22:32:01.006431+00:00
+    context_id: b819a338b9875b41dbb12373b2af0d3076cd4aa8169f2889f7cc5acbe3ef42e4
+  - score: 0.89
+    task_id: aeac-01-enphase-upstream-audit
+    timestamp: 2026-06-21T22:32:01.109022+00:00
+    context_id: experiment:novel:02e879681e52e0a384106169be043416c4d946e850ab26b2269c57681b52a6e7
+  - score: 0.89
+    task_id: aeac-01-enphase-upstream-audit
+    timestamp: 2026-06-21T22:32:32.283175+00:00
+    context_id: b819a338b9875b41dbb12373b2af0d3076cd4aa8169f2889f7cc5acbe3ef42e4
+  - score: 0.89
+    task_id: aeac-01-enphase-upstream-audit
+    timestamp: 2026-06-21T22:32:32.391052+00:00
+    context_id: experiment:novel:02e879681e52e0a384106169be043416c4d946e850ab26b2269c57681b52a6e7
+lineage:
+  generation: 0
+  created_by: human
+  created_at: 2026-06-21T22:07:05.849022Z
+access_control:
+  owner: local
+  policy: open
+domain_tags:
+- software
+metadata:
+  domain_specificity: '70'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  scope: task

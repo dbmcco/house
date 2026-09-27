@@ -1,0 +1,30 @@
+id: aabd64c60c909c7c35e963e5d67a702d10b17ee659f0dba1e5734de9933259d4
+name: separate-pre-and-post-implementation-issues
+description: Maintain separate issue files for pre-implementation requirements and post-implementation defects; never merge them into a single file
+domain_specificity: 15
+domain:
+- software
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline Maintain separate issue files for pre-implementation requirements and post-implementation defects; never merge them into a single file
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:09.309665Z
+access_control:
+  owner: bundled-starter
+  policy: open
+domain_tags:
+- software
+metadata:
+  parent_ids: ''
+  scope: task
+  domain_specificity: '15'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  agency_quality: '100'
+  domain_raw: software
+  agency_csv_row_idx: '537'

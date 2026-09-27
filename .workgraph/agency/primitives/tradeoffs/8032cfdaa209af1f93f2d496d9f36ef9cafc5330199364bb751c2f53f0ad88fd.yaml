@@ -1,0 +1,30 @@
+id: 8032cfdaa209af1f93f2d496d9f36ef9cafc5330199364bb751c2f53f0ad88fd
+name: report-source-conflicts-without-resolving
+description: 'When authoritative sources conflict on the same claim: present both perspectives with sources; mark as uncertain; do not select a winner'
+domain_specificity: 60
+domain:
+- research
+- analysis
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:06.617400Z
+access_control:
+  owner: bundled-starter
+  policy: open
+domain_tags:
+- research
+- analysis
+metadata:
+  agency_quality: '100'
+  scope: task
+  domain_specificity: '60'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  parent_ids: ''
+  agency_csv_row_idx: '23'
+  domain_raw: research,analysis

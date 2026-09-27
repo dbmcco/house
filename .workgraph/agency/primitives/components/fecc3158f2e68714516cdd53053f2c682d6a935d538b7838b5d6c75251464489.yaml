@@ -1,0 +1,32 @@
+id: fecc3158f2e68714516cdd53053f2c682d6a935d538b7838b5d6c75251464489
+name: verify-numerical-claims-against-sources
+description: Trace each numerical claim in a research document back to its original source, checking paper existence, number accuracy, and source attribution correctness; flag misattributions where a claim is attributed to the wrong source
+domain_specificity: 40
+domain:
+- research
+- analysis
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline Trace each numerical claim in a research document back to its original source, checking paper existence, number accuracy, and source attribution correctness; flag misattributions where a claim is attributed to the wrong source
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:09.716841Z
+access_control:
+  owner: bundled-starter
+  policy: open
+domain_tags:
+- research
+- analysis
+metadata:
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  domain_raw: research,analysis
+  agency_csv_row_idx: '619'
+  agency_quality: '100'
+  domain_specificity: '40'
+  parent_ids: ''
+  scope: task

@@ -1,0 +1,30 @@
+id: 7c989ad30b44cec6faa6520c03ee840c3604521b032d2b8354a070090eda9288
+name: blend-alpha-signals
+description: Combine multiple alpha-scorer outputs into a single expected-return vector using configured blend weights
+domain_specificity: 82
+domain:
+- trading
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline Combine multiple alpha-scorer outputs into a single expected-return vector using configured blend weights
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:07.676182Z
+access_control:
+  owner: bundled-starter
+  policy: open
+domain_tags:
+- trading
+metadata:
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  scope: task
+  agency_quality: '100'
+  domain_specificity: '82'
+  parent_ids: ''
+  domain_raw: trading
+  agency_csv_row_idx: '214'

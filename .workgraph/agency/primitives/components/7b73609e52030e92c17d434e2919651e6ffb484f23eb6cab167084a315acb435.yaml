@@ -1,0 +1,30 @@
+id: 7b73609e52030e92c17d434e2919651e6ffb484f23eb6cab167084a315acb435
+name: classify-coupling-rationale
+description: Distinguish between architectural coupling (real dependency) and incidental coupling (scheduling or product convenience)
+domain_specificity: 50
+domain:
+- software
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline Distinguish between architectural coupling (real dependency) and incidental coupling (scheduling or product convenience)
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:08.458725Z
+access_control:
+  owner: bundled-starter
+  policy: open
+domain_tags:
+- software
+metadata:
+  domain_specificity: '50'
+  agency_quality: '100'
+  agency_csv_row_idx: '359'
+  scope: task
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  parent_ids: ''
+  domain_raw: software

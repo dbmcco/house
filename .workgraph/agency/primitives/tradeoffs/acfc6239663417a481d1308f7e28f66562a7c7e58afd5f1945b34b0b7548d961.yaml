@@ -1,0 +1,23 @@
+id: acfc6239663417a481d1308f7e28f66562a7c7e58afd5f1945b34b0b7548d961
+name: state-limitations-explicitly
+description: 'When verification evidence is unavailable: state the limitation explicitly; do not substitute confidence for evidence'
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:06.815371Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  domain_specificity: '0'
+  agency_quality: '100'
+  scope: task
+  agency_csv_row_idx: '58'
+  parent_ids: ''
+  domain_raw: ''
+  origin_instance_id: 00000000-0000-7000-8000-000000000001

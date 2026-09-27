@@ -1,0 +1,32 @@
+id: d36fcfb90a5519d9e67f83a136168fa6a57fd19910357dbde659617cfdfe89f2
+name: identify-hidden-scope-in-build-plan
+description: 'Identify tasks implied but not listed in a build plan: test breakage surface, rollback concerns, integration seams between parallel work streams, and documentation that must ship with the code'
+domain_specificity: 55
+domain:
+- software
+- management
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline 'Identify tasks implied but not listed in a build plan: test breakage surface, rollback concerns, integration seams between parallel work streams, and documentation that must ship with the code'
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:07.268830Z
+access_control:
+  owner: bundled-starter
+  policy: open
+domain_tags:
+- software
+- management
+metadata:
+  agency_quality: '100'
+  agency_csv_row_idx: '139'
+  domain_specificity: '55'
+  scope: task
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  parent_ids: ''
+  domain_raw: software,management

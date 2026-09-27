@@ -1,0 +1,530 @@
+{
+  "schema_version": "planforge.v2",
+  "goal": "Implement the Adaptive Enphase Autonomous Controller for the house energy module as a guarded, adaptive, Enphase-only V1 controller after repairing the insufficient hand-written plan.",
+  "end_state": {
+    "contract": "AEAC is planned as an energy-module-local, tests-first controller that ingests Enphase telemetry, maintains a coherent local snapshot, applies hysteresis and dwell guards, arbitrates prioritized rules, adapts stability parameters to prevent state bouncing, and emits auditable Enphase configuration intents only after API capability validation.",
+    "acceptance_criteria": [
+      "Plan requires Enphase API capability validation before any command implementation.",
+      "Plan preserves House boundaries: transient event bus, module-local persistence, explicit events/contracts, and no hidden cross-module coupling.",
+      "Plan includes tests for state freshness, monotonicity, hysteresis, dwell time, rule arbitration, adaptive stability, command idempotency, command expiry, and simulator integration.",
+      "Plan includes Speedrift drift gates, Agency fallback, roborev/review obligations, and bounded adversarial review."
+    ],
+    "out_of_scope": [
+      "Controlling Google Nest or other external IoT systems in V1.",
+      "Cloud predictive ML optimization in V1.",
+      "Long-term historical analytics beyond module-local controller audit/snapshot state.",
+      "Direct raw hardware switching unless official Enphase documentation proves that capability and safety constraints."
+    ]
+  },
+  "assumptions": [
+    {
+      "statement": "The current approved design spec is the product anchor, but its control examples are provisional until Enphase API docs and account permissions are inspected.",
+      "confidence": "high",
+      "validation": "Read docs/superpowers/specs/2026-06-21-aeac-design.md and perform the upstream audit node before dispatcher implementation."
+    },
+    {
+      "statement": "The repo is early Python prototype code with no package file and no initialized Workgraph service.",
+      "confidence": "high",
+      "validation": "Evidence shows energy/src Python files, no package files, wg ready not initialized, and untracked bootstrap files."
+    },
+    {
+      "statement": "Generic semantic route names are acceptable until the central registry confirms exact Codex/Codexd route names.",
+      "confidence": "medium",
+      "validation": "Use codexd.cheap, codexd.standard, and codexd.premium only as semantic placeholders and validate them before execution."
+    }
+  ],
+  "blocking_questions": [],
+  "speedrift_modules": [
+    {
+      "name": "coredrift",
+      "mode": "required",
+      "reason": "Every task must be checked against the AEAC end-state contract and repo execution posture.",
+      "required_by": ["all nodes"]
+    },
+    {
+      "name": "specdrift",
+      "mode": "required",
+      "reason": "The approved AEAC design spec is the drift anchor and must constrain implementation.",
+      "required_by": ["aeac-candidate-00-root", "aeac-candidate-02-tests", "aeac-candidate-03-core"]
+    },
+    {
+      "name": "archdrift",
+      "mode": "required",
+      "reason": "AEAC adds a new controller boundary inside the energy module and must not leak into core/property/finance.",
+      "required_by": ["aeac-candidate-03-core"]
+    },
+    {
+      "name": "datadrift",
+      "mode": "required",
+      "reason": "State snapshots, command intents, audit data, freshness, and event contracts are structured data boundaries.",
+      "required_by": ["aeac-candidate-02-tests", "aeac-candidate-03-core"]
+    },
+    {
+      "name": "depsdrift",
+      "mode": "required",
+      "reason": "Enphase API docs, auth, optional SDKs, and endpoint assumptions must be validated before adding dependencies.",
+      "required_by": ["aeac-candidate-01-upstream"]
+    },
+    {
+      "name": "fixdrift",
+      "mode": "required",
+      "reason": "Test, review, or drift failures must create repair tasks rather than trigger blind retries.",
+      "required_by": ["fix loops"]
+    },
+    {
+      "name": "yagnidrift",
+      "mode": "required",
+      "reason": "V1 must stay Enphase-only and rule-based, avoiding predictive optimizers and external IoT control.",
+      "required_by": ["all implementation nodes"]
+    },
+    {
+      "name": "reviewdrift",
+      "mode": "required",
+      "reason": "Home-energy control needs explicit review for API overstatement, fail-safe behavior, and oscillation risk.",
+      "required_by": ["aeac-candidate-05-review"]
+    },
+    {
+      "name": "agencydrift",
+      "mode": "required",
+      "reason": "Plan must state Agency usage and fallback for execution.",
+      "required_by": ["all nodes"]
+    },
+    {
+      "name": "uxdrift",
+      "mode": "excluded",
+      "reason": "No UI is planned for V1; this requires an explicit waiver in the final plan.",
+      "required_by": ["candidate waiver"]
+    }
+  ],
+  "model_assignments": [
+    {
+      "role": "preflight and exact artifact edits",
+      "route": "codexd.cheap",
+      "reason": "Small, strongly verified planning and validation work should use the cheapest sufficient Codex/Codexd semantic route.",
+      "fallback_policy": "ask_human"
+    },
+    {
+      "role": "shared-contract and energy-controller implementation",
+      "route": "codexd.standard",
+      "reason": "Energy module architecture, safety-sensitive rule logic, and integration tests require standard reasoning and careful repo context.",
+      "fallback_policy": "ask_human"
+    },
+    {
+      "role": "Enphase upstream capability and safety review",
+      "route": "codexd.premium",
+      "reason": "Endpoint capability, auth scope, and home-energy control overstatement are high-risk, externally constrained decisions.",
+      "fallback_policy": "ask_human"
+    }
+  ],
+  "testing": {
+    "posture": "full",
+    "unit_tests": [
+      {
+        "name": "state freshness and monotonicity",
+        "requirement": "Reject stale, out-of-order, malformed, or regressive telemetry before it reaches rule evaluation.",
+        "command": "python3 -m unittest discover -s energy/src -p '*test*.py'",
+        "required": true
+      },
+      {
+        "name": "conditioning hysteresis and dwell",
+        "requirement": "Exercise threshold entry/exit bands and minimum dwell-time behavior.",
+        "command": "python3 -m unittest discover -s energy/src -p '*test*.py'",
+        "required": true
+      },
+      {
+        "name": "rules, adaptive stability, and dispatch",
+        "requirement": "Cover rule priority, adaptive tuning, idempotency, and command expiry.",
+        "command": "python3 -m unittest discover -s energy/src -p '*test*.py'",
+        "required": true
+      }
+    ],
+    "integration_tests": [
+      {
+        "name": "simulator command loop",
+        "requirement": "Simulator consumes command intents and proves fail-safe behavior without real Enphase side effects.",
+        "command": "python3 energy/src/integration_test.py",
+        "required": true
+      }
+    ],
+    "ux_tests": [],
+    "waivers": [
+      {
+        "scope": "AEAC V1 UI",
+        "reason": "V1 has no user interface; behavior is tested through module tests, simulator integration, command audit records, and review.",
+        "approved_by": "user design decision"
+      }
+    ],
+    "commands": [
+      {
+        "name": "python compile check",
+        "command": "python3 -m py_compile core/bus/proto_bus.py energy/src/*.py",
+        "when": "pre_handoff",
+        "expected_signal": "All Python files compile."
+      },
+      {
+        "name": "energy tests",
+        "command": "python3 -m unittest discover -s energy/src -p '*test*.py'",
+        "when": "per_task",
+        "expected_signal": "Focused tests pass after each layer."
+      }
+    ],
+    "evals": [
+      {
+        "name": "Enphase upstream capability audit",
+        "lane": "upstream",
+        "reason": "Avoid overstating raw control capability or implementing unsupported endpoints.",
+        "artifact": ".workgraph/planforge/20260621-175434/enphase-capability-audit.md"
+      },
+      {
+        "name": "no UI waiver check",
+        "lane": "ux",
+        "reason": "Record that V1 intentionally has no UI surface.",
+        "artifact": ".workgraph/planforge/20260621-175434/ux-waiver.md"
+      }
+    ],
+    "coverage_notes": [
+      "Candidate groups several layers too broadly; critic should require finer-grained test-first nodes.",
+      "Use unittest or existing repo-local tooling unless a dependency is justified by depsdrift."
+    ]
+  },
+  "workgraph": {
+    "root": "aeac-candidate-00-root",
+    "nodes": [
+      {
+        "id": "aeac-candidate-00-root",
+        "title": "AEAC candidate root contract",
+        "kind": "discovery",
+        "depends_on": [],
+        "description": "Record the AEAC implementation boundary and confirm this candidate is planning-only until execution is separately authorized.",
+        "touch_set": [".workgraph/planforge/20260621-175434/plan.candidate.json"],
+        "verify": ["python3 /Users/braydon/.agents/skills/planforge/scripts/planforge_v2.py validate .workgraph/planforge/20260621-175434/plan.candidate.json"],
+        "modules": ["coredrift", "specdrift", "agencydrift"],
+        "model_role": "planning-preflight",
+        "acceptance": ["Candidate plan validates against PlanForge V2 schema."],
+        "read_first": ["AGENTS.md", "energy/AGENTS.md", "docs/superpowers/specs/2026-06-21-aeac-design.md"],
+        "implementation_steps": ["Do not edit application code.", "Confirm the plan anchors to the approved design spec.", "Record assumptions and out-of-scope boundaries."],
+        "edge_cases": ["Existing untracked source files may be user work and must not be reverted."],
+        "rollback_notes": "Delete or replace only this planning artifact if the candidate is superseded.",
+        "roborev_required": false,
+        "agency_profile": "planforge-planner",
+        "handoff_detail_level": "high",
+        "small_model_ready": true,
+        "escalation_conditions": ["Schema validation fails.", "User asks to implement code."],
+        "routing": {
+          "blast_radius": "docs_only",
+          "ambiguity": "low",
+          "novelty": "known_pattern",
+          "risk": "low",
+          "context_load": "medium",
+          "verification_strength": "strong",
+          "coordination": "independent",
+          "requires_design_judgment": false,
+          "requires_domain_safety": false,
+          "route_tier": "cheap",
+          "selected_route": "codexd.cheap",
+          "fallback_route": "codexd.standard",
+          "selection_reason": "Planning artifact edit with schema validation.",
+          "escalation_route": "codexd.standard",
+          "escalation_conditions": ["PlanForge validation error or ambiguous user boundary."]
+        }
+      },
+      {
+        "id": "aeac-candidate-01-upstream",
+        "title": "Audit Enphase API control capabilities",
+        "kind": "discovery",
+        "depends_on": ["aeac-candidate-00-root"],
+        "description": "Inspect official Enphase documentation and local account/gateway constraints before deciding which configuration intents can be implemented.",
+        "touch_set": [".workgraph/planforge/20260621-175434/enphase-capability-audit.md"],
+        "verify": ["test -s .workgraph/planforge/20260621-175434/enphase-capability-audit.md"],
+        "modules": ["coredrift", "depsdrift", "datadrift", "reviewdrift"],
+        "model_role": "upstream-capability-reviewer",
+        "acceptance": ["Supported and unsupported Enphase telemetry and control intents are recorded.", "Unsupported raw switching is explicitly excluded."],
+        "read_first": ["docs/superpowers/specs/2026-06-21-aeac-design.md", "energy/README.md", "energy/src/events.py"],
+        "implementation_steps": ["Find official Enphase API docs and auth requirements.", "Record exact endpoints or note missing/unsupported control capability.", "Translate docs into safe high-level command intents."],
+        "edge_cases": ["Docs may expose read telemetry but not battery mode writes.", "Control may require installer privileges or cloud services."],
+        "rollback_notes": "If capability is unverified, downgrade dispatcher implementation to simulator-only/no-op intents.",
+        "roborev_required": true,
+        "agency_profile": "upstream-research",
+        "handoff_detail_level": "high",
+        "small_model_ready": true,
+        "escalation_conditions": ["No official docs are available.", "Docs conflict with the design spec.", "Real hardware side effects would be required for validation."],
+        "routing": {
+          "blast_radius": "cross_system",
+          "ambiguity": "high",
+          "novelty": "new_pattern",
+          "risk": "high",
+          "context_load": "large",
+          "verification_strength": "weak",
+          "coordination": "sequenced",
+          "requires_design_judgment": true,
+          "requires_domain_safety": true,
+          "route_tier": "premium",
+          "selected_route": "codexd.premium",
+          "fallback_route": "codexd.standard",
+          "selection_reason": "High-risk upstream capability decision before any hardware-control implementation.",
+          "escalation_route": "manual",
+          "escalation_conditions": ["Official docs are inaccessible.", "Endpoint capability implies production hardware side effects."]
+        }
+      },
+      {
+        "id": "aeac-candidate-02-tests",
+        "title": "Write broad AEAC tests first",
+        "kind": "test",
+        "depends_on": ["aeac-candidate-01-upstream"],
+        "description": "Create tests for the AEAC controller layers before implementation.",
+        "touch_set": ["energy/src/test_aeac_*.py"],
+        "verify": ["python3 -m unittest discover -s energy/src -p '*test*.py"],
+        "modules": ["coredrift", "specdrift", "datadrift", "yagnidrift"],
+        "model_role": "test-author",
+        "acceptance": ["Tests cover state, conditioning, rules, adaptive stability, dispatch, and simulator integration."],
+        "read_first": ["energy/src/events.py", "energy/src/agent.py", "energy/src/simulator.py"],
+        "implementation_steps": ["Write failing tests first.", "Use deterministic clocks and fake telemetry.", "Avoid real Enphase network calls."],
+        "edge_cases": ["Out-of-order events.", "Stale events.", "Rapid price crossings.", "Duplicate command IDs."],
+        "rollback_notes": "Remove only test files created for AEAC if the plan is cancelled.",
+        "roborev_required": false,
+        "agency_profile": "tests",
+        "handoff_detail_level": "high",
+        "small_model_ready": true,
+        "escalation_conditions": ["Test harness requires new dependencies.", "Existing simulator cannot import."],
+        "routing": {
+          "blast_radius": "shared_module",
+          "ambiguity": "medium",
+          "novelty": "new_pattern",
+          "risk": "medium",
+          "context_load": "medium",
+          "verification_strength": "moderate",
+          "coordination": "sequenced",
+          "requires_design_judgment": true,
+          "requires_domain_safety": true,
+          "route_tier": "standard",
+          "selected_route": "codexd.standard",
+          "fallback_route": "codexd.premium",
+          "selection_reason": "Tests encode safety and module-contract behavior.",
+          "escalation_route": "codexd.premium",
+          "escalation_conditions": ["Safety invariant is ambiguous.", "Tests require external API access."]
+        }
+      },
+      {
+        "id": "aeac-candidate-03-core",
+        "title": "Implement AEAC guarded cycle",
+        "kind": "implementation",
+        "depends_on": ["aeac-candidate-02-tests"],
+        "description": "Implement state, conditioning, rules, adaptive stability, and command dispatch inside energy/src/aeac after tests exist.",
+        "touch_set": ["energy/src/aeac/"],
+        "verify": ["python3 -m unittest discover -s energy/src -p '*test*.py'"],
+        "modules": ["coredrift", "specdrift", "archdrift", "datadrift", "yagnidrift", "fixdrift"],
+        "model_role": "implementation-agent",
+        "acceptance": ["AEAC emits idempotent configuration intents and never issues raw hardware switching without audit support."],
+        "read_first": ["docs/superpowers/specs/2026-06-21-aeac-design.md", "energy/src/events.py", "energy/src/agent.py"],
+        "implementation_steps": ["Create energy/src/aeac, not energy/src/aeint.", "Implement each layer against existing failing tests.", "Keep persistence local to energy."],
+        "edge_cases": ["Unknown battery SoC.", "Missing price.", "Command replay.", "Fail-safe reserve mode."],
+        "rollback_notes": "Revert only AEAC files created by this task and keep user changes intact.",
+        "roborev_required": true,
+        "agency_profile": "implementation",
+        "handoff_detail_level": "high",
+        "small_model_ready": true,
+        "escalation_conditions": ["Implementation needs core bus changes.", "API audit does not support planned control intents."],
+        "routing": {
+          "blast_radius": "shared_module",
+          "ambiguity": "medium",
+          "novelty": "new_pattern",
+          "risk": "high",
+          "context_load": "large",
+          "verification_strength": "moderate",
+          "coordination": "merge_sensitive",
+          "requires_design_judgment": true,
+          "requires_domain_safety": true,
+          "route_tier": "standard",
+          "selected_route": "codexd.standard",
+          "fallback_route": "codexd.premium",
+          "selection_reason": "Safety-sensitive implementation with focused tests.",
+          "escalation_route": "codexd.premium",
+          "escalation_conditions": ["Repeated test failures.", "Cross-module contract change required."]
+        }
+      },
+      {
+        "id": "aeac-candidate-04-simulator",
+        "title": "Integrate simulator with AEAC intents",
+        "kind": "implementation",
+        "depends_on": ["aeac-candidate-03-core"],
+        "description": "Modify the simulator only enough to consume AEAC command intents and prove fail-safe behavior.",
+        "touch_set": ["energy/src/simulator.py", "energy/src/integration_test.py"],
+        "verify": ["python3 energy/src/integration_test.py"],
+        "modules": ["coredrift", "specdrift", "datadrift", "fixdrift"],
+        "model_role": "integration-agent",
+        "acceptance": ["Simulator exercises telemetry-to-intent-to-state loop without real hardware side effects."],
+        "read_first": ["energy/src/simulator.py", "energy/src/integration_test.py", "core/bus/proto_bus.py"],
+        "implementation_steps": ["Repair simulator defects required by the integration tests.", "Add command-intent consumption.", "Keep external IoT simulation out of scope."],
+        "edge_cases": ["Simulator imports fail.", "Weather events remain monitoring-only.", "Duplicate command events."],
+        "rollback_notes": "Revert simulator integration edits if they obscure existing prototype behavior.",
+        "roborev_required": true,
+        "agency_profile": "integration",
+        "handoff_detail_level": "high",
+        "small_model_ready": true,
+        "escalation_conditions": ["Simulator requires broad rewrite.", "Integration would need real Enphase credentials."],
+        "routing": {
+          "blast_radius": "shared_module",
+          "ambiguity": "medium",
+          "novelty": "extension",
+          "risk": "medium",
+          "context_load": "medium",
+          "verification_strength": "moderate",
+          "coordination": "sequenced",
+          "requires_design_judgment": true,
+          "requires_domain_safety": false,
+          "route_tier": "standard",
+          "selected_route": "codexd.standard",
+          "fallback_route": "codexd.premium",
+          "selection_reason": "Integration touches existing broken prototype code.",
+          "escalation_route": "codexd.premium",
+          "escalation_conditions": ["Existing simulator defects exceed AEAC scope."]
+        }
+      },
+      {
+        "id": "aeac-candidate-05-review",
+        "title": "Review, drift, and handoff",
+        "kind": "review",
+        "depends_on": ["aeac-candidate-04-simulator"],
+        "description": "Run final checks, roborev, bounded adversarial review, drift gates, and handoff.",
+        "touch_set": [".workgraph/planforge/20260621-175434/"],
+        "verify": ["python3 -m py_compile core/bus/proto_bus.py energy/src/*.py", "python3 -m unittest discover -s energy/src -p '*test*.py'"],
+        "modules": ["coredrift", "reviewdrift", "fixdrift", "yagnidrift", "agencydrift"],
+        "model_role": "reviewer",
+        "acceptance": ["Open review findings are fixed or recorded as follow-up before handoff."],
+        "read_first": ["docs/superpowers/specs/2026-06-21-aeac-design.md", ".workgraph/planforge/20260621-175434/critic.json"],
+        "implementation_steps": ["Run scoped tests.", "Run roborev or record unavailability.", "Run bounded adversarial review.", "Create fix tasks for findings."],
+        "edge_cases": ["Review daemon unavailable.", "Repeated same-class failures.", "Uninitialized Workgraph service."],
+        "rollback_notes": "Do not revert user work; record unresolved review findings.",
+        "roborev_required": true,
+        "agency_profile": "review",
+        "handoff_detail_level": "high",
+        "small_model_ready": true,
+        "escalation_conditions": ["Roborev reports high-severity safety issue.", "Same fix loop fails twice."],
+        "routing": {
+          "blast_radius": "shared_module",
+          "ambiguity": "medium",
+          "novelty": "known_pattern",
+          "risk": "high",
+          "context_load": "large",
+          "verification_strength": "moderate",
+          "coordination": "merge_sensitive",
+          "requires_design_judgment": true,
+          "requires_domain_safety": true,
+          "route_tier": "standard",
+          "selected_route": "codexd.standard",
+          "fallback_route": "codexd.premium",
+          "selection_reason": "Review must judge safety and scope but is bounded by test artifacts.",
+          "escalation_route": "codexd.premium",
+          "escalation_conditions": ["High-severity unresolved review finding."]
+        }
+      }
+    ]
+  },
+  "agency_plan": {
+    "default_runtime": "agency",
+    "required": true,
+    "fallback_runtime": "codexd",
+    "profiles": ["planforge-planner", "upstream-research", "tests", "implementation", "integration", "review"],
+    "constraints": [
+      "Agency may execute only after user authorizes implementation; this artifact repair does not authorize app code changes.",
+      "Fallback to codexd uses the same read_first, acceptance, verify, and escalation fields.",
+      "No silent provider/model substitution is allowed if semantic routes are unavailable."
+    ]
+  },
+  "review_plan": {
+    "roborev_required": true,
+    "agency_review_required": true,
+    "review_rounds": 2,
+    "required_artifacts": [
+      ".workgraph/planforge/20260621-175434/enphase-capability-audit.md",
+      "test output from energy module",
+      "roborev findings or unavailability note"
+    ],
+    "closeout_policy": "block_until_addressed"
+  },
+  "adversarial_review": {
+    "enabled": true,
+    "boundary": "Challenge endpoint overclaims, fail-safe behavior, oscillation prevention, and hidden cross-module coupling only.",
+    "max_rounds": 2,
+    "stop_conditions": ["No high-severity findings remain.", "The same unresolved question requires human or Enphase documentation."],
+    "must_not": ["Do not expand V1 beyond Enphase solar, battery, and EVSE.", "Do not propose predictive optimization for V1.", "Do not perform real hardware writes."]
+  },
+  "handoff_quality": {
+    "target_models": ["codexd.cheap", "codexd.standard"],
+    "detail_level": "high",
+    "require_read_first": true,
+    "require_stepwise_tasks": true,
+    "require_escalation_conditions": true
+  },
+  "fix_loops": [
+    {
+      "trigger": "A test, drift gate, or review finding fails.",
+      "action": "Create a focused fix task with the failing artifact, expected behavior, and verification command.",
+      "max_attempts": 2,
+      "escalation": "After two same-class failures, stop and replan with codexd.premium or human review."
+    }
+  ],
+  "drift_gates": [
+    {
+      "name": "pre-task spec and scope gate",
+      "when": "pre_task",
+      "modules": ["coredrift", "specdrift", "yagnidrift", "agencydrift"],
+      "response_policy": "block_until_fixed"
+    },
+    {
+      "name": "post-task safety and data gate",
+      "when": "post_task",
+      "modules": ["coredrift", "datadrift", "archdrift", "fixdrift"],
+      "response_policy": "create_followup"
+    },
+    {
+      "name": "pre-handoff review gate",
+      "when": "pre_handoff",
+      "modules": ["reviewdrift", "yagnidrift", "fixdrift"],
+      "response_policy": "block_until_fixed"
+    }
+  ],
+  "handoff": {
+    "completion_policy": "Candidate is complete only when schema-valid and reviewed by critic; it is not the execution plan until repaired into plan.final.json.",
+    "commit_policy": "do_not_commit",
+    "push_policy": "do_not_push",
+    "artifacts": [
+      ".workgraph/planforge/20260621-175434/plan.candidate.json",
+      ".workgraph/planforge/20260621-175434/critic.json"
+    ]
+  },
+  "risks": [
+    {
+      "risk": "Enphase control capability is overestimated.",
+      "impact": "high",
+      "mitigation": "Require upstream audit before dispatcher implementation and downgrade unsupported controls to simulator/no-op intents.",
+      "owner": "upstream-capability-reviewer"
+    },
+    {
+      "risk": "Candidate task graph is still too broad for small models.",
+      "impact": "medium",
+      "mitigation": "Critic must require final plan to split each layer into tests-first and implementation nodes.",
+      "owner": "planforge critic"
+    }
+  ],
+  "decision_log": [
+    {
+      "decision": "Use rule-based guarded cycle rather than predictive optimizer.",
+      "reason": "Matches approved V1 design and YAGNI constraints.",
+      "evidence": ["docs/superpowers/specs/2026-06-21-aeac-design.md", "user intent"],
+      "owner": "user"
+    },
+    {
+      "decision": "Use generic codexd semantic routes until registry validation confirms exact names.",
+      "reason": "Central registry has Codex CLI surface evidence but no obvious codexd route entries in reviewed excerpts.",
+      "evidence": ["/Users/braydon/projects/experiments/paia-agent-runtime/config/cognition-presets.toml"],
+      "owner": "model"
+    },
+    {
+      "decision": "Treat Enphase writes as configuration intents, not raw switching, until proven otherwise.",
+      "reason": "Avoids unsafe or unsupported hardware-control assumptions.",
+      "evidence": ["AEAC design spec", "critic requirement"],
+      "owner": "model"
+    }
+  ]
+}

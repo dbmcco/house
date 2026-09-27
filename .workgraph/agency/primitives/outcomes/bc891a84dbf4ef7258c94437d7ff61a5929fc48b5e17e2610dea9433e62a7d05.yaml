@@ -1,0 +1,25 @@
+id: bc891a84dbf4ef7258c94437d7ff61a5929fc48b5e17e2610dea9433e62a7d05
+name: three-list-review-format
+description: 'Review output must include three numbered lists: (1) agreements, (2) problems with specific quotes from the draft, (3) fixes tied by number to problems'
+domain_specificity: 5
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:08.786984Z
+access_control:
+  owner: bundled-starter
+  policy: open
+requires_human_oversight: true
+metadata:
+  domain_specificity: '5'
+  scope: task
+  parent_ids: ''
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  agency_quality: '100'
+  domain_raw: ''
+  agency_csv_row_idx: '420'

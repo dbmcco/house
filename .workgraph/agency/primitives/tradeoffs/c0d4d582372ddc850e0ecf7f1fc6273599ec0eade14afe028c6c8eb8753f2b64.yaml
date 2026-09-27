@@ -1,0 +1,23 @@
+id: c0d4d582372ddc850e0ecf7f1fc6273599ec0eade14afe028c6c8eb8753f2b64
+name: dispatch-parallel-when-independent
+description: 'When multiple tasks are independent and have no shared state: work on them in parallel rather than sequentially'
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:06.832110Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  agency_quality: '100'
+  domain_raw: ''
+  scope: task
+  parent_ids: ''
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  agency_csv_row_idx: '61'
+  domain_specificity: '0'

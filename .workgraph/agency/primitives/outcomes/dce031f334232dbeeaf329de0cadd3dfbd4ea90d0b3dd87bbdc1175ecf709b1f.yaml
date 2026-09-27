@@ -1,0 +1,24 @@
+id: dce031f334232dbeeaf329de0cadd3dfbd4ea90d0b3dd87bbdc1175ecf709b1f
+name: generalised-pattern-spec
+description: 'Output must include: (1) the generalised pattern statement with verb structure and causal logic intact, (2) boundary conditions and applicability limits from the source, (3) abstraction level tag (mechanistic | procedural | heuristic), (4) a cross-domain application example demonstrating portability.'
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:08.125239Z
+access_control:
+  owner: bundled-starter
+  policy: open
+requires_human_oversight: true
+metadata:
+  scope: task
+  domain_specificity: '0'
+  agency_quality: '100'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  parent_ids: ''
+  domain_raw: ''
+  agency_csv_row_idx: '296'

@@ -1,0 +1,25 @@
+id: 1ae4b365d15dd746544132f8719fbdce06362c3ad1818e4d6d9bc107675ba71e
+name: distinguish-unimplemented-from-broken
+description: When an expected feature is absent, investigate whether it was never implemented or was implemented and broke; record the finding because the fix paths differ
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline When an expected feature is absent, investigate whether it was never implemented or was implemented and broke; record the finding because the fix paths differ
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:09.322607Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  parent_ids: ''
+  agency_quality: '100'
+  scope: task
+  domain_raw: ''
+  domain_specificity: '0'
+  agency_csv_row_idx: '540'

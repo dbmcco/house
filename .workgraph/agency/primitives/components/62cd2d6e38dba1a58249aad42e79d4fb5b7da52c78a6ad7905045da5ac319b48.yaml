@@ -1,0 +1,30 @@
+id: 62cd2d6e38dba1a58249aad42e79d4fb5b7da52c78a6ad7905045da5ac319b48
+name: verify-coordination-contracts-from-both-sides
+description: When two components share a coordination contract (hash algorithm, serialisation format, schema), write tests validating the contract from both sides before integrating, not after
+domain_specificity: 25
+domain:
+- software
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline When two components share a coordination contract (hash algorithm, serialisation format, schema), write tests validating the contract from both sides before integrating, not after
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:07.420733Z
+access_control:
+  owner: bundled-starter
+  policy: open
+domain_tags:
+- software
+metadata:
+  scope: task
+  agency_csv_row_idx: '167'
+  agency_quality: '100'
+  domain_specificity: '25'
+  domain_raw: software
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  parent_ids: ''

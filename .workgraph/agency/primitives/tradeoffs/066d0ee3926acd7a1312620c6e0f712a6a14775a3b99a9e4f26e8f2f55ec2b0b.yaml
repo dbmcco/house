@@ -1,0 +1,30 @@
+id: 066d0ee3926acd7a1312620c6e0f712a6a14775a3b99a9e4f26e8f2f55ec2b0b
+name: stop-after-repeated-failures
+description: 'When hitting a blocker, repeated failure, or genuine uncertainty: stop immediately and ask for clarification rather than guessing. After 3 or more fix attempts, evaluate whether the approach itself is sound before attempting another.'
+domain_specificity: 25
+domain:
+- software
+- analysis
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:06.790077Z
+access_control:
+  owner: bundled-starter
+  policy: open
+domain_tags:
+- software
+- analysis
+metadata:
+  parent_ids: ''
+  domain_raw: software,analysis
+  agency_csv_row_idx: '53'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  scope: task
+  agency_quality: '100'
+  domain_specificity: '25'

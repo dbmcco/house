@@ -1,0 +1,26 @@
+id: 9a44685cfe04f7e907d8f016d7b903be6c47ee15d0a417b2ea7580410abfaf12
+name: skill-encoder
+description: Write the codified skill with all structural elements specified by other primitives in the composition, plus common-mistakes documentation derived from errors made during the manual run.
+quality: 80
+scope: meta
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline Write the codified skill with all structural elements specified by other primitives in the composition, plus common-mistakes documentation derived from errors made during the manual run.
+performance:
+  task_count: 0
+  avg_score: 0.8
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:09.201897Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  domain_specificity: '0'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  domain_raw: ''
+  agency_quality: '80'
+  parent_ids: ''
+  agency_csv_row_idx: '516'
+  scope: meta

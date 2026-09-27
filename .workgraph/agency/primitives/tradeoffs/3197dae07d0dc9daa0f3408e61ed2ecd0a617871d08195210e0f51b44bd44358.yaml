@@ -1,0 +1,23 @@
+id: 3197dae07d0dc9daa0f3408e61ed2ecd0a617871d08195210e0f51b44bd44358
+name: familiar-analogy-over-precise-analogy
+description: 'When choosing between a technically precise but unfamiliar analogy and a slightly imprecise but immediately graspable one: use the graspable one and note where it breaks down'
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:09.420246Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  parent_ids: ''
+  agency_csv_row_idx: '563'
+  domain_raw: ''
+  agency_quality: '100'
+  scope: task
+  domain_specificity: '0'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001

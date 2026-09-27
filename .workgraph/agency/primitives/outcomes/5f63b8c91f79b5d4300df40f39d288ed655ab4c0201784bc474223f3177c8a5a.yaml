@@ -1,0 +1,29 @@
+id: 5f63b8c91f79b5d4300df40f39d288ed655ab4c0201784bc474223f3177c8a5a
+name: issue-file-with-status-and-fix-trace
+description: 'Return an issue tracking file where each issue contains: title, status, files changed, root cause, fix description or deferral rationale, and commit hash'
+domain_specificity: 15
+domain:
+- software
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:09.377678Z
+access_control:
+  owner: bundled-starter
+  policy: open
+requires_human_oversight: true
+domain_tags:
+- software
+metadata:
+  agency_quality: '100'
+  domain_specificity: '15'
+  parent_ids: ''
+  scope: task
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  domain_raw: software
+  agency_csv_row_idx: '553'

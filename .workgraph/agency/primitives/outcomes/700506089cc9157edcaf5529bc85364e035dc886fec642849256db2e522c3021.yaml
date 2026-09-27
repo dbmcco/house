@@ -1,0 +1,29 @@
+id: 700506089cc9157edcaf5529bc85364e035dc886fec642849256db2e522c3021
+name: join-write-source-specified
+description: The output must include, for each JOIN, the write operation that populates the foreign key, the column type, and the origin of the value.
+domain_specificity: 60
+domain:
+- software
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:08.189847Z
+access_control:
+  owner: bundled-starter
+  policy: open
+requires_human_oversight: true
+domain_tags:
+- software
+metadata:
+  agency_quality: '100'
+  scope: task
+  domain_raw: software
+  agency_csv_row_idx: '308'
+  parent_ids: ''
+  domain_specificity: '60'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001

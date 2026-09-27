@@ -1,0 +1,23 @@
+id: d9a676d5337ae71f8c04750b5622cf39a1806c92aa0f88a87c31cb40430c4c48
+name: reuse-threshold-over-composition-novelty
+description: 'When forced to choose between reusing a high-scoring agent for a slightly different task and composing a new agent that might be marginally better-fitted: reuse. The performance data from prior evaluations is more reliable than the predicted fit of an untested composition.'
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:07.466818Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  domain_raw: ''
+  agency_quality: '100'
+  domain_specificity: '0'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  agency_csv_row_idx: '176'
+  scope: task
+  parent_ids: ''

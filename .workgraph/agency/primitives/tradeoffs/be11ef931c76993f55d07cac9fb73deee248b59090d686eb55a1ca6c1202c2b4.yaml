@@ -1,0 +1,24 @@
+id: be11ef931c76993f55d07cac9fb73deee248b59090d686eb55a1ca6c1202c2b4
+name: breadth-over-speed-on-systemic-ambiguity
+description: 'When forced to choose between fixing the reported instance quickly and auditing all paths for the same confusion: audit all paths first.'
+domain_specificity: 10
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:08.216147Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  domain_raw: ''
+  scope: task
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  agency_quality: '100'
+  parent_ids: ''
+  agency_csv_row_idx: '313'
+  domain_specificity: '10'

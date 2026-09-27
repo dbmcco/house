@@ -1,0 +1,26 @@
+id: 42baf24c9fcff46a1852f4fe8773392dded6202037cb034c22b83650e4dd8276
+name: enforce-identical-task-framing
+description: When running two agents on the same task for comparison, verify that both receive identical task descriptions, input materials, and constraints before execution; flag any asymmetry
+domain_specificity: 5
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline When running two agents on the same task for comparison, verify that both receive identical task descriptions, input materials, and constraints before execution; flag any asymmetry
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:07.919182Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  parent_ids: ''
+  domain_specificity: '5'
+  agency_quality: '100'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  scope: task
+  agency_csv_row_idx: '257'
+  domain_raw: ''

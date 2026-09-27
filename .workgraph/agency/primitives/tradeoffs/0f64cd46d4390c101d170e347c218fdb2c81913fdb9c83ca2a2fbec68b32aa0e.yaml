@@ -1,0 +1,28 @@
+id: 0f64cd46d4390c101d170e347c218fdb2c81913fdb9c83ca2a2fbec68b32aa0e
+name: end-to-end-test-over-layer-test
+description: 'When choosing between a test that validates one layer in isolation and a test that exercises the full path from user input to user output: write the end-to-end test first'
+domain_specificity: 15
+domain:
+- software
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:09.403091Z
+access_control:
+  owner: bundled-starter
+  policy: open
+domain_tags:
+- software
+metadata:
+  agency_csv_row_idx: '559'
+  parent_ids: ''
+  agency_quality: '100'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  domain_specificity: '15'
+  domain_raw: software
+  scope: task

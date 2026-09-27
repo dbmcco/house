@@ -1,0 +1,12 @@
+{
+  "actor": {
+    "id": "session-65573",
+    "actor_class": "interactive",
+    "name": "codex",
+    "repo": "house"
+  },
+  "started_at": "2026-06-21T22:23:48.876982+00:00",
+  "last_heartbeat": "2026-06-21T22:23:48.876982+00:00",
+  "current_task": "",
+  "status": "active"
+}

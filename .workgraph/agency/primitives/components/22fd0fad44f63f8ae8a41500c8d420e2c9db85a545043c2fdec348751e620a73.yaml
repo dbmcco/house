@@ -1,0 +1,32 @@
+id: 22fd0fad44f63f8ae8a41500c8d420e2c9db85a545043c2fdec348751e620a73
+name: classify-entity-alignment-on-shared-framework
+description: 'Compare where interdependent entities place themselves on a shared analytical framework; classify as: aligned (same position — proceed), adjacent (one-axis disagreement — resolve through dialogue about the differing axis), or diagonal (both-axis disagreement — requires empirical investigation or structural intervention)'
+domain_specificity: 40
+domain:
+- strategy
+- management
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline 'Compare where interdependent entities place themselves on a shared analytical framework; classify as: aligned (same position — proceed), adjacent (one-axis disagreement — resolve through dialogue about the differing axis), or diagonal (both-axis disagreement — requires empirical investigation or structural intervention)'
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:08.004723Z
+access_control:
+  owner: bundled-starter
+  policy: open
+domain_tags:
+- strategy
+- management
+metadata:
+  agency_quality: '100'
+  scope: task
+  domain_specificity: '40'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  parent_ids: ''
+  domain_raw: strategy,management
+  agency_csv_row_idx: '274'

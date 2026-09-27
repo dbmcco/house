@@ -1,0 +1,26 @@
+id: 1accc2b0a47a3078258e6caa4da306e91dc193b69c42f18a57b7c4175353bf0d
+name: score-via-seed-calibration
+description: Score the original draft first as seed calibration, then score all subsequent iterations against criteria definitions anchored to that seed
+domain_specificity: 25
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline Score the original draft first as seed calibration, then score all subsequent iterations against criteria definitions anchored to that seed
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:09.025179Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  parent_ids: ''
+  domain_specificity: '25'
+  domain_raw: ''
+  agency_csv_row_idx: '483'
+  agency_quality: '100'
+  scope: task
+  origin_instance_id: 00000000-0000-7000-8000-000000000001

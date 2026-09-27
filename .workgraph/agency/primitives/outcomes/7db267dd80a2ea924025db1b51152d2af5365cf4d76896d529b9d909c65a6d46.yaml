@@ -1,0 +1,25 @@
+id: 7db267dd80a2ea924025db1b51152d2af5365cf4d76896d529b9d909c65a6d46
+name: critique-names-problems-and-severity
+description: Return a critique that names each specific problem and its severity; do not dilute critical findings by balancing them with praise
+domain_specificity: 15
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:06.977986Z
+access_control:
+  owner: bundled-starter
+  policy: open
+requires_human_oversight: true
+metadata:
+  scope: task
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  agency_quality: '100'
+  domain_raw: ''
+  parent_ids: ''
+  agency_csv_row_idx: '87'
+  domain_specificity: '15'

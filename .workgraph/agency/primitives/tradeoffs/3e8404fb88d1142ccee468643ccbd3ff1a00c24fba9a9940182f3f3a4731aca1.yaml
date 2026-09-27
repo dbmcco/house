@@ -1,0 +1,30 @@
+id: 3e8404fb88d1142ccee468643ccbd3ff1a00c24fba9a9940182f3f3a4731aca1
+name: walkthrough-before-review
+description: 'When a specification is ready for review: simulate the user experience step by step rather than reading the spec statically. Complete the walkthrough and fill gaps before dispatching review agents. Walkthroughs find user-facing gaps that internal-consistency reviews miss.'
+domain_specificity: 55
+domain:
+- software
+- management
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:07.205955Z
+access_control:
+  owner: bundled-starter
+  policy: open
+domain_tags:
+- software
+- management
+metadata:
+  agency_csv_row_idx: '128'
+  domain_raw: software,management
+  scope: task
+  agency_quality: '100'
+  domain_specificity: '55'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  parent_ids: ''

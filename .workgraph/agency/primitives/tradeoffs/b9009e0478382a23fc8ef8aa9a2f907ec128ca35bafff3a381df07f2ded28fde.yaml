@@ -1,0 +1,23 @@
+id: b9009e0478382a23fc8ef8aa9a2f907ec128ca35bafff3a381df07f2ded28fde
+name: compose-regardless-of-task-domain
+description: 'When a task is non-software (research, analysis, planning) and composition feels unnecessary: compose through Agency anyway. Task domain is never a valid reason to skip composition; the composition step is lightweight and the quality gain applies to all task types'
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:09.464697Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  agency_quality: '100'
+  parent_ids: ''
+  domain_raw: ''
+  domain_specificity: '0'
+  agency_csv_row_idx: '573'
+  scope: task

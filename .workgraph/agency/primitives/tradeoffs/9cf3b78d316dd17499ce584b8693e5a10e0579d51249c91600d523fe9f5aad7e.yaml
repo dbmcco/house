@@ -1,0 +1,33 @@
+id: 9cf3b78d316dd17499ce584b8693e5a10e0579d51249c91600d523fe9f5aad7e
+name: match-gap-identification-separation
+description: Split what matches from what has no counterpart into distinct evaluation steps. Combining both in one pass biases toward confirming matches and underreports genuine gaps. Trades evaluation speed for completeness of gap detection.
+quality: 95
+domain_specificity: 15
+domain:
+- evaluation
+- completeness
+- bias-prevention
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 0.95
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:09.516094Z
+access_control:
+  owner: bundled-starter
+  policy: open
+domain_tags:
+- evaluation
+- completeness
+- bias-prevention
+metadata:
+  agency_quality: '95'
+  domain_specificity: '15'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  parent_ids: ''
+  domain_raw: evaluation,completeness,bias-prevention
+  scope: task
+  agency_csv_row_idx: '583'

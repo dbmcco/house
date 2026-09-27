@@ -1,0 +1,30 @@
+id: c6e62e844e913fc435de952ba80ca8dc889e065614885d9d58fefef975a0ae18
+name: run-verification-before-claiming-complete
+description: Identify the specific verification command or check that would prove a completion claim, run it, and read the full output before claiming a task is complete
+domain_specificity: 55
+domain:
+- software
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline Identify the specific verification command or check that would prove a completion claim, run it, and read the full output before claiming a task is complete
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:06.729349Z
+access_control:
+  owner: bundled-starter
+  policy: open
+domain_tags:
+- software
+metadata:
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  agency_quality: '100'
+  parent_ids: ''
+  domain_raw: software
+  agency_csv_row_idx: '42'
+  scope: task
+  domain_specificity: '55'

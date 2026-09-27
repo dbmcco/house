@@ -1,0 +1,30 @@
+id: 6182a64888333d0f569547e574c5eb323b1fa17e0243bc271f35fb1e92666271
+name: Creator Internal
+description: Search restricted to existing projects accessible to the human (federation). Lowest risk, highest absorbability.
+domain_specificity: 10
+domain:
+- general
+scope: meta:agent_creator
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+acceptable_tradeoffs:
+- Federation-only import from known-good stores
+- Prioritising proven primitives over novel ones
+unacceptable_tradeoffs:
+- Searching outside federated stores
+- Importing without checking existing store overlap
+performance:
+  task_count: 0
+  avg_score: null
+lineage:
+  generation: 0
+  created_by: human
+  created_at: 2026-06-21T22:07:06.129195Z
+access_control:
+  owner: local
+  policy: open
+domain_tags:
+- general
+metadata:
+  scope: meta:agent_creator
+  domain_specificity: '10'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001

@@ -1,0 +1,28 @@
+id: 743d8ebac3bef56d613a6cf8af0f58bb3ce69676a466032ff8aa32fd9db90217
+name: genuine-value-over-visible-pitch
+description: 'When inserting business development threads into a consulting deliverable: each addition must deliver genuine analytical value that the client would want even if they never hired the consultant again. If the addition only makes sense as a setup for further engagement, cut it — the client noticing a pitch is worse than missing a BD opportunity'
+domain_specificity: 50
+domain:
+- strategy
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:09.638869Z
+access_control:
+  owner: bundled-starter
+  policy: open
+domain_tags:
+- strategy
+metadata:
+  agency_quality: '100'
+  scope: task
+  domain_specificity: '50'
+  domain_raw: strategy
+  parent_ids: ''
+  agency_csv_row_idx: '606'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001

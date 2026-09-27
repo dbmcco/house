@@ -1,0 +1,51 @@
+{
+  "pass": false,
+  "summary": "The candidate is schema-shaped and materially better than the hand-written plan, but it still needs repair before Speedrift execution. The main gaps are control-capability validation, route validation, task granularity, and safety gates.",
+  "findings": [
+    {
+      "id": "critic-001",
+      "severity": "high",
+      "finding": "The candidate still treats Enphase configuration updates as broadly available before proving official API, auth, installer/account scope, gateway-local versus cloud scope, rate-limit, and reversible-command semantics.",
+      "required_repair": "Add a blocking upstream validation node before implementation that inspects official Enphase documentation and any locally available account/gateway constraints, records exact controllable intents, and downgrades unsupported actions to simulated/no-op intents."
+    },
+    {
+      "id": "critic-002",
+      "severity": "high",
+      "finding": "The tests-first ordering is too coarse. Rules, adaptive stability, and command dispatch are grouped in ways that allow implementation to begin before each layer has failing tests.",
+      "required_repair": "Split the Workgraph into per-layer test nodes followed by matching implementation nodes for state freshness/monotonicity, hysteresis/dwell, rule arbitration, adaptive stability tuning, command idempotency/expiry, and simulator integration."
+    },
+    {
+      "id": "critic-003",
+      "severity": "medium",
+      "finding": "Model routing uses generic semantic names but does not include an early registry validation/remapping task even though the central registry currently exposes a Codex CLI surface but no clearly confirmed codexd route entries.",
+      "required_repair": "Add a preflight node that validates central registry semantic routes, maps codexd.cheap/standard/premium to approved registry route names or asks the human, and forbids silent provider substitution."
+    },
+    {
+      "id": "critic-004",
+      "severity": "medium",
+      "finding": "The candidate does not explicitly call out the current repo hazards: broken simulator prototype code, in-memory versus socket bus ambiguity, nested module git directories, and the typo risk around energy/src/aeint.",
+      "required_repair": "Add cleanup/yagnidrift and repo-shape drift gates that require implementers to preserve module boundaries, avoid energy/src/aeint, and repair only simulator defects needed by the AEAC integration tests."
+    },
+    {
+      "id": "critic-005",
+      "severity": "medium",
+      "finding": "The UX waiver is not explicit enough. There is no UI in V1, but the plan must record that absence as a tested/waived product decision rather than omit UX coverage.",
+      "required_repair": "Add an explicit UX waiver approved by the user/design spec and an eval artifact that confirms no UI is added in V1."
+    },
+    {
+      "id": "critic-006",
+      "severity": "medium",
+      "finding": "Review obligations exist but the adversarial review boundary is not specific enough for home-energy safety and API-control overstatement.",
+      "required_repair": "Add a bounded adversarial review focused on fail-safe behavior, endpoint overclaims, oscillation prevention, and cross-module coupling, with max two rounds and clear stop conditions."
+    }
+  ],
+  "required_repairs": [
+    "Make Enphase API/auth/endpoint inspection a dependency of all command dispatcher implementation.",
+    "Split tests and implementation into small-model-ready paired nodes for every AEAC layer.",
+    "Add model-route registry validation before execution and forbid hardcoded provider/model IDs.",
+    "Record explicit UX waiver and no-UI eval.",
+    "Add repo-shape drift and cleanup tasks for simulator defects, typo prevention, and module boundary protection.",
+    "Strengthen Agency fallback, roborev, and bounded adversarial review closeout."
+  ],
+  "repair_target": ".workgraph/planforge/20260621-175434/plan.final.json"
+}

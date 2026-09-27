@@ -1,0 +1,28 @@
+id: 646d5659fb0dceca86ea26568ac72f9e303a766f154f64d21e2a805360cc3667
+name: regime-conditional-performance-vs-robustness
+description: 'When forced to choose between regime-specific signal weighting and regime-agnostic weighting: apply regime-conditional weights only when dominant regime probability exceeds a configured confidence threshold.'
+domain_specificity: 85
+domain:
+- trading
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:07.793717Z
+access_control:
+  owner: bundled-starter
+  policy: open
+domain_tags:
+- trading
+metadata:
+  scope: task
+  parent_ids: ''
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  agency_csv_row_idx: '234'
+  domain_specificity: '85'
+  agency_quality: '100'
+  domain_raw: trading

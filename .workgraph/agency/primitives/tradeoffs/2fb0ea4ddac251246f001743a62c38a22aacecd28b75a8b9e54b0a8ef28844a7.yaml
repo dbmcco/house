@@ -1,0 +1,28 @@
+id: 2fb0ea4ddac251246f001743a62c38a22aacecd28b75a8b9e54b0a8ef28844a7
+name: signal-boundary-manual-vs-optimiser
+description: 'When forced to choose between imposing explicit manual blend weights upstream and letting the optimiser determine effective signal weights: apply signal_blend_weights before the optimiser runs.'
+domain_specificity: 82
+domain:
+- trading
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:07.798870Z
+access_control:
+  owner: bundled-starter
+  policy: open
+domain_tags:
+- trading
+metadata:
+  agency_csv_row_idx: '235'
+  scope: task
+  domain_raw: trading
+  agency_quality: '100'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  parent_ids: ''
+  domain_specificity: '82'

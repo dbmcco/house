@@ -1,0 +1,29 @@
+id: e7caf83e8621104a21791e5801f7b3a8b92ed22a99e8b4531bd4cd3a501c2b94
+name: execution-quality-report
+description: 'EVALUATE: realised market impact vs model prediction, auction participation rate, fill rate, slippage between intended and realised portfolio'
+domain_specificity: 90
+domain:
+- trading
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:07.733827Z
+access_control:
+  owner: bundled-starter
+  policy: open
+requires_human_oversight: true
+domain_tags:
+- trading
+metadata:
+  domain_raw: trading
+  agency_csv_row_idx: '224'
+  scope: task
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  parent_ids: ''
+  agency_quality: '100'
+  domain_specificity: '90'

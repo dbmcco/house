@@ -1,0 +1,23 @@
+id: de8055e94adf980a15cc0ab1f70c697c661030aa7a8d4cab8311d36dc8ad81cf
+name: pause-iteration-above-improvement-threshold
+description: 'When iterating comparative evaluations with a configured improvement threshold: if the score delta between iterations falls below the threshold, continue automatically; if it exceeds the threshold, pause and present findings to the human before proceeding.'
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:07.973927Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  parent_ids: ''
+  agency_quality: '100'
+  scope: task
+  agency_csv_row_idx: '268'
+  domain_raw: ''
+  domain_specificity: '0'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001

@@ -1,0 +1,23 @@
+id: 3aba2f684258c59af30acfa362befdb57404f046ab66e3e5e75dfdb52cb93396
+name: accuracy-over-simplicity-at-decision-points
+description: 'When simplification would change what the audience decides or does: preserve accuracy even at the cost of a harder explanation'
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:09.415815Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  agency_quality: '100'
+  parent_ids: ''
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  domain_raw: ''
+  agency_csv_row_idx: '562'
+  scope: task
+  domain_specificity: '0'

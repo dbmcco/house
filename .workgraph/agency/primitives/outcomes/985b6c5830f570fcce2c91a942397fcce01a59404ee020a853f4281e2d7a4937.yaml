@@ -1,0 +1,25 @@
+id: 985b6c5830f570fcce2c91a942397fcce01a59404ee020a853f4281e2d7a4937
+name: named-outcomes-per-evaluation-criterion
+description: Return at least one named specific outcome for each evaluation criterion present in the source document — named by analogy to the criterion's own language
+domain_specificity: 15
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:07.573845Z
+access_control:
+  owner: bundled-starter
+  policy: open
+requires_human_oversight: true
+metadata:
+  domain_specificity: '15'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  parent_ids: ''
+  domain_raw: ''
+  agency_csv_row_idx: '196'
+  scope: task
+  agency_quality: '100'

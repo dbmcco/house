@@ -1,0 +1,32 @@
+id: a6750870097cb7b4bc4ab28f2e72b0ef6d34f32ef7a842684caf230840da3324
+name: distinguish-substance-from-structure
+description: Distinguish substantive results (decisions, conclusions) from structural results (frameworks, process insights that emerged)
+domain_specificity: 60
+domain:
+- management
+- strategy
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline Distinguish substantive results (decisions, conclusions) from structural results (frameworks, process insights that emerged)
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:06.559947Z
+access_control:
+  owner: bundled-starter
+  policy: open
+domain_tags:
+- management
+- strategy
+metadata:
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  agency_quality: '100'
+  domain_specificity: '60'
+  scope: task
+  domain_raw: management,strategy
+  agency_csv_row_idx: '13'
+  parent_ids: ''

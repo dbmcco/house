@@ -1,0 +1,32 @@
+id: 6b2b496ea4e9efacc0d1726931c2dcb3d4697611802af6b4a3aa42e6011017f1
+name: propose-explicit-thesis
+description: Propose an explicit arguable thesis from source material, not just a topic description
+domain_specificity: 50
+domain:
+- writing
+- research
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline Propose an explicit arguable thesis from source material, not just a topic description
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:06.512009Z
+access_control:
+  owner: bundled-starter
+  policy: open
+domain_tags:
+- writing
+- research
+metadata:
+  agency_csv_row_idx: '4'
+  agency_quality: '100'
+  domain_specificity: '50'
+  domain_raw: writing,research
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  parent_ids: ''
+  scope: task

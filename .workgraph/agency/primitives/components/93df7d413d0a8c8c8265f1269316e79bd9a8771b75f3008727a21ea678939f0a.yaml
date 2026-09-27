@@ -1,0 +1,30 @@
+id: 93df7d413d0a8c8c8265f1269316e79bd9a8771b75f3008727a21ea678939f0a
+name: read-source-before-specifying
+description: Read existing source files before writing specification sections that reference them
+domain_specificity: 85
+domain:
+- software
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline Read existing source files before writing specification sections that reference them
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:07.042878Z
+access_control:
+  owner: bundled-starter
+  policy: open
+domain_tags:
+- software
+metadata:
+  domain_raw: software
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  agency_csv_row_idx: '99'
+  agency_quality: '100'
+  parent_ids: ''
+  scope: task
+  domain_specificity: '85'

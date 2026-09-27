@@ -1,0 +1,26 @@
+id: d3d6bfac1e5a618a1e77a730c04fa8fc93fa3cce001d1c5cefa16e25e591e784
+name: test-one-variable-at-a-time
+description: Make the smallest possible change to test each hypothesis; change one variable at a time
+domain_specificity: 15
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline Make the smallest possible change to test each hypothesis; change one variable at a time
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:06.685404Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  agency_quality: '100'
+  domain_specificity: '15'
+  scope: task
+  parent_ids: ''
+  domain_raw: ''
+  agency_csv_row_idx: '35'

@@ -1,0 +1,26 @@
+id: 1182dcc901dd58b9f1154c88c296542c5c3fc842ab126269b604cff310ed84e6
+name: validate-rubric-discriminability
+description: Test a rubric against known-good and known-bad examples to verify it produces different scores; flag dimensions where scores collapse to the same level
+domain_specificity: 5
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline Test a rubric against known-good and known-bad examples to verify it produces different scores; flag dimensions where scores collapse to the same level
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:07.895214Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  agency_quality: '100'
+  agency_csv_row_idx: '253'
+  scope: task
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  parent_ids: ''
+  domain_raw: ''
+  domain_specificity: '5'

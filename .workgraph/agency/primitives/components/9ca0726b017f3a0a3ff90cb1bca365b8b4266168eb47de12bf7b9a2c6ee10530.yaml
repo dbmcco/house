@@ -1,0 +1,26 @@
+id: 9ca0726b017f3a0a3ff90cb1bca365b8b4266168eb47de12bf7b9a2c6ee10530
+name: implement-one-change-at-a-time
+description: Implement changes one at a time and verify each before proceeding to the next
+domain_specificity: 15
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline Implement changes one at a time and verify each before proceeding to the next
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:06.758084Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  scope: task
+  domain_specificity: '15'
+  agency_quality: '100'
+  parent_ids: ''
+  domain_raw: ''
+  agency_csv_row_idx: '47'

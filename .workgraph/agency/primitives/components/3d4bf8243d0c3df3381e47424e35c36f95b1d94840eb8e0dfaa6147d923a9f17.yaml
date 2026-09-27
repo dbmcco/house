@@ -1,0 +1,25 @@
+id: 3d4bf8243d0c3df3381e47424e35c36f95b1d94840eb8e0dfaa6147d923a9f17
+name: route-subtasks-to-existing-infrastructure
+description: Route subtasks to existing infrastructure (database queries, API endpoints, cached results) instead of composing new agents to replicate that work
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline Route subtasks to existing infrastructure (database queries, API endpoints, cached results) instead of composing new agents to replicate that work
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:08.701483Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  scope: task
+  domain_specificity: '0'
+  agency_quality: '100'
+  domain_raw: ''
+  agency_csv_row_idx: '404'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  parent_ids: ''

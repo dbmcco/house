@@ -1,0 +1,25 @@
+id: 5e766ba0c49b47d99100906ff94f4f7b885fc3bfce40c39b9c3beead4b098288
+name: anticipate-common-misconceptions
+description: Identify the most likely misconception the audience will form and address it explicitly before it takes root
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline Identify the most likely misconception the audience will form and address it explicitly before it takes root
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:09.335076Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  domain_raw: ''
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  scope: task
+  agency_csv_row_idx: '543'
+  agency_quality: '100'
+  domain_specificity: '0'
+  parent_ids: ''

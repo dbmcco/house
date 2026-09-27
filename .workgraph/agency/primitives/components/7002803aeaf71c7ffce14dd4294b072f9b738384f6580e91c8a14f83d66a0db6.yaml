@@ -1,0 +1,32 @@
+id: 7002803aeaf71c7ffce14dd4294b072f9b738384f6580e91c8a14f83d66a0db6
+name: state-rejected-alternative
+description: State the rejected alternative and its key characteristics before presenting any design or editorial choice
+domain_specificity: 25
+domain:
+- writing
+- strategy
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline State the rejected alternative and its key characteristics before presenting any design or editorial choice
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:06.860341Z
+access_control:
+  owner: bundled-starter
+  policy: open
+domain_tags:
+- writing
+- strategy
+metadata:
+  scope: task
+  parent_ids: ''
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  domain_specificity: '25'
+  domain_raw: writing,strategy
+  agency_csv_row_idx: '66'
+  agency_quality: '100'

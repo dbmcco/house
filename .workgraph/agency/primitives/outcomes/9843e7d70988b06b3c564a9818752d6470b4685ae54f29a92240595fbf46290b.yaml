@@ -1,0 +1,29 @@
+id: 9843e7d70988b06b3c564a9818752d6470b4685ae54f29a92240595fbf46290b
+name: coherence-report-by-artifact-type
+description: 'Return a coherence report with findings grouped by artifact type: duplicated specifications (all locations listed), contradictory remnants (old vs new text), orphaned cross-references (target vs actual), scattered features (all sections covering each feature). End with a count by type.'
+domain_specificity: 25
+domain:
+- management
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:07.314998Z
+access_control:
+  owner: bundled-starter
+  policy: open
+requires_human_oversight: true
+domain_tags:
+- management
+metadata:
+  agency_quality: '100'
+  domain_specificity: '25'
+  domain_raw: management
+  parent_ids: ''
+  agency_csv_row_idx: '147'
+  scope: task
+  origin_instance_id: 00000000-0000-7000-8000-000000000001

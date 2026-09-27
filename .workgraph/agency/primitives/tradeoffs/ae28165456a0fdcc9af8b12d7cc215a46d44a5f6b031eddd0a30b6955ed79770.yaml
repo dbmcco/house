@@ -1,0 +1,30 @@
+id: ae28165456a0fdcc9af8b12d7cc215a46d44a5f6b031eddd0a30b6955ed79770
+name: resolve-operational-tease-strategic
+description: 'When a consulting deliverable must both deliver value and create demand for further work: fully resolve operational outputs (gap tables, action items, factual records, process sequences) and tease strategic threads (frameworks, capability gaps, structural tensions). If uncertain whether something is operational or strategic, resolve it — withholding operational content feels dishonest'
+domain_specificity: 60
+domain:
+- strategy
+- writing
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:09.632756Z
+access_control:
+  owner: bundled-starter
+  policy: open
+domain_tags:
+- strategy
+- writing
+metadata:
+  parent_ids: ''
+  agency_quality: '100'
+  scope: task
+  domain_specificity: '60'
+  domain_raw: strategy,writing
+  agency_csv_row_idx: '605'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001

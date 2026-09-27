@@ -1,0 +1,19 @@
+{
+  "id": "flip-aeac-00-registry-preflight-2026-06-21T22-23-36.761358+00-00",
+  "task_id": "aeac-00-registry-preflight",
+  "agent_id": "79ba3db989872efc9eba2fab3611f28d3d518e782e53684539c3212bb661a9f8",
+  "role_id": "08c5ab2817b91a9cf55f6d32dff666c2ec08d264d5d573e26b1c2741278f6ff0",
+  "tradeoff_id": "05fcbcd2a9341fc90a6f8cdd87bbedbf0cead0a35b75d7cf8cf26cee6432675a",
+  "score": 0.934,
+  "dimensions": {
+    "hallucination_rate": 0.08,
+    "requirement_coverage": 0.9,
+    "semantic_match": 0.98,
+    "specificity_match": 0.86
+  },
+  "notes": "Same core preflight task: validate approved model route mappings and record Workgraph readiness before any implementation runs. The inference captures the key acceptance criteria, no-silent-substitution constraint, and preflight-only deliverable, but it is slightly more generic than the source and omits some exact operational details such as the specific read-first files and the explicit speedrift/specdrift/agencydrift hooks.\n\nFLIP metadata: {\"comparison_model\":\"gpt-5.4-mini\",\"comparison_source\":\"task-model\",\"inference_model\":\"gpt-5.4-mini\",\"inference_source\":\"task-model\",\"inferred_prompt\":\"Create a preflight evidence note for the AEAC plan at `.workgraph/planforge/20260621-175434/route-preflight.md`. Before any implementation work runs, inspect the central registry and planforge context files, confirm the approved route mappings for `codex:gpt-5.4-mini`, `codex:default`, and `codex:gpt-5.5`, and explicitly reject any silent provider/model substitution. Record Workgraph readiness by checking status/ready output and whether `wg init` or `wg service start` is required before execution can proceed. If a route is unavailable, document the approved mapping or human escalation path; if Workgraph is not initialized, note that execution must stop at preflight until the service is ready. The deliverable is documentation/evidence only, not application-code changes.\"}",
+  "evaluator": "flip:gpt-5.4-mini+gpt-5.4-mini",
+  "timestamp": "2026-06-21T22:23:36.761358+00:00",
+  "model": "gpt-5.4-mini",
+  "source": "flip"
+}

@@ -1,0 +1,30 @@
+id: 86b378587f01c7556fde7fa6e87b13d0de1bbd2f6cc9a7163f3016044a7fdca9
+name: New primitive candidates
+description: New primitive candidates sourced from outside the current store, specified at the correct granularity, with provenance notes and absorptive capacity flags.
+domain_specificity: 10
+domain:
+- general
+scope: meta:agent_creator
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+success_criteria:
+- Sourced from outside current primitive store
+- Independently testable and recombinable
+- Provenance notes included
+- Absorptive capacity assessment provided
+performance:
+  task_count: 0
+  avg_score: null
+lineage:
+  generation: 0
+  created_by: human
+  created_at: 2026-06-21T22:07:06.047191Z
+access_control:
+  owner: local
+  policy: open
+requires_human_oversight: true
+domain_tags:
+- general
+metadata:
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  domain_specificity: '10'
+  scope: meta:agent_creator

@@ -1,0 +1,30 @@
+id: 812a54a1f15c958bf6f8a3a387805bae5e687cb3344db86b47e87d3f92a81fbb
+name: estimate-signal-decay-halflife
+description: Estimate per-signal alpha half-life from historical signal-return relationships at multiple horizons
+domain_specificity: 86
+domain:
+- trading
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline Estimate per-signal alpha half-life from historical signal-return relationships at multiple horizons
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:07.663825Z
+access_control:
+  owner: bundled-starter
+  policy: open
+domain_tags:
+- trading
+metadata:
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  scope: task
+  parent_ids: ''
+  domain_raw: trading
+  agency_quality: '100'
+  agency_csv_row_idx: '212'
+  domain_specificity: '86'

@@ -1,0 +1,26 @@
+id: bbedab135dc82f0abdbc4c730d793674eb4b7ce75fdc61f4a9baee8a122b83a2
+name: verify-indirection-resolves-to-current-state
+description: Before acting on any symbolic reference (tag, alias, URL, cached value, pointer, branch ref), verify it resolves to the intended current state. Indirection goes stale silently.
+quality: 90
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline Before acting on any symbolic reference (tag, alias, URL, cached value, pointer, branch ref), verify it resolves to the intended current state. Indirection goes stale silently.
+performance:
+  task_count: 0
+  avg_score: 0.9
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:09.554858Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  agency_quality: '90'
+  domain_specificity: '0'
+  agency_csv_row_idx: '590'
+  domain_raw: ''
+  parent_ids: ''
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  scope: task

@@ -1,0 +1,30 @@
+id: a5ea5900b3996de61eeb8872ba13189f9945ce7acf1e1c0f5ed947a5c372efcb
+name: flag-corporate-events
+description: Flag names with upcoming corporate or index events; classify each as impact_category in {high, medium, low, unknown}
+domain_specificity: 78
+domain:
+- trading
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline Flag names with upcoming corporate or index events; classify each as impact_category in {high, medium, low, unknown}
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:07.652180Z
+access_control:
+  owner: bundled-starter
+  policy: open
+domain_tags:
+- trading
+metadata:
+  agency_csv_row_idx: '210'
+  domain_specificity: '78'
+  agency_quality: '100'
+  scope: task
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  parent_ids: ''
+  domain_raw: trading

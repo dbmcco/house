@@ -1,0 +1,30 @@
+id: d37f732913fe6d64c3618b546873c372248976a7a1582169b4a4c064a85401a4
+name: writing-plan-before-writing-agents
+description: 'Before dispatching writing agents for a multi-section document, produce an enriched writing plan that specifies for each section: what it must say, its structural role, specific evidence to cite, tone guidance, connections to other sections, and length target — detailed enough that writing agents can execute without asking questions'
+domain_specificity: 30
+domain:
+- writing
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline 'Before dispatching writing agents for a multi-section document, produce an enriched writing plan that specifies for each section: what it must say, its structural role, specific evidence to cite, tone guidance, connections to other sections, and length target — detailed enough that writing agents can execute without asking questions'
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:09.654717Z
+access_control:
+  owner: bundled-starter
+  policy: open
+domain_tags:
+- writing
+metadata:
+  scope: task
+  agency_quality: '100'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  domain_specificity: '30'
+  parent_ids: ''
+  agency_csv_row_idx: '609'
+  domain_raw: writing

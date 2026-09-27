@@ -1,0 +1,23 @@
+id: d561c80e90bdb24303a083325621bf61097b82bcdfd51df57b9ef289a2a7d01d
+name: address-misconception-before-advancing
+description: 'When the audience holds a misconception that will interfere with understanding the next concept: correct it before introducing new material, even if it interrupts the planned sequence'
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:09.428636Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  agency_quality: '100'
+  scope: task
+  domain_specificity: '0'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  parent_ids: ''
+  domain_raw: ''
+  agency_csv_row_idx: '565'

@@ -1,0 +1,23 @@
+id: a9fc9ce159b5123680b129d950eec6c954300f31fe2b42467c3e8b880e716a99
+name: parallel-revision-tracks-then-single-integration
+description: 'When a document requires multiple types of revision (client-requested changes, cuts, additions): run revision tracks in parallel as separate agents, then integrate all changes in a single assembly pass. Do not apply changes sequentially — sequential application causes each track to work against a moving target'
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:09.649630Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  domain_specificity: '0'
+  parent_ids: ''
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  agency_csv_row_idx: '608'
+  domain_raw: ''
+  agency_quality: '100'
+  scope: task

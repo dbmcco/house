@@ -1,0 +1,25 @@
+id: 2cee6cb009b93212c65e8c8346eaaeb0eb637534e4a5155e64d8302b46f1ccc2
+name: numeric-quality-score-per-item
+description: Return a 1-5 numeric quality score for each item produced, with one sentence justifying the score against a stated criterion
+domain_specificity: 10
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:07.596797Z
+access_control:
+  owner: bundled-starter
+  policy: open
+requires_human_oversight: true
+metadata:
+  parent_ids: ''
+  domain_raw: ''
+  agency_csv_row_idx: '200'
+  domain_specificity: '10'
+  agency_quality: '100'
+  scope: task
+  origin_instance_id: 00000000-0000-7000-8000-000000000001

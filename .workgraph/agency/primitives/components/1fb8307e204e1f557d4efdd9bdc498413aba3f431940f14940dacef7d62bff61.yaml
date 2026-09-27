@@ -1,0 +1,26 @@
+id: 1fb8307e204e1f557d4efdd9bdc498413aba3f431940f14940dacef7d62bff61
+name: embed-supporting-evidence-in-descriptions
+description: Weave credentials, institutional validation, or other supporting evidence into substantive descriptions rather than presenting them in a separate section
+domain_specificity: 15
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline Weave credentials, institutional validation, or other supporting evidence into substantive descriptions rather than presenting them in a separate section
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:08.370737Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  domain_raw: ''
+  agency_quality: '100'
+  agency_csv_row_idx: '343'
+  domain_specificity: '15'
+  parent_ids: ''
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  scope: task

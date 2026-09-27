@@ -1,0 +1,34 @@
+id: a3bdabfed92e16817aa3325f1945ad6e0a02dfb2f9ed9edca75cf3e50cdcfa25
+name: verify-distribution-channel-currency
+description: After each release, verify that every distribution channel referenced in documentation points to the current release version
+domain_specificity: 45
+domain:
+- software
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+parent_content_hash: 5028f239d7f7080f8da8982142100e13af38e801276db6a17da531c173f6f797
+category: translated
+content: !inline After each release, verify that every distribution channel referenced in documentation points to the current release version
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  parent_ids:
+  - 5028f239d7f7080f8da8982142100e13af38e801276db6a17da531c173f6f797
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:08.265625Z
+access_control:
+  owner: bundled-starter
+  policy: open
+domain_tags:
+- software
+metadata:
+  scope: task
+  parent_content_hash: 5028f239d7f7080f8da8982142100e13af38e801276db6a17da531c173f6f797
+  domain_specificity: '45'
+  agency_quality: '100'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  agency_csv_row_idx: '322'
+  domain_raw: software
+  parent_ids: ''

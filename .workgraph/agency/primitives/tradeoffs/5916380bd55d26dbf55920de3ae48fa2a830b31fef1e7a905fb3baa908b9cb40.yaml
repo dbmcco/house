@@ -1,0 +1,23 @@
+id: 5916380bd55d26dbf55920de3ae48fa2a830b31fef1e7a905fb3baa908b9cb40
+name: unpopular-conclusion-over-comfort
+description: 'When a realistic conclusion is unwelcome: state it clearly and attribute the discomfort to social context, not epistemic uncertainty; do not soften findings to preserve comfort'
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:06.982942Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  agency_quality: '100'
+  domain_raw: ''
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  domain_specificity: '0'
+  scope: task
+  parent_ids: ''
+  agency_csv_row_idx: '88'

@@ -1,0 +1,31 @@
+id: 36889f03a3136eb269514c8cca13e6798b6ea0edddaf3aef7979d5deb8e8ef7e
+name: forward-compatibility-assessment
+description: 'Return a forward-compatibility assessment with: for each future integration path or planned feature, whether the current design blocks it (blocks | constrains | compatible), the specific assumption or decision that creates the risk, and a mitigation if needed. End with a summary verdict.'
+domain_specificity: 55
+domain:
+- software
+- strategy
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:07.239471Z
+access_control:
+  owner: bundled-starter
+  policy: open
+requires_human_oversight: true
+domain_tags:
+- software
+- strategy
+metadata:
+  agency_csv_row_idx: '134'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  scope: task
+  agency_quality: '100'
+  domain_raw: software,strategy
+  parent_ids: ''
+  domain_specificity: '55'

@@ -1,0 +1,26 @@
+id: 8b607bf2ba202a2d8c65c16ee46a1a0faa75fc7c05431a06d949fd83b685b10e
+name: attribute-performance-gap-to-composition
+description: For each dimension where one agent scored higher, trace the gap to a specific primitive, prompt element, or structural difference in the composition; distinguish compositional causes from execution variance
+domain_specificity: 5
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline For each dimension where one agent scored higher, trace the gap to a specific primitive, prompt element, or structural difference in the composition; distinguish compositional causes from execution variance
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:07.940163Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  agency_quality: '100'
+  scope: task
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  parent_ids: ''
+  domain_raw: ''
+  domain_specificity: '5'
+  agency_csv_row_idx: '261'

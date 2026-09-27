@@ -1,0 +1,19 @@
+{
+  "id": "flip-aeac-02-contract-tests-2026-06-21T22-33-23.762738+00-00",
+  "task_id": "aeac-02-contract-tests",
+  "agent_id": "79ba3db989872efc9eba2fab3611f28d3d518e782e53684539c3212bb661a9f8",
+  "role_id": "08c5ab2817b91a9cf55f6d32dff666c2ec08d264d5d573e26b1c2741278f6ff0",
+  "tradeoff_id": "05fcbcd2a9341fc90a6f8cdd87bbedbf0cead0a35b75d7cf8cf26cee6432675a",
+  "score": 0.0,
+  "dimensions": {
+    "specificity_match": 0.0,
+    "requirement_coverage": 0.0,
+    "semantic_match": 0.0,
+    "hallucination_rate": 1.0
+  },
+  "notes": "The inferred task is an orchestration/assignment decision, while the actual task is to write AEAC contract and module-boundary tests first. None of the original testing, path-boundary, or import-constraint requirements are preserved, and the inferred routing/clarification criteria are fabricated.\n\nFLIP metadata: {\"comparison_model\":\"default\",\"comparison_source\":\"task-model\",\"inference_model\":\"default\",\"inference_source\":\"task-model\",\"inferred_prompt\":\"You are an Assigner agent. Evaluate the incoming task against the available agent configurations and choose the best-fit executor. Your goal is to route the task to the most appropriate agent based on role fit, expected outcomes, and trade-offs, while accounting for performance history and confidence level.\\n\\nRequirements:\\n- Inspect the task description and determine which agent configuration is the best match.\\n- Use a balanced approach: if confidence is low, flag it explicitly rather than forcing a guess.\\n- If the task is ambiguous or missing critical details, ask a short clarification question instead of assigning blindly.\\n- Prefer the agent whose role components and trade-off profile best align with the work.\\n- Keep the output concise and focused on the assignment decision.\\n\\nAcceptance criteria:\\n- A clear assignment decision is produced when confidence is sufficient.\\n- Low-confidence matches are labeled as such.\\n- Clarification is requested when necessary.\\n- The result reflects the task's role fit, desired outcome, and trade-off configuration rather than a superficial keyword match.\\n\\nConstraints/context:\\n- This is an orchestration/triage task, not an implementation task.\\n- Preserve module or workflow boundaries when making the assignment.\\n- Do not over-interpret incomplete information; prefer explicit uncertainty handling over speculative routing.\"}",
+  "evaluator": "flip:default+default",
+  "timestamp": "2026-06-21T22:33:23.762738+00:00",
+  "model": "default",
+  "source": "flip"
+}

@@ -1,0 +1,31 @@
+id: b5f38da25769df5f2da46f16c4fb840d700e6afa580c92ae310aa919424217a6
+name: content-sourcing-summary
+description: 'Return a sourcing summary tracking the proportion of output derived from: direct quotation, paraphrase, elaboration, and generated content'
+domain_specificity: 60
+domain:
+- writing
+- research
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:06.599892Z
+access_control:
+  owner: bundled-starter
+  policy: open
+requires_human_oversight: true
+domain_tags:
+- writing
+- research
+metadata:
+  scope: task
+  agency_quality: '100'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  parent_ids: ''
+  domain_raw: writing,research
+  domain_specificity: '60'
+  agency_csv_row_idx: '20'

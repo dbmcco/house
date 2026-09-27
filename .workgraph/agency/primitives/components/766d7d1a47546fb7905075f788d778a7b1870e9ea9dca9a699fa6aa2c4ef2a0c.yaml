@@ -1,0 +1,30 @@
+id: 766d7d1a47546fb7905075f788d778a7b1870e9ea9dca9a699fa6aa2c4ef2a0c
+name: estimate-return-covariance
+description: Estimate the return covariance structure using the configured estimation method
+domain_specificity: 80
+domain:
+- trading
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline Estimate the return covariance structure using the configured estimation method
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:07.633736Z
+access_control:
+  owner: bundled-starter
+  policy: open
+domain_tags:
+- trading
+metadata:
+  parent_ids: ''
+  domain_raw: trading
+  agency_csv_row_idx: '207'
+  agency_quality: '100'
+  scope: task
+  domain_specificity: '80'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001

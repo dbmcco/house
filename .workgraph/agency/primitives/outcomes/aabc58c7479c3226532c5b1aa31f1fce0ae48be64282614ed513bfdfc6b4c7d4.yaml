@@ -1,0 +1,31 @@
+id: aabc58c7479c3226532c5b1aa31f1fce0ae48be64282614ed513bfdfc6b4c7d4
+name: verification-summary
+description: 'Return a summary with: total claim count, count per verification status, percentage per status, and brief analysis of patterns'
+domain_specificity: 50
+domain:
+- research
+- analysis
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:06.588154Z
+access_control:
+  owner: bundled-starter
+  policy: open
+requires_human_oversight: true
+domain_tags:
+- research
+- analysis
+metadata:
+  scope: task
+  agency_quality: '100'
+  domain_raw: research,analysis
+  domain_specificity: '50'
+  parent_ids: ''
+  agency_csv_row_idx: '18'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001

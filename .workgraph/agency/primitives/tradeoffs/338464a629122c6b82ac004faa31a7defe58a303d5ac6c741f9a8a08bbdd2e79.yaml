@@ -1,0 +1,24 @@
+id: 338464a629122c6b82ac004faa31a7defe58a303d5ac6c741f9a8a08bbdd2e79
+name: full-rewrite-then-surgical
+description: 'When forced to choose between full rewrite and surgical edit: use full rewrites for the first 2-3 iterations, then switch to surgical edits once scores stabilise'
+domain_specificity: 25
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:09.046164Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  domain_raw: ''
+  scope: task
+  domain_specificity: '25'
+  agency_csv_row_idx: '487'
+  agency_quality: '100'
+  parent_ids: ''

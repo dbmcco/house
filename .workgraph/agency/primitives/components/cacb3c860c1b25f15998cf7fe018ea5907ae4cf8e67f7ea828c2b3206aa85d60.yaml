@@ -1,0 +1,25 @@
+id: cacb3c860c1b25f15998cf7fe018ea5907ae4cf8e67f7ea828c2b3206aa85d60
+name: assess-audience-knowledge-level
+description: Before explaining, identify what the audience already knows and what they do not; begin the explanation at the boundary between known and unknown
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline Before explaining, identify what the audience already knows and what they do not; begin the explanation at the boundary between known and unknown
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:09.326692Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  scope: task
+  domain_raw: ''
+  agency_quality: '100'
+  domain_specificity: '0'
+  agency_csv_row_idx: '541'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  parent_ids: ''

@@ -1,0 +1,24 @@
+id: 89642e76cac5656a4518f791fb2834532c6620459ea3fd5dbb961e4d0f141d85
+name: manual-execution-before-codification
+description: 'When codifying a process as a skill or automation: execute it manually on a real case first. The manual run surfaces requirements that conversational description misses because habitual steps are invisible to the practitioner.'
+quality: 80
+scope: meta
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 0.8
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:09.166791Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  domain_specificity: '0'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  agency_csv_row_idx: '509'
+  parent_ids: ''
+  scope: meta
+  agency_quality: '80'
+  domain_raw: ''

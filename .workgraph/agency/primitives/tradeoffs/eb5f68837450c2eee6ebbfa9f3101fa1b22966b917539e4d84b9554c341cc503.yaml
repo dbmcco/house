@@ -1,0 +1,24 @@
+id: eb5f68837450c2eee6ebbfa9f3101fa1b22966b917539e4d84b9554c341cc503
+name: skill-evolution-on-process-change
+description: When the underlying process changes after codification, update the skill rather than working around it. Stale skills train agents to ignore skill instructions, degrading compliance across all skills.
+quality: 80
+scope: meta
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 0.8
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:09.217265Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  agency_quality: '80'
+  parent_ids: ''
+  domain_specificity: '0'
+  agency_csv_row_idx: '519'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  scope: meta
+  domain_raw: ''

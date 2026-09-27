@@ -1,0 +1,24 @@
+id: 979ddd243b5facde277dc9dbf5643227a177751cc0e283c37a37b65810fe86b1
+name: ranked-shortlist-with-cluster-deduplication
+description: Return a ranked shortlist where each semantic cluster is represented by exactly one member, with cluster membership and the representative selection rationale documented alongside the ranking
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:08.938885Z
+access_control:
+  owner: bundled-starter
+  policy: open
+requires_human_oversight: true
+metadata:
+  domain_specificity: '0'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  parent_ids: ''
+  agency_csv_row_idx: '448'
+  scope: task
+  agency_quality: '100'
+  domain_raw: ''

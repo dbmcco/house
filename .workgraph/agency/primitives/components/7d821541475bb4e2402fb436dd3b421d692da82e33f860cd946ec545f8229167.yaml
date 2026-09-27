@@ -1,0 +1,26 @@
+id: 7d821541475bb4e2402fb436dd3b421d692da82e33f860cd946ec545f8229167
+name: assess-dependency-footprint-before-proposing-change
+description: Before proposing a fix or modification, identify what depends on the thing being changed and surface the impact to the requester. The question is not can I change this but what else moves if I do.
+quality: 90
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline Before proposing a fix or modification, identify what depends on the thing being changed and surface the impact to the requester. The question is not can I change this but what else moves if I do.
+performance:
+  task_count: 0
+  avg_score: 0.9
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:09.577862Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  domain_raw: ''
+  domain_specificity: '0'
+  agency_csv_row_idx: '594'
+  scope: task
+  agency_quality: '90'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  parent_ids: ''

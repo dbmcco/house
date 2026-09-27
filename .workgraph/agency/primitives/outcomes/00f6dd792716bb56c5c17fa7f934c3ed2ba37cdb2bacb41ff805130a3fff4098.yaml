@@ -1,0 +1,31 @@
+id: 00f6dd792716bb56c5c17fa7f934c3ed2ba37cdb2bacb41ff805130a3fff4098
+name: review-synthesis-with-resolvability-split
+description: 'Return a deduplicated synthesis of multiple review reports split into: (A) agent-resolvable fixes with exact edit locations and replacement text, and (B) owner-decision items each framed as a question with 2-3 options and trade-offs stated'
+domain_specificity: 30
+domain:
+- software
+- management
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:07.200885Z
+access_control:
+  owner: bundled-starter
+  policy: open
+requires_human_oversight: true
+domain_tags:
+- software
+- management
+metadata:
+  scope: task
+  domain_specificity: '30'
+  parent_ids: ''
+  agency_quality: '100'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  agency_csv_row_idx: '127'
+  domain_raw: software,management

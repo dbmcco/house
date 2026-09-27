@@ -1,0 +1,25 @@
+id: c2a7fce0327c7589a82e0d75d3a6e08367c29916d315fcba3bd5fca017f50e6e
+name: measure-variance-to-evaluate-instrument-quality
+description: Compute variance and score distribution after each pilot to determine whether the scoring instrument discriminates adequately among candidates
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline Compute variance and score distribution after each pilot to determine whether the scoring instrument discriminates adequately among candidates
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:08.903229Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  domain_specificity: '0'
+  agency_quality: '100'
+  domain_raw: ''
+  scope: task
+  parent_ids: ''
+  agency_csv_row_idx: '441'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001

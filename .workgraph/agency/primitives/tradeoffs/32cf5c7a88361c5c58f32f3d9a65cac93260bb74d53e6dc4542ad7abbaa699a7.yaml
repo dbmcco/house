@@ -1,0 +1,30 @@
+id: 32cf5c7a88361c5c58f32f3d9a65cac93260bb74d53e6dc4542ad7abbaa699a7
+name: Creator Adjacent
+description: Search restricted to domains the human specifies as similar to current work. Moderate exploration with high absorptive capacity.
+domain_specificity: 10
+domain:
+- general
+scope: meta:agent_creator
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+acceptable_tradeoffs:
+- Focused search in human-specified adjacent domains
+- Higher confidence in absorbability
+unacceptable_tradeoffs:
+- Searching outside specified adjacent domains
+- Importing without domain relevance justification
+performance:
+  task_count: 0
+  avg_score: null
+lineage:
+  generation: 0
+  created_by: human
+  created_at: 2026-06-21T22:07:06.129192Z
+access_control:
+  owner: local
+  policy: open
+domain_tags:
+- general
+metadata:
+  scope: meta:agent_creator
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  domain_specificity: '10'

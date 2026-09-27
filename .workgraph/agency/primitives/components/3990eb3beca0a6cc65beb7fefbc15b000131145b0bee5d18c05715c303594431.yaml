@@ -1,0 +1,26 @@
+id: 3990eb3beca0a6cc65beb7fefbc15b000131145b0bee5d18c05715c303594431
+name: verify-fix-categorisation
+description: Verify each proposed fix categorisation (agent-resolvable vs needs-decision) by checking whether the fix is derivable from existing spec or code, or requires a subjective choice
+domain_specificity: 15
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline Verify each proposed fix categorisation (agent-resolvable vs needs-decision) by checking whether the fix is derivable from existing spec or code, or requires a subjective choice
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:07.296985Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  parent_ids: ''
+  domain_raw: ''
+  agency_csv_row_idx: '144'
+  scope: task
+  domain_specificity: '15'
+  agency_quality: '100'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001

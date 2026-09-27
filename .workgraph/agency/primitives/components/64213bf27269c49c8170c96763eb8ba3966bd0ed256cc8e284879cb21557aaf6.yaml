@@ -1,0 +1,32 @@
+id: 64213bf27269c49c8170c96763eb8ba3966bd0ed256cc8e284879cb21557aaf6
+name: assess-scope-before-refining-details
+description: Flag when a request describes multiple independent subsystems that need decomposition before detailed design
+domain_specificity: 15
+domain:
+- software
+- management
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline Flag when a request describes multiple independent subsystems that need decomposition before detailed design
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:08.563797Z
+access_control:
+  owner: bundled-starter
+  policy: open
+domain_tags:
+- software
+- management
+metadata:
+  scope: task
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  agency_quality: '100'
+  parent_ids: ''
+  domain_raw: software,management
+  domain_specificity: '15'
+  agency_csv_row_idx: '379'

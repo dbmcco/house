@@ -1,0 +1,30 @@
+id: 54853cec0b16a125ed95784e7804e09014f62ca234c31ec4f4711290d0644dbe
+name: strip-internal-from-public-docs
+description: 'Strip internal implementation details (database schemas, algorithm thresholds, encoding formats, internal agent mechanics) from public-facing documents, retaining only what requesters need: API schemas, CLI commands, configuration options, and migration steps.'
+domain_specificity: 15
+domain:
+- software
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline 'Strip internal implementation details (database schemas, algorithm thresholds, encoding formats, internal agent mechanics) from public-facing documents, retaining only what requesters need: API schemas, CLI commands, configuration options, and migration steps.'
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:09.234930Z
+access_control:
+  owner: bundled-starter
+  policy: open
+domain_tags:
+- software
+metadata:
+  agency_quality: '100'
+  domain_specificity: '15'
+  scope: task
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  parent_ids: ''
+  domain_raw: software
+  agency_csv_row_idx: '522'

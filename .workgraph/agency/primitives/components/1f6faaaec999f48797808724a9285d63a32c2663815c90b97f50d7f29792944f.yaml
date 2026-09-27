@@ -1,0 +1,30 @@
+id: 1f6faaaec999f48797808724a9285d63a32c2663815c90b97f50d7f29792944f
+name: include-service-credentials-in-permission-audits
+description: When auditing permissions before execution, include service credentials alongside file/tool permissions
+domain_specificity: 15
+domain:
+- software
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline When auditing permissions before execution, include service credentials alongside file/tool permissions
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:08.519763Z
+access_control:
+  owner: bundled-starter
+  policy: open
+domain_tags:
+- software
+metadata:
+  parent_ids: ''
+  domain_specificity: '15'
+  agency_quality: '100'
+  domain_raw: software
+  agency_csv_row_idx: '371'
+  scope: task
+  origin_instance_id: 00000000-0000-7000-8000-000000000001

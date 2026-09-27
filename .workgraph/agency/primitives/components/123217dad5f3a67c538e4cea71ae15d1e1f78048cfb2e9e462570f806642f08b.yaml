@@ -1,0 +1,32 @@
+id: 123217dad5f3a67c538e4cea71ae15d1e1f78048cfb2e9e462570f806642f08b
+name: write-session-handoff-context
+description: 'Write a timestamped handoff file at session end capturing: current branch/state, remaining tasks with plan line references, dependency graph, and parallel dispatch groups'
+domain_specificity: 50
+domain:
+- software
+- management
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline 'Write a timestamped handoff file at session end capturing: current branch/state, remaining tasks with plan line references, dependency graph, and parallel dispatch groups'
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:07.094004Z
+access_control:
+  owner: bundled-starter
+  policy: open
+domain_tags:
+- software
+- management
+metadata:
+  parent_ids: ''
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  domain_specificity: '50'
+  scope: task
+  agency_quality: '100'
+  agency_csv_row_idx: '108'
+  domain_raw: software, management

@@ -1,0 +1,26 @@
+id: 46242c9efc28a652d8131128681d37887a0c9236fa6466dba4dcee3233122a51
+name: test-atomicity-by-removal
+description: An agent doing this task will test each structured instruction for atomicity by removing each clause — if removing a clause leaves a complete instruction, split.
+domain_specificity: 21
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline An agent doing this task will test each structured instruction for atomicity by removing each clause — if removing a clause leaves a complete instruction, split.
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:08.179947Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  scope: task
+  agency_quality: '100'
+  parent_ids: ''
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  domain_raw: ''
+  domain_specificity: '21'
+  agency_csv_row_idx: '306'

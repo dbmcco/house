@@ -1,0 +1,24 @@
+id: 9706a7261708f0a6f7bead1f37090ea05a408caade7ada5626c5befc923b2da0
+name: present-reviewer-tensions-without-resolving
+description: 'When one reviewer wants a stronger version of something and another wants it softened or removed: present the tension explicitly with both positions and reasoning; do not resolve it — the human decides'
+domain_specificity: 15
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:07.400865Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  domain_raw: ''
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  agency_csv_row_idx: '163'
+  parent_ids: ''
+  scope: task
+  domain_specificity: '15'
+  agency_quality: '100'

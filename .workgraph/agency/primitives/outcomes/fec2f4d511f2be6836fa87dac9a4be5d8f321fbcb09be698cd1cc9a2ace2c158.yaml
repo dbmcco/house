@@ -1,0 +1,29 @@
+id: fec2f4d511f2be6836fa87dac9a4be5d8f321fbcb09be698cd1cc9a2ace2c158
+name: auction-routing-decision
+description: 'Per-name discrete routing decision: open / close / split. Signal decay takes priority over auction liquidity when they conflict'
+domain_specificity: 92
+domain:
+- trading
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:07.710815Z
+access_control:
+  owner: bundled-starter
+  policy: open
+requires_human_oversight: true
+domain_tags:
+- trading
+metadata:
+  agency_csv_row_idx: '220'
+  scope: task
+  parent_ids: ''
+  agency_quality: '100'
+  domain_specificity: '92'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  domain_raw: trading

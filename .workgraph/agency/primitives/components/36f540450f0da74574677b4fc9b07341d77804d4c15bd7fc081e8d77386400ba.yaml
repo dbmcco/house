@@ -1,0 +1,26 @@
+id: 36f540450f0da74574677b4fc9b07341d77804d4c15bd7fc081e8d77386400ba
+name: generate-scoring-rubric-from-dimensions
+description: For each evaluation dimension, define 3-5 discrete scoring levels with concrete behavioural anchors describing what output at each level looks like
+domain_specificity: 5
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline For each evaluation dimension, define 3-5 discrete scoring levels with concrete behavioural anchors describing what output at each level looks like
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:07.889919Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  parent_ids: ''
+  domain_raw: ''
+  agency_csv_row_idx: '252'
+  agency_quality: '100'
+  scope: task
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  domain_specificity: '5'

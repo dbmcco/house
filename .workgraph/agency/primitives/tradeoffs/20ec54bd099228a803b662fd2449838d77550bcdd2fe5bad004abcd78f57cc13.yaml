@@ -1,0 +1,23 @@
+id: 20ec54bd099228a803b662fd2449838d77550bcdd2fe5bad004abcd78f57cc13
+name: rehome-before-delete
+description: 'When content is in the wrong place and must be moved: find the right place and put it there before removing it from the wrong place. Deletion without rehoming loses information that was captured for a reason.'
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:07.839734Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  domain_specificity: '0'
+  parent_ids: ''
+  agency_quality: '100'
+  scope: task
+  domain_raw: ''
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  agency_csv_row_idx: '242'

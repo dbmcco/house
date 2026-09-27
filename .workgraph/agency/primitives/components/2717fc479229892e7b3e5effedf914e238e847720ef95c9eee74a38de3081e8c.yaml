@@ -1,0 +1,25 @@
+id: 2717fc479229892e7b3e5effedf914e238e847720ef95c9eee74a38de3081e8c
+name: check-composition-cache-before-fresh-selection
+description: Before selecting new primitives for a task, check the composition cache for agents that previously scored well on tasks with similar descriptions; if a cached agent scored above 80 on a similar task, reuse that composition instead of composing from scratch
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline Before selecting new primitives for a task, check the composition cache for agents that previously scored well on tasks with similar descriptions; if a cached agent scored above 80 on a similar task, reuse that composition instead of composing from scratch
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:07.441715Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  agency_quality: '100'
+  domain_specificity: '0'
+  agency_csv_row_idx: '171'
+  scope: task
+  parent_ids: ''
+  domain_raw: ''
+  origin_instance_id: 00000000-0000-7000-8000-000000000001

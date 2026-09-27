@@ -1,0 +1,24 @@
+{
+  "id": "eval-aeac-00-registry-preflight-2026-06-21T22-24-27.404817+00-00",
+  "task_id": "aeac-00-registry-preflight",
+  "agent_id": "79ba3db989872efc9eba2fab3611f28d3d518e782e53684539c3212bb661a9f8",
+  "role_id": "08c5ab2817b91a9cf55f6d32dff666c2ec08d264d5d573e26b1c2741278f6ff0",
+  "tradeoff_id": "05fcbcd2a9341fc90a6f8cdd87bbedbf0cead0a35b75d7cf8cf26cee6432675a",
+  "score": 0.89,
+  "dimensions": {
+    "completeness": 0.89,
+    "efficiency": 0.85,
+    "style_adherence": 0.84,
+    "downstream_usability": 0.93,
+    "blocking_impact": 0.92,
+    "intent_fidelity": 0.934,
+    "constraint_fidelity": 0.85,
+    "coordination_overhead": 0.8,
+    "correctness": 0.93
+  },
+  "notes": "Strong preflight result: the artifact records explicit registry mappings for the requested Codex routes, clearly flags that no Codexd entries were silently substituted, and captures Workgraph readiness as not initialized/not ready. The writeup is usable for downstream execution and handoff. Small deductions for drift warnings/scope noise and some extra coordination overhead, but the task outcome itself is solid and timely.",
+  "evaluator": "claude:gpt-5.4-mini",
+  "timestamp": "2026-06-21T22:24:27.404817+00:00",
+  "model": "gpt-5.4-mini",
+  "source": "llm"
+}

@@ -1,0 +1,25 @@
+id: 0ed7b21909b107f3bad431d6b894887b2ff0754a5c6b3f256a019813324011fb
+name: present-questions-dual-format
+description: Present each clarifying question in both a technical form and a plain-language form accessible to a non-specialist
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline Present each clarifying question in both a technical form and a plain-language form accessible to a non-specialist
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:07.004949Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  domain_specificity: '0'
+  scope: task
+  agency_quality: '100'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  parent_ids: ''
+  domain_raw: ''
+  agency_csv_row_idx: '92'

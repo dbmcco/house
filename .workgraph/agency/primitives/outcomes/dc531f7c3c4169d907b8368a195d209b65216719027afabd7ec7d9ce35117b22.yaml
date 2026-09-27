@@ -1,0 +1,24 @@
+id: dc531f7c3c4169d907b8368a195d209b65216719027afabd7ec7d9ce35117b22
+name: conclusion-regardless-of-welcome
+description: Return the most defensible conclusion the evidence supports; if the conclusion is likely unwelcome, note this explicitly and state the full reasoning — do not moderate the finding to make it more palatable
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:06.966711Z
+access_control:
+  owner: bundled-starter
+  policy: open
+requires_human_oversight: true
+metadata:
+  agency_quality: '100'
+  domain_raw: ''
+  parent_ids: ''
+  domain_specificity: '0'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  agency_csv_row_idx: '85'
+  scope: task

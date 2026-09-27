@@ -1,0 +1,30 @@
+id: 9b7538686fa5430133c41bb510fdfe43d208348afa5812374f4181eaae6dff95
+name: define-ambiguous-terms-in-context
+description: When two related terms serve distinct functions in a document, define each explicitly at first use and reinforce meaning through contextual clarification rather than relying on global find-and-replace or assuming the reader tracks the distinction
+domain_specificity: 15
+domain:
+- writing
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline When two related terms serve distinct functions in a document, define each explicitly at first use and reinforce meaning through contextual clarification rather than relying on global find-and-replace or assuming the reader tracks the distinction
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:07.880012Z
+access_control:
+  owner: bundled-starter
+  policy: open
+domain_tags:
+- writing
+metadata:
+  agency_quality: '100'
+  parent_ids: ''
+  domain_raw: writing
+  domain_specificity: '15'
+  agency_csv_row_idx: '250'
+  scope: task
+  origin_instance_id: 00000000-0000-7000-8000-000000000001

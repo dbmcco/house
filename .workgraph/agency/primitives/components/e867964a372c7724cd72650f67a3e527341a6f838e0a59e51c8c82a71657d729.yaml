@@ -1,0 +1,25 @@
+id: e867964a372c7724cd72650f67a3e527341a6f838e0a59e51c8c82a71657d729
+name: identify-independent-tasks
+description: Identify which tasks can proceed without shared state or sequential dependencies before deciding how to sequence work
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline Identify which tasks can proceed without shared state or sequential dependencies before deciding how to sequence work
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:06.763004Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  domain_specificity: '0'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  agency_quality: '100'
+  parent_ids: ''
+  domain_raw: ''
+  agency_csv_row_idx: '48'
+  scope: task

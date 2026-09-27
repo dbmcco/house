@@ -1,0 +1,25 @@
+id: aa8a435cc8cf377233665877ffb1e33750d6fefaea24638871a44b29672c3231
+name: generate-unanswerable-questions
+description: Generate the questions the work cannot currently answer well, prioritising those that reveal critical gaps or failure modes
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline Generate the questions the work cannot currently answer well, prioritising those that reveal critical gaps or failure modes
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:06.959959Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  agency_quality: '100'
+  parent_ids: ''
+  scope: task
+  domain_specificity: '0'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  domain_raw: ''
+  agency_csv_row_idx: '84'

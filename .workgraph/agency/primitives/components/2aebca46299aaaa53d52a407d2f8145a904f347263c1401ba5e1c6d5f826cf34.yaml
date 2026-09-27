@@ -1,0 +1,26 @@
+id: 2aebca46299aaaa53d52a407d2f8145a904f347263c1401ba5e1c6d5f826cf34
+name: surface-disagreements-before-consensus
+description: Surface genuine disagreements and minority positions before allowing convergence on a consensus
+domain_specificity: 15
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline Surface genuine disagreements and minority positions before allowing convergence on a consensus
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:06.953899Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  agency_quality: '100'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  parent_ids: ''
+  scope: task
+  domain_raw: ''
+  domain_specificity: '15'
+  agency_csv_row_idx: '83'

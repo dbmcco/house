@@ -1,0 +1,11 @@
+task_id: aeac-17-handoff
+agent_id: 79ba3db989872efc9eba2fab3611f28d3d518e782e53684539c3212bb661a9f8
+composition_id: 79ba3db989872efc9eba2fab3611f28d3d518e782e53684539c3212bb661a9f8
+timestamp: 2026-06-21T22:17:42.922485+00:00
+mode:
+  type: learning
+  dimension:
+    type: novel_composition
+  bizarre_ideation: false
+assignment_source:
+  type: native

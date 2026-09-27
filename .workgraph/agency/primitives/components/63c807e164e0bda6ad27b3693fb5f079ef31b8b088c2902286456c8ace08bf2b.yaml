@@ -1,0 +1,25 @@
+id: 63c807e164e0bda6ad27b3693fb5f079ef31b8b088c2902286456c8ace08bf2b
+name: verify-composition-fitness
+description: After selecting primitives, verify at least one role component directly relates to the task's core action
+scope: meta:assigner
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline After selecting primitives, verify at least one role component directly relates to the task's core action
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:08.979248Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  parent_ids: ''
+  domain_raw: ''
+  agency_csv_row_idx: '456'
+  agency_quality: '100'
+  scope: meta:assigner
+  domain_specificity: '0'

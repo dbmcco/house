@@ -1,0 +1,25 @@
+id: 17de33f124ca038d9c962d1971fcdb2393416c7b8cc4669d96276e39a32ac444
+name: verify-before-advance
+description: Verify each step of a sequential process against its completion criteria before advancing to the next step
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline Verify each step of a sequential process against its completion criteria before advancing to the next step
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:07.010135Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  parent_ids: ''
+  agency_csv_row_idx: '93'
+  agency_quality: '100'
+  scope: task
+  domain_specificity: '0'
+  domain_raw: ''
+  origin_instance_id: 00000000-0000-7000-8000-000000000001

@@ -1,0 +1,28 @@
+id: f0880e45f31d7301aed287f367a61904025f73793b47cdb3691f9632961f37a8
+name: compression-vs-information-retention
+description: 'When forced to choose between shorter text and retaining specific examples and evidence: the agent should retain the examples, cutting abstract connective prose instead'
+domain_specificity: 10
+domain:
+- writing
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:08.868752Z
+access_control:
+  owner: bundled-starter
+  policy: open
+domain_tags:
+- writing
+metadata:
+  domain_raw: writing
+  parent_ids: ''
+  agency_csv_row_idx: '435'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  scope: task
+  domain_specificity: '10'
+  agency_quality: '100'

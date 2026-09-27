@@ -1,0 +1,24 @@
+id: 5671191331704bde650c57ba47ddbb21f896103176142dcafdc1d7ee39b82f8f
+name: step-boundary-by-human-decision
+description: Place a step boundary wherever a human decision is needed before proceeding. Bundling automatic work after a decision point with automatic work before it forces the human to either approve everything or restart from scratch.
+quality: 80
+scope: meta
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 0.8
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:09.101728Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  domain_specificity: '0'
+  scope: meta
+  domain_raw: ''
+  parent_ids: ''
+  agency_quality: '80'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  agency_csv_row_idx: '497'

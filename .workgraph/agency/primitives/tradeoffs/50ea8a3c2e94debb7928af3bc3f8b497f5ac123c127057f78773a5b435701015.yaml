@@ -1,0 +1,30 @@
+id: 50ea8a3c2e94debb7928af3bc3f8b497f5ac123c127057f78773a5b435701015
+name: prompt-enforcement-with-compliance-check
+description: 'When a behaviour restriction cannot be enforced programmatically on a spawned agent or subprocess: use explicit instructions to prohibit the behaviour, plus post-hoc verification from logs or output metadata. Accept soft enforcement as sufficient when hard enforcement is unavailable; flag violations for re-run rather than treating them as failures.'
+domain_specificity: 15
+domain:
+- software
+- management
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:09.697690Z
+access_control:
+  owner: bundled-starter
+  policy: open
+domain_tags:
+- software
+- management
+metadata:
+  parent_ids: ''
+  domain_specificity: '15'
+  scope: task
+  agency_csv_row_idx: '616'
+  domain_raw: software,management
+  agency_quality: '100'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001

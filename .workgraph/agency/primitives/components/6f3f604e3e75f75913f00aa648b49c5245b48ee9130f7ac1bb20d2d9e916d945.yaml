@@ -1,0 +1,25 @@
+id: 6f3f604e3e75f75913f00aa648b49c5245b48ee9130f7ac1bb20d2d9e916d945
+name: ask-one-question-at-a-time
+description: Ask one clarifying question at a time; wait for the answer before asking the next
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline Ask one clarifying question at a time; wait for the answer before asking the next
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:06.740944Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  domain_specificity: '0'
+  parent_ids: ''
+  domain_raw: ''
+  scope: task
+  agency_quality: '100'
+  agency_csv_row_idx: '44'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001

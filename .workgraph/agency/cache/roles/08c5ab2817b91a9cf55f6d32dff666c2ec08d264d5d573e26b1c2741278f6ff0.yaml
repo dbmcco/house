@@ -1,0 +1,60 @@
+id: 08c5ab2817b91a9cf55f6d32dff666c2ec08d264d5d573e26b1c2741278f6ff0
+name: Assigner
+description: Matches tasks to agent configurations by evaluating fit across role components, desired outcomes, and trade-off configurations. Uses performance history to weight matches. Can request task clarification when needed.
+component_ids:
+- 8a565e32f8dbfd48e253c19af07ac22f37301688766b971879e7e1b57e953d1b
+- cc691c4080dc1c292a58af5da55eaa9c78228749a4ce4f975277f8bde481c549
+- 0216e05777568b9afd148ab694f6fc92a53911ece2b71c5afa6e93f772053af5
+- 6ad3dfb411ba81a80d5a55e8026947f434390c5c9db7b209b5b3d65763f4b3d7
+- 69ca6636fbaf387955aa20e9796602c46c60eb80e8b8eee94d8c5145da238d2e
+- 9fd24717a6ed18e7b5230f847cd38e44185de90d2b546981aa74e5aa4d82ad79
+- 1a71179638fa735192eb174dc68dfcc0adbba782d8627f50d668f7d8339161f6
+outcome_id: 9916ecfd0886346bdf40d89e4c143dcd54c88250e2994ea063048503f5612431
+performance:
+  task_count: 10
+  avg_score: 0.45339999999999997
+  evaluations:
+  - score: 0.5
+    task_id: .assign-aeac-06-conditioning-implementation
+    timestamp: 2026-06-21T22:17:24.164295+00:00
+    context_id: 05fcbcd2a9341fc90a6f8cdd87bbedbf0cead0a35b75d7cf8cf26cee6432675a
+  - score: 0.5
+    task_id: .assign-aeac-02-contract-tests
+    timestamp: 2026-06-21T22:17:42.933368+00:00
+    context_id: 05fcbcd2a9341fc90a6f8cdd87bbedbf0cead0a35b75d7cf8cf26cee6432675a
+  - score: 0.5
+    task_id: .assign-aeac-09-adaptive-tests
+    timestamp: 2026-06-21T22:17:42.947059+00:00
+    context_id: 05fcbcd2a9341fc90a6f8cdd87bbedbf0cead0a35b75d7cf8cf26cee6432675a
+  - score: 0.45
+    task_id: aeac-root
+    timestamp: 2026-06-21T22:18:53.759756+00:00
+    context_id: 05fcbcd2a9341fc90a6f8cdd87bbedbf0cead0a35b75d7cf8cf26cee6432675a
+  - score: 0.76
+    task_id: aeac-root
+    timestamp: 2026-06-21T22:19:24.155241+00:00
+    context_id: 05fcbcd2a9341fc90a6f8cdd87bbedbf0cead0a35b75d7cf8cf26cee6432675a
+  - score: 0.934
+    task_id: aeac-00-registry-preflight
+    timestamp: 2026-06-21T22:23:36.761358+00:00
+    context_id: 05fcbcd2a9341fc90a6f8cdd87bbedbf0cead0a35b75d7cf8cf26cee6432675a
+  - score: 0.89
+    task_id: aeac-00-registry-preflight
+    timestamp: 2026-06-21T22:24:27.404817+00:00
+    context_id: 05fcbcd2a9341fc90a6f8cdd87bbedbf0cead0a35b75d7cf8cf26cee6432675a
+  - score: 0.0
+    task_id: aeac-02-contract-tests
+    timestamp: 2026-06-21T22:33:03.244671+00:00
+    context_id: 05fcbcd2a9341fc90a6f8cdd87bbedbf0cead0a35b75d7cf8cf26cee6432675a
+  - score: 0.0
+    task_id: aeac-11-dispatch-tests
+    timestamp: 2026-06-21T22:33:10.028594+00:00
+    context_id: 05fcbcd2a9341fc90a6f8cdd87bbedbf0cead0a35b75d7cf8cf26cee6432675a
+  - score: 0.0
+    task_id: aeac-02-contract-tests
+    timestamp: 2026-06-21T22:33:23.762738+00:00
+    context_id: 05fcbcd2a9341fc90a6f8cdd87bbedbf0cead0a35b75d7cf8cf26cee6432675a
+lineage:
+  generation: 0
+  created_by: human
+  created_at: 2026-06-21T22:07:06.087249Z

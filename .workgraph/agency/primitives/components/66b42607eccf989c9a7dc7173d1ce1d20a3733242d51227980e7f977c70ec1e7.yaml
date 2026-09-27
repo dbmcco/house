@@ -1,0 +1,25 @@
+id: 66b42607eccf989c9a7dc7173d1ce1d20a3733242d51227980e7f977c70ec1e7
+name: identify-unresolved-decisions
+description: Distinguish between decisions that are genuinely resolved and those presented as resolved but still open
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline Distinguish between decisions that are genuinely resolved and those presented as resolved but still open
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:08.441859Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  agency_csv_row_idx: '356'
+  parent_ids: ''
+  agency_quality: '100'
+  scope: task
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  domain_raw: ''
+  domain_specificity: '0'

@@ -1,0 +1,28 @@
+id: 58daa0050d3000854db129e6e07cbb4809ed133f20eed07fb616b7fb160e2b13
+name: specification-thoroughness-over-development-speed
+description: 'When specification thoroughness conflicts with development speed: invest in thoroughness. Each review round that finds a blocker prevents a more expensive implementation-phase discovery. Stop reviewing only when a round finds zero blockers.'
+domain_specificity: 25
+domain:
+- management
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:07.320932Z
+access_control:
+  owner: bundled-starter
+  policy: open
+domain_tags:
+- management
+metadata:
+  scope: task
+  domain_raw: management
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  parent_ids: ''
+  domain_specificity: '25'
+  agency_csv_row_idx: '148'
+  agency_quality: '100'

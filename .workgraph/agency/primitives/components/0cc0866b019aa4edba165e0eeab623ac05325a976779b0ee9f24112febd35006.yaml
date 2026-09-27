@@ -1,0 +1,25 @@
+id: 0cc0866b019aa4edba165e0eeab623ac05325a976779b0ee9f24112febd35006
+name: boost-by-skill-tags
+description: Use skill tags from the task assignment as a boost signal during primitive selection
+scope: meta:assigner
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline Use skill tags from the task assignment as a boost signal during primitive selection
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:08.985179Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  agency_quality: '100'
+  domain_specificity: '0'
+  agency_csv_row_idx: '457'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  scope: meta:assigner
+  parent_ids: ''
+  domain_raw: ''

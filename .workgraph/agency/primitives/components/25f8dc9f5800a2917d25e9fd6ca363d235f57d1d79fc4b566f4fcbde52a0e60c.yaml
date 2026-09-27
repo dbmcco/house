@@ -1,0 +1,30 @@
+id: 25f8dc9f5800a2917d25e9fd6ca363d235f57d1d79fc4b566f4fcbde52a0e60c
+name: read-integration-contract-before-changing-config
+description: Read source or documentation to understand the integration contract before making configuration changes
+domain_specificity: 15
+domain:
+- software
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline Read source or documentation to understand the integration contract before making configuration changes
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:08.478750Z
+access_control:
+  owner: bundled-starter
+  policy: open
+domain_tags:
+- software
+metadata:
+  agency_quality: '100'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  domain_raw: software
+  agency_csv_row_idx: '363'
+  scope: task
+  domain_specificity: '15'
+  parent_ids: ''

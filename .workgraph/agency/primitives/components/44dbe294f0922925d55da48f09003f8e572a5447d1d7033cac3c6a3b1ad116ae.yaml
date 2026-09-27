@@ -1,0 +1,25 @@
+id: 44dbe294f0922925d55da48f09003f8e572a5447d1d7033cac3c6a3b1ad116ae
+name: cluster-candidates-by-semantic-overlap-before-selecting
+description: Group candidates by semantic similarity and identify redundancy clusters before selecting a final set
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline Group candidates by semantic similarity and identify redundancy clusters before selecting a final set
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:08.919064Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  agency_quality: '100'
+  scope: task
+  domain_specificity: '0'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  parent_ids: ''
+  domain_raw: ''
+  agency_csv_row_idx: '444'

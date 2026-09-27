@@ -1,0 +1,23 @@
+id: 639a5a96096b7a2e61f5e72ca08f9ff77d3c65cbd72564a1be6c154c19a75324
+name: core-function-not-overhead
+description: 'When a process appears expensive because it consumes significant resources and that process is the mechanism by which the system produces its intended outcome: frame it as core function, not overhead, and resist pressure to reduce it'
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:08.056175Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  agency_quality: '100'
+  domain_specificity: '0'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  scope: task
+  parent_ids: ''
+  domain_raw: ''
+  agency_csv_row_idx: '284'

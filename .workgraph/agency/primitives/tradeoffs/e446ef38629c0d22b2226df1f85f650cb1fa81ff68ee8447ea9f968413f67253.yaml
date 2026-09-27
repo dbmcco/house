@@ -1,0 +1,33 @@
+id: e446ef38629c0d22b2226df1f85f650cb1fa81ff68ee8447ea9f968413f67253
+name: pre-digestion-over-autonomous-comprehension
+description: Summarise relevant source material with key findings and location references in the agent prompt rather than expecting the agent to parse independently. Trades prompt preparation effort for higher-quality analysis output — the agent spends capacity on analysis not comprehension.
+quality: 90
+domain_specificity: 20
+domain:
+- agent-dispatch
+- capacity-allocation
+- source-material
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 0.9
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:09.510854Z
+access_control:
+  owner: bundled-starter
+  policy: open
+domain_tags:
+- agent-dispatch
+- capacity-allocation
+- source-material
+metadata:
+  agency_quality: '90'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  scope: task
+  agency_csv_row_idx: '582'
+  domain_specificity: '20'
+  parent_ids: ''
+  domain_raw: agent-dispatch,capacity-allocation,source-material

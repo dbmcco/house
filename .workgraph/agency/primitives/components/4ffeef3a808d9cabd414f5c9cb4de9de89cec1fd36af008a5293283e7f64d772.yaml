@@ -1,0 +1,25 @@
+id: 4ffeef3a808d9cabd414f5c9cb4de9de89cec1fd36af008a5293283e7f64d772
+name: separate-mechanism-from-context
+description: Distinguish load-bearing elements (causal logic, structural relationships) from contextual decoration (specific domain, entities, examples) in domain-specific patterns
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline Distinguish load-bearing elements (causal logic, structural relationships) from contextual decoration (specific domain, entities, examples) in domain-specific patterns
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:08.073842Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  domain_specificity: '0'
+  agency_quality: '100'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  agency_csv_row_idx: '287'
+  domain_raw: ''
+  parent_ids: ''
+  scope: task

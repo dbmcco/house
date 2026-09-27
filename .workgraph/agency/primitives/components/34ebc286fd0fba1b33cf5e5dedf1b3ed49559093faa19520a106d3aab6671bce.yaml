@@ -1,0 +1,32 @@
+id: 34ebc286fd0fba1b33cf5e5dedf1b3ed49559093faa19520a106d3aab6671bce
+name: back-claims-with-verifiable-examples
+description: Back every substantive claim with a specific verifiable example from an authoritative source
+domain_specificity: 40
+domain:
+- writing
+- research
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline Back every substantive claim with a specific verifiable example from an authoritative source
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:06.880358Z
+access_control:
+  owner: bundled-starter
+  policy: open
+domain_tags:
+- writing
+- research
+metadata:
+  agency_quality: '100'
+  domain_specificity: '40'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  scope: task
+  parent_ids: ''
+  domain_raw: writing,research
+  agency_csv_row_idx: '70'

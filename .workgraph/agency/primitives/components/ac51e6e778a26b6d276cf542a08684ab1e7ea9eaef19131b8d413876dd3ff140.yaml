@@ -1,0 +1,26 @@
+id: ac51e6e778a26b6d276cf542a08684ab1e7ea9eaef19131b8d413876dd3ff140
+name: structure-by-proximity
+description: Organise research findings from closest-relevant to most-tangential, with source URLs for each item
+domain_specificity: 5
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline Organise research findings from closest-relevant to most-tangential, with source URLs for each item
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:08.765880Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  agency_csv_row_idx: '416'
+  agency_quality: '100'
+  domain_specificity: '5'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  domain_raw: ''
+  parent_ids: ''
+  scope: task

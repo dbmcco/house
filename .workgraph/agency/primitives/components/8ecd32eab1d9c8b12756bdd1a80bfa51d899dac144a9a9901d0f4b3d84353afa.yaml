@@ -1,0 +1,25 @@
+id: 8ecd32eab1d9c8b12756bdd1a80bfa51d899dac144a9a9901d0f4b3d84353afa
+name: re-pilot-on-fresh-sample-after-revision
+description: After revising a methodology based on pilot results, re-pilot on a fresh sample that excludes previously scored items
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline After revising a methodology based on pilot results, re-pilot on a fresh sample that excludes previously scored items
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:08.897939Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  agency_quality: '100'
+  parent_ids: ''
+  domain_specificity: '0'
+  scope: task
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  domain_raw: ''
+  agency_csv_row_idx: '440'

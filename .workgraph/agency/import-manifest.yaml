@@ -1,0 +1,10 @@
+source: agency/starter.csv (embedded)
+version: v0.1.0
+schema: agency-12col-v1.2.4
+agency_compat_version: 1.2.4
+imported_at: 2026-06-21T22:07:09.814630+00:00
+counts:
+  role_components: 328
+  desired_outcomes: 95
+  trade_off_configs: 195
+content_hash: d42b88035bf9a95030589c56c7259950cbdb439e1baf1ef39c89c2cf32daed15

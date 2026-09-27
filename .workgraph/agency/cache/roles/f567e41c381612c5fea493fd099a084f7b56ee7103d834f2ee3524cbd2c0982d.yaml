@@ -1,0 +1,14 @@
+id: f567e41c381612c5fea493fd099a084f7b56ee7103d834f2ee3524cbd2c0982d
+name: Reviewer
+description: Reviews code for correctness, security, and style.
+component_ids:
+- 99a6d2c88dcec7891765ddcdcaa1fdd1744b8b3b4a337485a49b60587a14894f
+- 9f1a58566f4a4097acc65caa61d8f7d70ba1f7c950f015c0dfbbfe3259b299cf
+outcome_id: b292c04c09a1dad9b533bbbcbae8c9f1877d862ef74e570db6aae3336f3016a3
+performance:
+  task_count: 0
+  avg_score: null
+lineage:
+  generation: 0
+  created_by: human
+  created_at: 2026-06-21T22:07:06.087202Z

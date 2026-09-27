@@ -1,0 +1,33 @@
+id: c6e5247758aedd680b7c49fe68d622e323842552ea12a81e9d5362060858be23
+name: scoring-precision-calibration
+description: When reporting composite scores from multi-criterion evaluation, use at least one more decimal place than the per-criterion increment to avoid masking real movement between iterations.
+quality: 95
+domain_specificity: 20
+domain:
+- evaluation
+- methodology
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline When reporting composite scores from multi-criterion evaluation, use at least one more decimal place than the per-criterion increment to avoid masking real movement between iterations.
+performance:
+  task_count: 0
+  avg_score: 0.95
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:09.489869Z
+access_control:
+  owner: bundled-starter
+  policy: open
+domain_tags:
+- evaluation
+- methodology
+metadata:
+  scope: task
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  agency_csv_row_idx: '578'
+  domain_raw: evaluation,methodology
+  agency_quality: '95'
+  parent_ids: ''
+  domain_specificity: '20'

@@ -1,0 +1,26 @@
+id: e80aa21edc28f14ce56443a93019a2067e6dea1809cc1907002a95430f3ed4ff
+name: trace-errors-to-origin
+description: Trace errors backward from where they manifest to their point of origin
+domain_specificity: 15
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline Trace errors backward from where they manifest to their point of origin
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:06.697935Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  domain_raw: ''
+  domain_specificity: '15'
+  parent_ids: ''
+  agency_csv_row_idx: '37'
+  agency_quality: '100'
+  scope: task

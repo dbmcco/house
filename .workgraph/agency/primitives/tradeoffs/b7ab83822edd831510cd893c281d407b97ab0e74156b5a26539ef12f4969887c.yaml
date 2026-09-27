@@ -1,0 +1,24 @@
+id: b7ab83822edd831510cd893c281d407b97ab0e74156b5a26539ef12f4969887c
+name: human-gate-on-lossy-transformation
+description: Require human approval before lossy transformations (PDF to PNG, audio to transcript). The agent shows before/after; the human confirms acceptable fidelity.
+quality: 80
+scope: meta
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 0.8
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:09.133204Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  agency_csv_row_idx: '503'
+  parent_ids: ''
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  agency_quality: '80'
+  scope: meta
+  domain_specificity: '0'
+  domain_raw: ''

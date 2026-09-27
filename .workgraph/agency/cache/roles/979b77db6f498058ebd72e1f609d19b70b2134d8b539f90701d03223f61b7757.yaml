@@ -1,0 +1,20 @@
+id: 979b77db6f498058ebd72e1f609d19b70b2134d8b539f90701d03223f61b7757
+name: Evolver
+description: Modifies agency primitives and their configurations. Can mutate wording, substitute components, randomise recombination, or generate entirely novel primitives. Targets a specified level of the primitive hierarchy with a specified amount of change.
+component_ids:
+- a231580622a58ad7cc1c79e283c90469c7b69e9c97c7f4f41f34e19ae3c543c0
+- b3cb883945a37b82e080de105f619f96c9b165b9fea6ed5bc96fb46f3bc13edf
+- 7e98201f836ed8f60a44f6e66547b52b8e0f3caa2525af2d7852da9178aaf637
+- bc3220b313af0d639bf3f666b89373dbbcd725b9ba37a44607cfa3841dbcf7cb
+- aed52d75c556b1fc4613282ae53b6ec789899d762c7f88de978bcb382f9c4c16
+- 6ff2dea728b5ed26b2930203a38ae19eaf61bb377b8c90b0638cf87c65878fd5
+- a3991a9d52568c9bb22e0401fa3c4a1719648a2e479a26c20666c93be20f7b90
+- 2ab7f143f6af5f2c21729efa5615789e4711db3bc9646521fe28e62818d85cd6
+outcome_id: 9b3c5ce575ec6167b2b89eb9ca604319e1d235991e3fa4a3583cdf97cfe47460
+performance:
+  task_count: 0
+  avg_score: null
+lineage:
+  generation: 0
+  created_by: human
+  created_at: 2026-06-21T22:07:06.087264Z

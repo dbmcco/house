@@ -1,0 +1,26 @@
+id: edfccd0a99fef4048eaee993798d1947fa9b2dc74da154b89fd74bda8c0de7dd
+name: name-agreements-and-disagreements-explicitly
+description: When synthesising multiple reviews, name both agreements and disagreements between reviewers explicitly; do not default to convergence or suppress minority positions
+domain_specificity: 15
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline When synthesising multiple reviews, name both agreements and disagreements between reviewers explicitly; do not default to convergence or suppress minority positions
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:07.385894Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  agency_quality: '100'
+  scope: task
+  domain_specificity: '15'
+  parent_ids: ''
+  agency_csv_row_idx: '160'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  domain_raw: ''

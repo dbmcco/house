@@ -1,0 +1,25 @@
+id: 60389e4de6f0d82eebd965dcf888d563af47da25f6f68564dcbd130a8af32d9b
+name: verify-null-search-results-with-alternate-method
+description: When a search returns no results, run a second search using a different method before concluding no matches exist
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline When a search returns no results, run a second search using a different method before concluding no matches exist
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:08.494625Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  agency_quality: '100'
+  parent_ids: ''
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  domain_specificity: '0'
+  scope: task
+  domain_raw: ''
+  agency_csv_row_idx: '366'

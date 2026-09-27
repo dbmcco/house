@@ -1,0 +1,43 @@
+id: fb055c2d9dd6a1feebdb5310814794efcdb8b9df7ba434379bda6bea520b11cd
+name: Evaluator
+description: Grades actor-agents that have completed tasks. Applies rubrics from the task specification, flags underspecified evaluation criteria, and produces calibrated grades with transparent rationale.
+component_ids:
+- 0cccdcd20d37714651e74cdab5800507cc07aa293c6a83b69a4cece9e06dfcb5
+- 3d0c9d969cb724875af476b54ba65af17fa1c0d9ab76cb839f535aeac5710d4a
+- e0730d786dc2a955250f22a1724cfb7bef9fa4d3aa835ceb23b41a4bfe8cec20
+- cd3ffea508c825b6107a36a4cf0b9ac2b26f0aed278c9a5b33436b4bacfabc5c
+- 03a9958cf9264ae8410e86fb968eec3981749abac8a0a34b2bbed89328821673
+- e251083b5dce9970cba69ce7931d40ae121aab61fe855da6e3c4d048af8014f8
+outcome_id: 12736189122d51c404fac9026fe806ba0535a3cee209bc9b978eb40090f13ea6
+performance:
+  task_count: 6
+  avg_score: 1.0
+  evaluations:
+  - score: 1.0
+    task_id: .evaluate-aeac-root
+    timestamp: 2026-06-21T22:19:24.345007+00:00
+    context_id: eda35cf51267cb9c1f8c12235ad9585c520a0f84cccf30f319b4cb4305251934
+  - score: 1.0
+    task_id: .evaluate-aeac-root
+    timestamp: 2026-06-21T22:19:24.490966+00:00
+    context_id: eda35cf51267cb9c1f8c12235ad9585c520a0f84cccf30f319b4cb4305251934
+  - score: 1.0
+    task_id: .evaluate-aeac-00-registry-preflight
+    timestamp: 2026-06-21T22:24:27.621230+00:00
+    context_id: eda35cf51267cb9c1f8c12235ad9585c520a0f84cccf30f319b4cb4305251934
+  - score: 1.0
+    task_id: .evaluate-aeac-00-registry-preflight
+    timestamp: 2026-06-21T22:24:27.761953+00:00
+    context_id: eda35cf51267cb9c1f8c12235ad9585c520a0f84cccf30f319b4cb4305251934
+  - score: 1.0
+    task_id: .evaluate-aeac-01-enphase-upstream-audit
+    timestamp: 2026-06-21T22:32:32.403275+00:00
+    context_id: eda35cf51267cb9c1f8c12235ad9585c520a0f84cccf30f319b4cb4305251934
+  - score: 1.0
+    task_id: .evaluate-aeac-01-enphase-upstream-audit
+    timestamp: 2026-06-21T22:32:32.542257+00:00
+    context_id: eda35cf51267cb9c1f8c12235ad9585c520a0f84cccf30f319b4cb4305251934
+lineage:
+  generation: 0
+  created_by: human
+  created_at: 2026-06-21T22:07:06.087256Z

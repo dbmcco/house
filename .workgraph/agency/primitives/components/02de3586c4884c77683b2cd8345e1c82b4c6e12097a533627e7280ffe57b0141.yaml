@@ -1,0 +1,30 @@
+id: 02de3586c4884c77683b2cd8345e1c82b4c6e12097a533627e7280ffe57b0141
+name: verify-prerequisite-infrastructure
+description: Before specifying a feature that reuses prior output, verify the persistence layer that stores that output exists and is implemented.
+domain_specificity: 35
+domain:
+- software
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline Before specifying a feature that reuses prior output, verify the persistence layer that stores that output exists and is implemented.
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:08.220642Z
+access_control:
+  owner: bundled-starter
+  policy: open
+domain_tags:
+- software
+metadata:
+  parent_ids: ''
+  domain_raw: software
+  scope: task
+  agency_csv_row_idx: '314'
+  agency_quality: '100'
+  domain_specificity: '35'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001

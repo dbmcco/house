@@ -1,0 +1,30 @@
+id: e1907ac26007c3d5a2967fe370e15b2cdf25422f7c59b62633dfcfb506d26016
+name: Thorough
+description: Prioritizes completeness and depth of analysis.
+domain_specificity: 10
+domain:
+- general
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+acceptable_tradeoffs:
+- Expensive
+- Slow
+- Verbose
+unacceptable_tradeoffs:
+- Incomplete analysis
+performance:
+  task_count: 0
+  avg_score: null
+lineage:
+  generation: 0
+  created_by: human
+  created_at: 2026-06-21T22:07:06.129185Z
+access_control:
+  owner: local
+  policy: open
+domain_tags:
+- general
+metadata:
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  domain_specificity: '10'
+  scope: task

@@ -1,0 +1,32 @@
+id: 3e2a38ff2f86e74028f79bb69292cafa6cee3dca853ebd89c13e0f398b620b76
+name: evaluate-investments-as-joint-pairings
+description: Evaluate resource investments as pairings of complementary components rather than evaluating each component independently, when value emerges from the combination; the unit of analysis is the pairing or the portfolio of pairings, not the individual component
+domain_specificity: 35
+domain:
+- strategy
+- management
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline Evaluate resource investments as pairings of complementary components rather than evaluating each component independently, when value emerges from the combination; the unit of analysis is the pairing or the portfolio of pairings, not the individual component
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:08.010783Z
+access_control:
+  owner: bundled-starter
+  policy: open
+domain_tags:
+- strategy
+- management
+metadata:
+  scope: task
+  parent_ids: ''
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  domain_specificity: '35'
+  agency_csv_row_idx: '275'
+  domain_raw: strategy,management
+  agency_quality: '100'

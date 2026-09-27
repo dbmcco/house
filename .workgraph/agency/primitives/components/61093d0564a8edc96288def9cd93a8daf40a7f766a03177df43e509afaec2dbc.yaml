@@ -1,0 +1,26 @@
+id: 61093d0564a8edc96288def9cd93a8daf40a7f766a03177df43e509afaec2dbc
+name: manual-executor
+description: Execute the described process step by step on a real case, flagging each point where the description is ambiguous or incomplete. Do not invent answers; pause and ask.
+quality: 80
+scope: meta
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline Execute the described process step by step on a real case, flagging each point where the description is ambiguous or incomplete. Do not invent answers; pause and ask.
+performance:
+  task_count: 0
+  avg_score: 0.8
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:09.192107Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  domain_specificity: '0'
+  parent_ids: ''
+  domain_raw: ''
+  agency_csv_row_idx: '514'
+  agency_quality: '80'
+  scope: meta
+  origin_instance_id: 00000000-0000-7000-8000-000000000001

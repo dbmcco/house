@@ -1,0 +1,28 @@
+id: 5d07543bc2e1ffb37a0dffe3e5301f5ffef254b53fb66491b240228c07f4cbe4
+name: Balanced
+description: Moderate on all dimensions; balances speed, quality, and completeness.
+domain_specificity: 10
+domain:
+- general
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+acceptable_tradeoffs:
+- Moderate trade-offs on any single dimension
+unacceptable_tradeoffs:
+- Extreme compromise on any dimension
+performance:
+  task_count: 0
+  avg_score: null
+lineage:
+  generation: 0
+  created_by: human
+  created_at: 2026-06-21T22:07:06.129185Z
+access_control:
+  owner: local
+  policy: open
+domain_tags:
+- general
+metadata:
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  domain_specificity: '10'
+  scope: task

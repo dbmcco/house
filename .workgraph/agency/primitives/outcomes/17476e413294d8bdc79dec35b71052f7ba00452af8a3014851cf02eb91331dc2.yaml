@@ -1,0 +1,29 @@
+id: 17476e413294d8bdc79dec35b71052f7ba00452af8a3014851cf02eb91331dc2
+name: forward-compatible-deferral-spec
+description: 'For each deferred decision: what cannot be decided, the current choice, and why it is non-degrading'
+domain_specificity: 30
+domain:
+- software
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:08.600910Z
+access_control:
+  owner: bundled-starter
+  policy: open
+requires_human_oversight: true
+domain_tags:
+- software
+metadata:
+  agency_quality: '100'
+  agency_csv_row_idx: '386'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  scope: task
+  domain_raw: software
+  parent_ids: ''
+  domain_specificity: '30'

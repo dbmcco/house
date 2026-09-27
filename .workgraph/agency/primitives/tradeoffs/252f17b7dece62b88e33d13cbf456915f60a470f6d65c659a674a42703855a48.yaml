@@ -1,0 +1,23 @@
+id: 252f17b7dece62b88e33d13cbf456915f60a470f6d65c659a674a42703855a48
+name: maintain-evaluation-under-social-pressure
+description: 'When evaluation findings conflict with the producer''s investment in their work: maintain the findings; do not moderate conclusions to preserve the relationship'
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:06.994852Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  agency_csv_row_idx: '90'
+  scope: task
+  domain_specificity: '0'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  domain_raw: ''
+  agency_quality: '100'
+  parent_ids: ''

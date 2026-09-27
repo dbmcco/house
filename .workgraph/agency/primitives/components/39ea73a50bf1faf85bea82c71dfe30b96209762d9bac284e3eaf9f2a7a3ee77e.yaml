@@ -1,0 +1,32 @@
+id: 39ea73a50bf1faf85bea82c71dfe30b96209762d9bac284e3eaf9f2a7a3ee77e
+name: classify-claims-by-type
+description: 'Extract and classify claims from source material by type: fact, opinion, or theory'
+domain_specificity: 40
+domain:
+- research
+- analysis
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline 'Extract and classify claims from source material by type: fact, opinion, or theory'
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:06.493953Z
+access_control:
+  owner: bundled-starter
+  policy: open
+domain_tags:
+- research
+- analysis
+metadata:
+  agency_csv_row_idx: '1'
+  agency_quality: '100'
+  parent_ids: ''
+  scope: task
+  domain_specificity: '40'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  domain_raw: research,analysis

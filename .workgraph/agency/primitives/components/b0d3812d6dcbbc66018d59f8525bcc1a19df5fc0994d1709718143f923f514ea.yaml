@@ -1,0 +1,32 @@
+id: b0d3812d6dcbbc66018d59f8525bcc1a19df5fc0994d1709718143f923f514ea
+name: present-multiple-angles-on-same-content
+description: 'When producing multiple pieces on the same content: vary the entry point — personal story, principle, outcome, problem angle, or solution angle'
+domain_specificity: 25
+domain:
+- writing
+- strategy
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline 'When producing multiple pieces on the same content: vary the entry point — personal story, principle, outcome, problem angle, or solution angle'
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:06.895082Z
+access_control:
+  owner: bundled-starter
+  policy: open
+domain_tags:
+- writing
+- strategy
+metadata:
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  domain_specificity: '25'
+  parent_ids: ''
+  domain_raw: writing,strategy
+  agency_csv_row_idx: '73'
+  agency_quality: '100'
+  scope: task

@@ -1,0 +1,26 @@
+id: 51edae429560bf337ab6e1adef1ad8acd7e339d653e59bb7ff677ddc5de0f2a9
+name: composition-execution-separation
+description: Separate agent composition (agency_assign) from agent execution; use the rendered prompt's role framing, trade-off awareness, and task structure to guide inline execution when subagent dispatch is blocked by path restrictions, permission rules, or single-file constraints
+domain_specificity: 15
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline Separate agent composition (agency_assign) from agent execution; use the rendered prompt's role framing, trade-off awareness, and task structure to guide inline execution when subagent dispatch is blocked by path restrictions, permission rules, or single-file constraints
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:09.703657Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  domain_specificity: '15'
+  scope: task
+  parent_ids: ''
+  domain_raw: ''
+  agency_quality: '100'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  agency_csv_row_idx: '617'

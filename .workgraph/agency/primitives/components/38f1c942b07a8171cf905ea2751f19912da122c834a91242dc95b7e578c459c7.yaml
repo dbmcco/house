@@ -1,0 +1,25 @@
+id: 38f1c942b07a8171cf905ea2751f19912da122c834a91242dc95b7e578c459c7
+name: identify-focal-point
+description: Identify the single most important point before structuring output
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline Identify the single most important point before structuring output
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:06.529353Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  agency_quality: '100'
+  domain_raw: ''
+  parent_ids: ''
+  agency_csv_row_idx: '7'
+  scope: task
+  domain_specificity: '0'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001

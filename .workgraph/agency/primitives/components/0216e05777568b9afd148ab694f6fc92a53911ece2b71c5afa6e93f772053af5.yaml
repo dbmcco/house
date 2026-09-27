@@ -1,0 +1,91 @@
+id: 0216e05777568b9afd148ab694f6fc92a53911ece2b71c5afa6e93f772053af5
+name: task-to-tradeoff-matching
+description: Evaluate whether a task's constraints are compatible with a candidate trade-off configuration.
+domain_specificity: 10
+domain:
+- general
+scope: meta:assigner
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: novel
+content: !name task-to-tradeoff-matching
+performance:
+  task_count: 16
+  avg_score: 0.44175
+  evaluations:
+  - score: 0.5
+    task_id: .assign-aeac-05-conditioning-tests
+    timestamp: 2026-06-21T22:17:24.159298+00:00
+    context_id: 08c5ab2817b91a9cf55f6d32dff666c2ec08d264d5d573e26b1c2741278f6ff0
+  - score: 0.5
+    task_id: .assign-aeac-02-contract-tests
+    timestamp: 2026-06-21T22:17:42.933368+00:00
+    context_id: 08c5ab2817b91a9cf55f6d32dff666c2ec08d264d5d573e26b1c2741278f6ff0
+  - score: 0.45
+    task_id: aeac-root
+    timestamp: 2026-06-21T22:18:53.759756+00:00
+    context_id: 08c5ab2817b91a9cf55f6d32dff666c2ec08d264d5d573e26b1c2741278f6ff0
+  - score: 0.45
+    task_id: aeac-root
+    timestamp: 2026-06-21T22:18:53.927272+00:00
+    context_id: experiment:novel:79ba3db989872efc9eba2fab3611f28d3d518e782e53684539c3212bb661a9f8
+  - score: 0.76
+    task_id: aeac-root
+    timestamp: 2026-06-21T22:19:24.155241+00:00
+    context_id: 08c5ab2817b91a9cf55f6d32dff666c2ec08d264d5d573e26b1c2741278f6ff0
+  - score: 0.76
+    task_id: aeac-root
+    timestamp: 2026-06-21T22:19:24.317309+00:00
+    context_id: experiment:novel:79ba3db989872efc9eba2fab3611f28d3d518e782e53684539c3212bb661a9f8
+  - score: 0.934
+    task_id: aeac-00-registry-preflight
+    timestamp: 2026-06-21T22:23:36.761358+00:00
+    context_id: 08c5ab2817b91a9cf55f6d32dff666c2ec08d264d5d573e26b1c2741278f6ff0
+  - score: 0.934
+    task_id: aeac-00-registry-preflight
+    timestamp: 2026-06-21T22:23:36.929071+00:00
+    context_id: experiment:novel:79ba3db989872efc9eba2fab3611f28d3d518e782e53684539c3212bb661a9f8
+  - score: 0.89
+    task_id: aeac-00-registry-preflight
+    timestamp: 2026-06-21T22:24:27.404817+00:00
+    context_id: 08c5ab2817b91a9cf55f6d32dff666c2ec08d264d5d573e26b1c2741278f6ff0
+  - score: 0.89
+    task_id: aeac-00-registry-preflight
+    timestamp: 2026-06-21T22:24:27.587952+00:00
+    context_id: experiment:novel:79ba3db989872efc9eba2fab3611f28d3d518e782e53684539c3212bb661a9f8
+  - score: 0.0
+    task_id: aeac-02-contract-tests
+    timestamp: 2026-06-21T22:33:03.244671+00:00
+    context_id: 08c5ab2817b91a9cf55f6d32dff666c2ec08d264d5d573e26b1c2741278f6ff0
+  - score: 0.0
+    task_id: aeac-02-contract-tests
+    timestamp: 2026-06-21T22:33:03.429870+00:00
+    context_id: experiment:novel:79ba3db989872efc9eba2fab3611f28d3d518e782e53684539c3212bb661a9f8
+  - score: 0.0
+    task_id: aeac-11-dispatch-tests
+    timestamp: 2026-06-21T22:33:10.028594+00:00
+    context_id: 08c5ab2817b91a9cf55f6d32dff666c2ec08d264d5d573e26b1c2741278f6ff0
+  - score: 0.0
+    task_id: aeac-11-dispatch-tests
+    timestamp: 2026-06-21T22:33:10.212172+00:00
+    context_id: experiment:novel:79ba3db989872efc9eba2fab3611f28d3d518e782e53684539c3212bb661a9f8
+  - score: 0.0
+    task_id: aeac-02-contract-tests
+    timestamp: 2026-06-21T22:33:23.762738+00:00
+    context_id: 08c5ab2817b91a9cf55f6d32dff666c2ec08d264d5d573e26b1c2741278f6ff0
+  - score: 0.0
+    task_id: aeac-02-contract-tests
+    timestamp: 2026-06-21T22:33:23.932840+00:00
+    context_id: experiment:novel:79ba3db989872efc9eba2fab3611f28d3d518e782e53684539c3212bb661a9f8
+lineage:
+  generation: 0
+  created_by: human
+  created_at: 2026-06-21T22:07:05.849026Z
+access_control:
+  owner: local
+  policy: open
+domain_tags:
+- general
+metadata:
+  scope: meta:assigner
+  domain_specificity: '10'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001

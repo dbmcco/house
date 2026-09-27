@@ -1,0 +1,26 @@
+id: 15f88d5ad1e4535dc8bfb037ff2e13108f41bfda906979f2c54044dfc548bc80
+name: design-composition-as-controlled-variant
+description: When composing an agent to test against a baseline, identify which primitives differ between the two compositions and document each difference as a testable hypothesis about its effect on output quality
+domain_specificity: 5
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline When composing an agent to test against a baseline, identify which primitives differ between the two compositions and document each difference as a testable hypothesis about its effect on output quality
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:07.906822Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  domain_raw: ''
+  domain_specificity: '5'
+  scope: task
+  agency_quality: '100'
+  parent_ids: ''
+  agency_csv_row_idx: '255'

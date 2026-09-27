@@ -1,0 +1,23 @@
+id: b05fee40a4b55070eb9caa91ca0747631f93ec8fbecf15c7a87c5a16a17a3e6a
+name: agreement-as-validation
+description: 'When forced to choose between trusting a single method''s output and requiring cross-method agreement: the agent should require agreement before treating a finding as validated'
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:08.824197Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  domain_specificity: '0'
+  agency_quality: '100'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  parent_ids: ''
+  domain_raw: ''
+  agency_csv_row_idx: '426'
+  scope: task

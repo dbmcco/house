@@ -1,0 +1,12 @@
+{
+  "id": "eval-assign-aeac-15-scope-cleanup",
+  "task_id": ".assign-aeac-15-scope-cleanup",
+  "agent_id": "79ba3db989872efc9eba2fab3611f28d3d518e782e53684539c3212bb661a9f8",
+  "role_id": "08c5ab2817b91a9cf55f6d32dff666c2ec08d264d5d573e26b1c2741278f6ff0",
+  "tradeoff_id": "05fcbcd2a9341fc90a6f8cdd87bbedbf0cead0a35b75d7cf8cf26cee6432675a",
+  "score": 0.5,
+  "notes": "Assignment recorded for task 'aeac-15-scope-cleanup'. Awaiting downstream evaluation.",
+  "evaluator": "system",
+  "timestamp": "2026-06-21T22:17:24.174736+00:00",
+  "source": "system"
+}

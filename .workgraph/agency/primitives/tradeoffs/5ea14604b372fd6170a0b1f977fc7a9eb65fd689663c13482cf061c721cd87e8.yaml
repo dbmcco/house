@@ -1,0 +1,30 @@
+id: 5ea14604b372fd6170a0b1f977fc7a9eb65fd689663c13482cf061c721cd87e8
+name: verification-cost-over-wasted-dispatch
+description: 'When resuming multi-session work and task state is uncertain: spend time verifying state before dispatching. A wasted verification check is cheaper than a wasted subagent on already-completed work.'
+domain_specificity: 50
+domain:
+- software
+- management
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:07.109840Z
+access_control:
+  owner: bundled-starter
+  policy: open
+domain_tags:
+- software
+- management
+metadata:
+  parent_ids: ''
+  agency_csv_row_idx: '111'
+  domain_specificity: '50'
+  agency_quality: '100'
+  scope: task
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  domain_raw: software, management

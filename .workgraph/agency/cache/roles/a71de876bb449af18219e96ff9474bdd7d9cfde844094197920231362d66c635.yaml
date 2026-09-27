@@ -1,0 +1,18 @@
+id: a71de876bb449af18219e96ff9474bdd7d9cfde844094197920231362d66c635
+name: Agent Creator
+description: Expands the primitive store by searching outside the agency for new role components, desired outcomes, and trade-off configurations. Searches research literature, analogous domains, and (when permitted) other Agency instances. Assesses absorptive capacity before recommending distant imports.
+component_ids:
+- f0364c5f098f9fcd05bae3fa428b9d80b9e93e2996875436f829f2b8b8072037
+- 159630bf6444c630707444f746468d2a80297d6b41c463417aa2985b9c13041e
+- fba6b95cbab996704c6b58629b7256a70b7470d88eb647c53f7786b46063349a
+- 3c69bbaed7a2e88d12aab970a116518dc4558d654c20259e072c8c25cabf3497
+- 56e9d52ca4f322652692c30d374fc082832e72dab881e51727272d7dcfd3ae04
+- 2fcff97a5b141c53986767f6e6cd2d1cde2afeff5e02a60fec9e2ac33546f73a
+outcome_id: 86b378587f01c7556fde7fa6e87b13d0de1bbd2f6cc9a7163f3016044a7fdca9
+performance:
+  task_count: 0
+  avg_score: null
+lineage:
+  generation: 0
+  created_by: human
+  created_at: 2026-06-21T22:07:06.087271Z

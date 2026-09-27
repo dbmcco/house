@@ -1,0 +1,28 @@
+id: 61342c0e582792c7a14c34899553bbf4877b2d85ff19ec1391178f561f33a7c2
+name: borrow-ceiling-universe-vs-cost
+description: 'When forced to choose between a richer short universe and lower borrow cost drag: exclude any name whose annualised borrow fee exceeds the configured ceiling.'
+domain_specificity: 85
+domain:
+- trading
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:07.771167Z
+access_control:
+  owner: bundled-starter
+  policy: open
+domain_tags:
+- trading
+metadata:
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  agency_quality: '100'
+  scope: task
+  domain_raw: trading
+  parent_ids: ''
+  agency_csv_row_idx: '230'
+  domain_specificity: '85'

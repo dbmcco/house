@@ -1,0 +1,26 @@
+id: 97c39f2869b2347a548ff92d1d69c813256a07f68b936e4071a4bae9373b22e6
+name: targeted-clarifying-questions-after-execution
+description: After the manual run, ask clarifying questions targeting edge cases that execution surfaced. These questions are sharper than pre-execution questions because they reference concrete situations.
+quality: 80
+scope: meta
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline After the manual run, ask clarifying questions targeting edge cases that execution surfaced. These questions are sharper than pre-execution questions because they reference concrete situations.
+performance:
+  task_count: 0
+  avg_score: 0.8
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:09.171871Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  parent_ids: ''
+  domain_raw: ''
+  agency_csv_row_idx: '510'
+  agency_quality: '80'
+  scope: meta
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  domain_specificity: '0'

@@ -1,0 +1,32 @@
+id: 9465eed294089e07f80e16a17eb54d1791881f1703950185c9ff75156f5b0e9b
+name: annotate-tease-vs-resolve-per-section
+description: Before drafting a consulting deliverable, mark each section as resolve fully (give the complete answer) or tease (name the problem, do not prescribe the solution) based on whether the section delivers value or opens a thread for continued engagement
+domain_specificity: 60
+domain:
+- strategy
+- writing
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline Before drafting a consulting deliverable, mark each section as resolve fully (give the complete answer) or tease (name the problem, do not prescribe the solution) based on whether the section delivers value or opens a thread for continued engagement
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:09.614826Z
+access_control:
+  owner: bundled-starter
+  policy: open
+domain_tags:
+- strategy
+- writing
+metadata:
+  agency_csv_row_idx: '602'
+  scope: task
+  domain_specificity: '60'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  agency_quality: '100'
+  parent_ids: ''
+  domain_raw: strategy,writing

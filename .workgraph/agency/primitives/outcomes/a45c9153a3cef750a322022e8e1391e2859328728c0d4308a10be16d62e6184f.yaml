@@ -1,0 +1,31 @@
+id: a45c9153a3cef750a322022e8e1391e2859328728c0d4308a10be16d62e6184f
+name: session-handoff-file-schema
+description: 'Return a handoff file containing: header (timestamp, branch, completion status), task list (numbered, with plan file line ranges), dependency analysis (which tasks block which), and dispatch strategy (parallel waves). Format as markdown with YAML-style frontmatter metadata block.'
+domain_specificity: 50
+domain:
+- software
+- management
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:07.114942Z
+access_control:
+  owner: bundled-starter
+  policy: open
+requires_human_oversight: true
+domain_tags:
+- software
+- management
+metadata:
+  domain_specificity: '50'
+  domain_raw: software, management
+  agency_csv_row_idx: '112'
+  parent_ids: ''
+  agency_quality: '100'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  scope: task

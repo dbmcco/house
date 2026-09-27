@@ -1,0 +1,30 @@
+id: 775e2d30d733cba2e9fc3deb3594fd8996a27f6137ad868d53df10878f87918f
+name: write-failing-test-first
+description: Write a failing test before writing any implementation code
+domain_specificity: 65
+domain:
+- software
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline Write a failing test before writing any implementation code
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:06.711358Z
+access_control:
+  owner: bundled-starter
+  policy: open
+domain_tags:
+- software
+metadata:
+  agency_csv_row_idx: '39'
+  scope: task
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  agency_quality: '100'
+  domain_specificity: '65'
+  domain_raw: software
+  parent_ids: ''

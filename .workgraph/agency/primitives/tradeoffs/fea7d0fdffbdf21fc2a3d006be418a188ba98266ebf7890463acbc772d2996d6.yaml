@@ -1,0 +1,24 @@
+id: fea7d0fdffbdf21fc2a3d006be418a188ba98266ebf7890463acbc772d2996d6
+name: prefer-narrow-claim-over-overreach
+description: 'When evidence supports a weaker form of a claim: state the weaker form; do not extend conclusions beyond what the evidence supports'
+domain_specificity: 15
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:06.901375Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  domain_raw: ''
+  agency_csv_row_idx: '74'
+  agency_quality: '100'
+  parent_ids: ''
+  scope: task
+  domain_specificity: '15'

@@ -1,0 +1,26 @@
+id: 3291cb24da69bc13b6898470b1411984a74ade6f26fa243cf69ba2771cda07c7
+name: validate-extracted-metrics
+description: After extracting numeric values from structured text, validate that all values are present, non-negative, within plausible ranges, and of expected type before using them in computation; log raw source text for any value that fails validation
+domain_specificity: 10
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline After extracting numeric values from structured text, validate that all values are present, non-negative, within plausible ranges, and of expected type before using them in computation; log raw source text for any value that fails validation
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:09.680378Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  parent_ids: ''
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  domain_raw: ''
+  agency_csv_row_idx: '613'
+  agency_quality: '100'
+  domain_specificity: '10'
+  scope: task

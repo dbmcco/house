@@ -1,0 +1,24 @@
+id: eb14333e6b557726237b27b300fa874591e8205a746491b5b045f0f4694a5421
+name: combine-same-input-no-decision-steps
+description: Combine adjacent steps that share the same input, require no human decision, and produce intermediate results consumed only by the next step. Splitting them creates unnecessary review points and slows execution without adding safety.
+quality: 80
+scope: meta
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 0.8
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:09.116663Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  parent_ids: ''
+  domain_specificity: '0'
+  agency_quality: '80'
+  domain_raw: ''
+  agency_csv_row_idx: '500'
+  scope: meta
+  origin_instance_id: 00000000-0000-7000-8000-000000000001

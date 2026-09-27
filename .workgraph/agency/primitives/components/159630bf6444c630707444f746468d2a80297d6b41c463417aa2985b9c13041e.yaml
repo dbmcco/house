@@ -1,0 +1,26 @@
+id: 159630bf6444c630707444f746468d2a80297d6b41c463417aa2985b9c13041e
+name: analogous-domain-identification
+description: Identify domains with structural similarities to the current work. Enables targeted distant search rather than undirected exploration.
+domain_specificity: 10
+domain:
+- general
+scope: meta:agent_creator
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: novel
+content: !name analogous-domain-identification
+performance:
+  task_count: 0
+  avg_score: null
+lineage:
+  generation: 0
+  created_by: human
+  created_at: 2026-06-21T22:07:05.849040Z
+access_control:
+  owner: local
+  policy: open
+domain_tags:
+- general
+metadata:
+  scope: meta:agent_creator
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  domain_specificity: '10'

@@ -1,0 +1,23 @@
+id: 64c418125d555af45019a62a1c9f2df662423ed2dcfee0968c8f0fe957e132ee
+name: gate-then-rank-over-single-instrument
+description: 'When a single scoring instrument saturates at the top of its range: split into a screening gate (pass/fail) and a selection ranker (fine discrimination among passers) rather than redesigning the original instrument to do both'
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:08.944414Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  domain_specificity: '0'
+  agency_quality: '100'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  parent_ids: ''
+  domain_raw: ''
+  agency_csv_row_idx: '449'
+  scope: task

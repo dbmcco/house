@@ -1,0 +1,24 @@
+{
+  "id": "eval-aeac-root-2026-06-21T22-19-24.155241+00-00",
+  "task_id": "aeac-root",
+  "agent_id": "79ba3db989872efc9eba2fab3611f28d3d518e782e53684539c3212bb661a9f8",
+  "role_id": "08c5ab2817b91a9cf55f6d32dff666c2ec08d264d5d573e26b1c2741278f6ff0",
+  "tradeoff_id": "05fcbcd2a9341fc90a6f8cdd87bbedbf0cead0a35b75d7cf8cf26cee6432675a",
+  "score": 0.76,
+  "dimensions": {
+    "style_adherence": 0.8,
+    "downstream_usability": 0.7,
+    "intent_fidelity": 0.45,
+    "constraint_fidelity": 0.4,
+    "efficiency": 0.72,
+    "correctness": 0.82,
+    "blocking_impact": 0.9,
+    "completeness": 0.8,
+    "coordination_overhead": 0.68
+  },
+  "notes": "Final plan validation succeeded and the node stayed within the planning-only boundary with no application code edits. The yellow drift checks were attributed to known repo setup artifacts outside the node's touch set, so they do not materially reduce correctness. Deductions come from modest coordination overhead (drift warnings, empty artifact record) and weaker downstream usability because the handoff relies on task-log context more than produced artifacts. The rubric was explicit; no underspecification flag.",
+  "evaluator": "claude:gpt-5.4-mini",
+  "timestamp": "2026-06-21T22:19:24.155241+00:00",
+  "model": "gpt-5.4-mini",
+  "source": "llm"
+}

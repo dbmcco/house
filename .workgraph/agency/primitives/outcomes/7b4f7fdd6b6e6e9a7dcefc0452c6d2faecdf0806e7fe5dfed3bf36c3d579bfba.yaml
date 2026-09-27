@@ -1,0 +1,24 @@
+id: 7b4f7fdd6b6e6e9a7dcefc0452c6d2faecdf0806e7fe5dfed3bf36c3d579bfba
+name: misconception-correction-output
+description: 'Return a misconception correction containing: the wrong belief stated clearly, why it seems plausible, the specific point where it breaks down, and the correct understanding with evidence'
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:09.390609Z
+access_control:
+  owner: bundled-starter
+  policy: open
+requires_human_oversight: true
+metadata:
+  parent_ids: ''
+  agency_csv_row_idx: '556'
+  agency_quality: '100'
+  scope: task
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  domain_specificity: '0'
+  domain_raw: ''

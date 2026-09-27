@@ -1,0 +1,26 @@
+id: 3a754855af26c46e2f05ba54ae86ba8e2f649b0db4c27b44fac54216753c419d
+name: identify-write-up-audience-and-adapt
+description: 'Before producing a write-up of evaluation results, identify the target audience (technical, investor, funder, internal, academic) and adapt: level of detail, terminology, which metrics to foreground, and what context to include vs assume known'
+domain_specificity: 5
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline 'Before producing a write-up of evaluation results, identify the target audience (technical, investor, funder, internal, academic) and adapt: level of detail, terminology, which metrics to foreground, and what context to include vs assume known'
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:07.983758Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  domain_raw: ''
+  agency_csv_row_idx: '270'
+  parent_ids: ''
+  scope: task
+  agency_quality: '100'
+  domain_specificity: '5'

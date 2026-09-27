@@ -1,0 +1,30 @@
+id: 5a2f52c13e24fc62339fa1801e3b54c25db5181fc7e2aa25c0d5b2e732860939
+name: map-integration-failure-modes
+description: Identify all points where independently-built components share a contract and name the silent failure mode for each
+domain_specificity: 80
+domain:
+- software
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline Identify all points where independently-built components share a contract and name the silent failure mode for each
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:07.033402Z
+access_control:
+  owner: bundled-starter
+  policy: open
+domain_tags:
+- software
+metadata:
+  domain_specificity: '80'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  agency_quality: '100'
+  agency_csv_row_idx: '97'
+  scope: task
+  parent_ids: ''
+  domain_raw: software

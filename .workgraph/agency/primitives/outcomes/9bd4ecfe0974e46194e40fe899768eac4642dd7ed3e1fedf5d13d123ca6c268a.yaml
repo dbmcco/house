@@ -1,0 +1,25 @@
+id: 9bd4ecfe0974e46194e40fe899768eac4642dd7ed3e1fedf5d13d123ca6c268a
+name: anti-pattern-log-with-remediation
+description: Return a dedicated section listing every anti-pattern detected — with affected item name, anti-pattern type, and one-sentence remediation for each
+domain_specificity: 10
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:07.590765Z
+access_control:
+  owner: bundled-starter
+  policy: open
+requires_human_oversight: true
+metadata:
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  parent_ids: ''
+  domain_specificity: '10'
+  domain_raw: ''
+  agency_quality: '100'
+  scope: task
+  agency_csv_row_idx: '199'

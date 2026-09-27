@@ -1,0 +1,24 @@
+id: 32b7c5e38c30deedc110c6d05745bf28fc6f84050d416bcca21ae6cbd2184c2b
+name: structured-keep-change-cut-missing-review
+description: 'Return a review with exactly four sections of equal length: N things to keep (with rationale), N things to change (with proposed rewrites), N things to cut (with reasoning), N things missing (grounded in broader context beyond the document under review)'
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:09.626634Z
+access_control:
+  owner: bundled-starter
+  policy: open
+requires_human_oversight: true
+metadata:
+  scope: task
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  agency_csv_row_idx: '604'
+  domain_raw: ''
+  domain_specificity: '0'
+  parent_ids: ''
+  agency_quality: '100'

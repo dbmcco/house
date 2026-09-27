@@ -1,0 +1,30 @@
+id: 12bc8e4dab28d573acaf955c9aea9013e2cbd61cc1f023da8bd6cfcba251edfe
+name: review-documentation-accuracy-before-release
+description: Spawn a reviewer against live documentation checking routing, accuracy, completeness, and cross-doc consistency before release
+domain_specificity: 25
+domain:
+- software
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline Spawn a reviewer against live documentation checking routing, accuracy, completeness, and cross-doc consistency before release
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:08.558677Z
+access_control:
+  owner: bundled-starter
+  policy: open
+domain_tags:
+- software
+metadata:
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  domain_specificity: '25'
+  agency_quality: '100'
+  domain_raw: software
+  agency_csv_row_idx: '378'
+  scope: task
+  parent_ids: ''

@@ -1,0 +1,25 @@
+id: 07ff1b5b8ebae3c649700328f2fb536509bd8faedd71ed2eba38c0d3ea33004f
+name: treat-seeded-parameters-as-launch-points
+description: When given initial parameters (interests, topics, constraints) as starting configuration, treat them as launch points for exploration rather than boundaries constraining it
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline When given initial parameters (interests, topics, constraints) as starting configuration, treat them as launch points for exploration rather than boundaries constraining it
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:09.734578Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  scope: task
+  agency_csv_row_idx: '623'
+  domain_raw: ''
+  agency_quality: '100'
+  domain_specificity: '0'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  parent_ids: ''

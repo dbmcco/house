@@ -1,0 +1,31 @@
+id: 2db00af5cc4e8dee402fe419873205f7e851644d5fa5b3cd7c5c101dc110a11f
+name: design-review-compliance-assessment
+description: 'Return a design review with: for each requirement or interface, compliance status (met | partially met | not met | not addressed), evidence (quote or reference from the design), and if not met, the specific gap and a recommended change. End with a summary count of statuses.'
+domain_specificity: 60
+domain:
+- software
+- management
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:07.221978Z
+access_control:
+  owner: bundled-starter
+  policy: open
+requires_human_oversight: true
+domain_tags:
+- software
+- management
+metadata:
+  agency_csv_row_idx: '131'
+  agency_quality: '100'
+  scope: task
+  domain_specificity: '60'
+  parent_ids: ''
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  domain_raw: software,management

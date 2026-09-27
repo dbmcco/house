@@ -1,0 +1,28 @@
+id: 1a91f0a0e11cdc426931fd9b893f0f85f6ad300061d5d988c2ec645e0c51f1b7
+name: shared-evaluation-surface-determines-task-boundaries
+description: 'When decomposing tasks for parallel execution: shared evaluation surface means same task; no shared surface means parallel tasks'
+domain_specificity: 30
+domain:
+- software
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:08.672967Z
+access_control:
+  owner: bundled-starter
+  policy: open
+domain_tags:
+- software
+metadata:
+  agency_csv_row_idx: '399'
+  domain_specificity: '30'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  parent_ids: ''
+  scope: task
+  agency_quality: '100'
+  domain_raw: software

@@ -1,0 +1,24 @@
+[
+  {
+    "timestamp": "2026-06-21T22:08:20.346167+00:00",
+    "user": "braydon",
+    "message": "Task paused"
+  },
+  {
+    "timestamp": "2026-06-21T22:10:46.386967+00:00",
+    "user": "braydon",
+    "message": "Task published"
+  },
+  {
+    "timestamp": "2026-06-21T22:32:33.490123+00:00",
+    "actor": "agent-26",
+    "user": "braydon",
+    "message": "Spawned by coordinator --executor codex --model default"
+  },
+  {
+    "timestamp": "2026-06-21T22:32:38.068923+00:00",
+    "actor": "agent-26",
+    "user": "braydon",
+    "message": "Agent exited without wg done — entering failed-pending-eval for rescue evaluation"
+  }
+]

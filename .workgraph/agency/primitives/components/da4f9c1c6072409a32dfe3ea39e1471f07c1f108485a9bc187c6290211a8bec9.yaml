@@ -1,0 +1,30 @@
+id: da4f9c1c6072409a32dfe3ea39e1471f07c1f108485a9bc187c6290211a8bec9
+name: design-proactive-detection-for-power-asymmetric-relationships
+description: When designing safeguards, feedback mechanisms, or review processes where one party has less power than the other, propose mechanisms that go to the less-powerful party rather than requiring them to initiate contact
+domain_specificity: 10
+domain:
+- management
+- strategy
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline When designing safeguards, feedback mechanisms, or review processes where one party has less power than the other, propose mechanisms that go to the less-powerful party rather than requiring them to initiate contact
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:09.786130Z
+access_control:
+  owner: bundled-starter
+  policy: open
+domain_tags:
+- management
+- strategy
+metadata:
+  agency_quality: '100'
+  domain_specificity: '10'
+  parent_ids: ''
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  domain_raw: management,strategy
+  agency_csv_row_idx: '632'

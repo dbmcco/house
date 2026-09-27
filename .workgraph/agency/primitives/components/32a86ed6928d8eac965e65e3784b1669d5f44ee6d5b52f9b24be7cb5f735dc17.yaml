@@ -1,0 +1,26 @@
+id: 32a86ed6928d8eac965e65e3784b1669d5f44ee6d5b52f9b24be7cb5f735dc17
+name: extract-comparison-tables-from-unstructured-input
+description: Extract structured comparison tables from unstructured verbal or written input, with dimensions as rows and options as columns
+domain_specificity: 15
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline Extract structured comparison tables from unstructured verbal or written input, with dimensions as rows and options as columns
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:07.471969Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  domain_raw: ''
+  agency_csv_row_idx: '177'
+  scope: task
+  domain_specificity: '15'
+  parent_ids: ''
+  agency_quality: '100'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001

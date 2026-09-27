@@ -1,0 +1,33 @@
+id: d402b5abf7c53f9f9d290d728ff8ab22aac4078240318254a16569e1666bc107
+name: develop-execute-verification-strategy-per-claim
+description: For each extracted claim, develop a verification strategy specifying what to search for and what evidence would confirm or disconfirm, execute the strategy, and assess support level against authoritative sources
+quality: 90
+domain_specificity: 25
+domain:
+- research
+- analysis
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline For each extracted claim, develop a verification strategy specifying what to search for and what evidence would confirm or disconfirm, execute the strategy, and assess support level against authoritative sources
+performance:
+  task_count: 0
+  avg_score: 0.9
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:09.587596Z
+access_control:
+  owner: bundled-starter
+  policy: open
+domain_tags:
+- research
+- analysis
+metadata:
+  scope: task
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  agency_quality: '90'
+  domain_raw: research,analysis
+  parent_ids: ''
+  agency_csv_row_idx: '596'
+  domain_specificity: '25'

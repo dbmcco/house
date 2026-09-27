@@ -1,0 +1,26 @@
+id: c723aa41822a1e0199aafb8ac6871f0265c259e630cb83c43dd53ae2569cc5fa
+name: split-not-compress
+description: An agent doing this task will split any instruction that addresses two concerns into two instructions rather than compressing it to fit.
+domain_specificity: 13
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline An agent doing this task will split any instruction that addresses two concerns into two instructions rather than compressing it to fit.
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:08.136952Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  agency_csv_row_idx: '298'
+  domain_specificity: '13'
+  parent_ids: ''
+  domain_raw: ''
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  agency_quality: '100'
+  scope: task

@@ -1,0 +1,32 @@
+id: 5d218569c1f9dc85bfe9c6a61994f288d2d8d0120f7dd491799cc966122ec0d0
+name: provide-context-on-first-mention
+description: Provide brief context for every named person, concept, or technical term on its first appearance in the output
+domain_specificity: 25
+domain:
+- writing
+- research
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline Provide brief context for every named person, concept, or technical term on its first appearance in the output
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:06.571419Z
+access_control:
+  owner: bundled-starter
+  policy: open
+domain_tags:
+- writing
+- research
+metadata:
+  domain_raw: writing,research
+  agency_csv_row_idx: '15'
+  agency_quality: '100'
+  parent_ids: ''
+  scope: task
+  domain_specificity: '25'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001

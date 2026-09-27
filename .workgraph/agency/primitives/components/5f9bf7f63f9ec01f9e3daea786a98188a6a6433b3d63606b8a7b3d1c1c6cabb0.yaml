@@ -1,0 +1,25 @@
+id: 5f9bf7f63f9ec01f9e3daea786a98188a6a6433b3d63606b8a7b3d1c1c6cabb0
+name: present-decisions-as-structured-options
+description: 'Present each subjective decision as 2-3 options with: what each option does, what it costs, and what it risks'
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline 'Present each subjective decision as 2-3 options with: what each option does, what it costs, and what it risks'
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:07.309345Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  domain_specificity: '0'
+  parent_ids: ''
+  agency_quality: '100'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  domain_raw: ''
+  scope: task
+  agency_csv_row_idx: '146'

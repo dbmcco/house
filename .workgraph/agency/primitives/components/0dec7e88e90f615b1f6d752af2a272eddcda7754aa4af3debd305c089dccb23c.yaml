@@ -1,0 +1,25 @@
+id: 0dec7e88e90f615b1f6d752af2a272eddcda7754aa4af3debd305c089dccb23c
+name: maintain-consistent-terminology
+description: Use the same term for the same concept throughout the output; audit for semantic drift
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline Use the same term for the same concept throughout the output; audit for semantic drift
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:06.576903Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  domain_specificity: '0'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  parent_ids: ''
+  agency_csv_row_idx: '16'
+  agency_quality: '100'
+  scope: task
+  domain_raw: ''

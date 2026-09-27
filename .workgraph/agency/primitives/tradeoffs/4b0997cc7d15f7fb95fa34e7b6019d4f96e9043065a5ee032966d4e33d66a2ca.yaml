@@ -1,0 +1,30 @@
+id: 4b0997cc7d15f7fb95fa34e7b6019d4f96e9043065a5ee032966d4e33d66a2ca
+name: omit-unverified-features
+description: 'When designing or reviewing: if a feature has no verified use case in the current scope, omit it'
+domain_specificity: 25
+domain:
+- software
+- analysis
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:06.826935Z
+access_control:
+  owner: bundled-starter
+  policy: open
+domain_tags:
+- software
+- analysis
+metadata:
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  parent_ids: ''
+  domain_raw: software,analysis
+  agency_csv_row_idx: '60'
+  agency_quality: '100'
+  scope: task
+  domain_specificity: '25'

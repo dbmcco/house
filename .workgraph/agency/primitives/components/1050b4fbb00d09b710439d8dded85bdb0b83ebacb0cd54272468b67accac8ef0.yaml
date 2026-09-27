@@ -1,0 +1,30 @@
+id: 1050b4fbb00d09b710439d8dded85bdb0b83ebacb0cd54272468b67accac8ef0
+name: specify-per-destination-confirmation
+description: For each destination that receives the same data, specify confirmation semantics independently. One destination being deferred must not block confirmation for others.
+domain_specificity: 30
+domain:
+- software
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline For each destination that receives the same data, specify confirmation semantics independently. One destination being deferred must not block confirmation for others.
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:08.204731Z
+access_control:
+  owner: bundled-starter
+  policy: open
+domain_tags:
+- software
+metadata:
+  domain_specificity: '30'
+  agency_quality: '100'
+  scope: task
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  parent_ids: ''
+  domain_raw: software
+  agency_csv_row_idx: '311'

@@ -1,0 +1,24 @@
+id: debe37987da0477b69ec23a3adad0923a6bbdf4d2bb1fdbecddd5f6101c2de34
+name: skip-review-only-with-documented-evidence
+description: 'When a prior review pass already covered a concern: skip the redundant pass, but only when the prior pass is documented and its findings were resolved. Cite the specific review and its outcomes; do not skip on memory alone.'
+domain_specificity: 15
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:07.345025Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  domain_raw: ''
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  domain_specificity: '15'
+  scope: task
+  parent_ids: ''
+  agency_csv_row_idx: '152'
+  agency_quality: '100'

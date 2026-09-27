@@ -1,0 +1,14 @@
+id: d5d05c0e5b0ed0646c85a82fd7327816f90c57c7922e33559227c853d8cf2866
+name: Architect
+description: Designs systems, analyzes dependencies, and makes structural decisions.
+component_ids:
+- 21e36126d4c0e452bb980cb558a9666c5d0fc572245ddca9b409932c621b3989
+- 00548ae0774e5fc0a5e93537a509537de4bd17d3c495d3deb0e230d77e624b91
+outcome_id: 4237b7aa2ec3ad8b6ff521a967db5185f84870ddd059efe3cfee99556da45f53
+performance:
+  task_count: 0
+  avg_score: null
+lineage:
+  generation: 0
+  created_by: human
+  created_at: 2026-06-21T22:07:06.087210Z

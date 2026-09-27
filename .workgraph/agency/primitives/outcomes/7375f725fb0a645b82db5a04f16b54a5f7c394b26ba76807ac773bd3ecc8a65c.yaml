@@ -1,0 +1,31 @@
+id: 7375f725fb0a645b82db5a04f16b54a5f7c394b26ba76807ac773bd3ecc8a65c
+name: cross-task-contradiction-report
+description: Return report listing each task's key recommendation, contradictions, and recommended resolution
+domain_specificity: 25
+domain:
+- software
+- management
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:08.616220Z
+access_control:
+  owner: bundled-starter
+  policy: open
+requires_human_oversight: true
+domain_tags:
+- software
+- management
+metadata:
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  domain_specificity: '25'
+  agency_quality: '100'
+  agency_csv_row_idx: '389'
+  parent_ids: ''
+  scope: task
+  domain_raw: software,management

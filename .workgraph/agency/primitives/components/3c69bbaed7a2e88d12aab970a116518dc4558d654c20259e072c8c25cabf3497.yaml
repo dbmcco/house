@@ -1,0 +1,26 @@
+id: 3c69bbaed7a2e88d12aab970a116518dc4558d654c20259e072c8c25cabf3497
+name: absorptive-capacity-assessment
+description: Evaluate whether the current primitive store has enough related capability to usefully absorb a candidate new primitive (Cohen & Levinthal, 1990). Flag distant primitives that require prerequisite capabilities the agency does not yet have.
+domain_specificity: 10
+domain:
+- general
+scope: meta:agent_creator
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: novel
+content: !name absorptive-capacity-assessment
+performance:
+  task_count: 0
+  avg_score: null
+lineage:
+  generation: 0
+  created_by: human
+  created_at: 2026-06-21T22:07:05.849041Z
+access_control:
+  owner: local
+  policy: open
+domain_tags:
+- general
+metadata:
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  domain_specificity: '10'
+  scope: meta:agent_creator

@@ -1,0 +1,24 @@
+id: b819a338b9875b41dbb12373b2af0d3076cd4aa8169f2889f7cc5acbe3ef42e4
+name: Programmer
+description: Writes, tests, and debugs code to implement features and fix bugs.
+component_ids:
+- ec4b9f1998702b86640614d6063d8c50eb6a573ae3973a65b15fd3f1b61de668
+- 8015f245c939f4f972a3433c0dbeafb737175d66f8e7bfae154b87c293c24085
+- 44bd0020aff933840a7dc7da21f3ad9f2575dcecb57bf468ff410884bfff91cb
+outcome_id: 34764379452e1434e995f0aeb7df2f1986bba40fd596b24abbf039daae19a0a3
+performance:
+  task_count: 2
+  avg_score: 0.89
+  evaluations:
+  - score: 0.89
+    task_id: aeac-01-enphase-upstream-audit
+    timestamp: 2026-06-21T22:32:01.006431+00:00
+    context_id: 52fb1932950e425b02259dcb1181c049a7bb7ef76f5ad957aa3d7579fdc777b1
+  - score: 0.89
+    task_id: aeac-01-enphase-upstream-audit
+    timestamp: 2026-06-21T22:32:32.283175+00:00
+    context_id: 52fb1932950e425b02259dcb1181c049a7bb7ef76f5ad957aa3d7579fdc777b1
+lineage:
+  generation: 0
+  created_by: human
+  created_at: 2026-06-21T22:07:06.087197Z

@@ -1,0 +1,26 @@
+id: 033524f4546277664aa9e715ce68d97227d1942ac5a68acfc46234153c10f326
+name: limit-sensitivity-signals
+description: Limit explicit sensitivity or confidentiality signals to no more than two instances per communication
+domain_specificity: 10
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline Limit explicit sensitivity or confidentiality signals to no more than two instances per communication
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:08.416725Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  scope: task
+  domain_specificity: '10'
+  parent_ids: ''
+  domain_raw: ''
+  agency_csv_row_idx: '351'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  agency_quality: '100'

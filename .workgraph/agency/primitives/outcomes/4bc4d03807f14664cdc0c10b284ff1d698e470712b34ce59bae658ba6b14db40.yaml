@@ -1,0 +1,29 @@
+id: 4bc4d03807f14664cdc0c10b284ff1d698e470712b34ce59bae658ba6b14db40
+name: code-quality-assessment
+description: 'Return a code quality assessment with: for each file or module reviewed, a list of issues where each contains: location (file:line), category (correctness | performance | security | maintainability | style), severity (high | medium | low), description, and suggested fix. End with an overall assessment (approve | approve with changes | request changes).'
+domain_specificity: 85
+domain:
+- software
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:07.233122Z
+access_control:
+  owner: bundled-starter
+  policy: open
+requires_human_oversight: true
+domain_tags:
+- software
+metadata:
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  parent_ids: ''
+  domain_raw: software
+  agency_csv_row_idx: '133'
+  agency_quality: '100'
+  scope: task
+  domain_specificity: '85'

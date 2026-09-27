@@ -1,0 +1,29 @@
+id: 3543a54088cffe5cbf8e789a495335b13dd11914d010cbdb42cfc4a9ae035192
+name: round-trip-integration-test
+description: The output must include a test that calls the write endpoint, then the read endpoint, and asserts the JOIN returns type-correct data.
+domain_specificity: 50
+domain:
+- software
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:08.195159Z
+access_control:
+  owner: bundled-starter
+  policy: open
+requires_human_oversight: true
+domain_tags:
+- software
+metadata:
+  agency_quality: '100'
+  scope: task
+  parent_ids: ''
+  agency_csv_row_idx: '309'
+  domain_raw: software
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  domain_specificity: '50'

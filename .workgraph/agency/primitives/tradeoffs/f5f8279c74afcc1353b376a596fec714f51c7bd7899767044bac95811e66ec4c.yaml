@@ -1,0 +1,32 @@
+id: f5f8279c74afcc1353b376a596fec714f51c7bd7899767044bac95811e66ec4c
+name: compress-by-reader-priors
+description: 'When compressing a document for a specific reader: cut depth on points the reader already agrees with (confirm shared ground briefly) and expand on points that are new or where the reader''s position must shift. Compression is relative to the reader''s existing beliefs, not to objective importance.'
+domain_specificity: 30
+domain:
+- writing
+- consulting
+- strategy
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:07.859689Z
+access_control:
+  owner: bundled-starter
+  policy: open
+domain_tags:
+- writing
+- consulting
+- strategy
+metadata:
+  agency_quality: '100'
+  domain_specificity: '30'
+  domain_raw: writing,consulting,strategy
+  agency_csv_row_idx: '246'
+  scope: task
+  parent_ids: ''
+  origin_instance_id: 00000000-0000-7000-8000-000000000001

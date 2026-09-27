@@ -1,0 +1,32 @@
+id: ad903ceb18439d89daf27a730b9fcc189a456e2ef42bc20f43acc75775b0c91b
+name: mark-provenance-of-post-event-reflections
+description: Mark sections containing post-event reflection or facilitator commentary as distinct from the record of what happened during the event
+domain_specificity: 25
+domain:
+- writing
+- management
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline Mark sections containing post-event reflection or facilitator commentary as distinct from the record of what happened during the event
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:07.166145Z
+access_control:
+  owner: bundled-starter
+  policy: open
+domain_tags:
+- writing
+- management
+metadata:
+  domain_specificity: '25'
+  parent_ids: ''
+  agency_csv_row_idx: '121'
+  scope: task
+  domain_raw: writing,management
+  agency_quality: '100'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001

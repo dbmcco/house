@@ -1,0 +1,24 @@
+id: 6ce089988e09b7d7431344d5c66829d63b975e91a6063da2586e5248e8eefc25
+name: generate-primitive-only-for-persistent-gaps
+description: 'When a gap appears in a single comparison run: note it but do not generate a primitive. Generate primitives only for gaps that persist across two or more comparison runs on different task instances. Premature primitive generation creates noise in the primitive set.'
+domain_specificity: 5
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:07.959149Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  domain_specificity: '5'
+  scope: task
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  parent_ids: ''
+  agency_quality: '100'
+  domain_raw: ''
+  agency_csv_row_idx: '265'

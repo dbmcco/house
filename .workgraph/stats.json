@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "counts": {
+    "evaluate": 17,
+    "done": 28,
+    "fail": 3,
+    "heartbeat": 6,
+    "agents": 6,
+    "config": 2,
+    "check": 2,
+    "log": 27,
+    "assign": 15,
+    "edit": 12,
+    "show": 54,
+    "context": 1,
+    "claim": 1,
+    "classify-failure": 3,
+    "ready": 23,
+    "publish": 1,
+    "init": 3,
+    "status": 14,
+    "service": 3,
+    "add": 22,
+    "list": 1,
+    "artifact": 3,
+    "msg": 6,
+    "peer": 56
+  }
+}

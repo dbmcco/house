@@ -1,0 +1,31 @@
+id: 5497fa2da75e9919f77529acb0c0156e25ca8b18ddfd31b853464c966e622a9c
+name: constants-registry-table
+description: 'Return a constants registry as a table with: constant name, literal value, sections where it appears, source (defined here | inherited), and [VERIFY] annotation for values requiring source-code confirmation'
+domain_specificity: 50
+domain:
+- software
+- writing
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:07.053622Z
+access_control:
+  owner: bundled-starter
+  policy: open
+requires_human_oversight: true
+domain_tags:
+- software
+- writing
+metadata:
+  agency_quality: '100'
+  scope: task
+  domain_specificity: '50'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  domain_raw: software,writing
+  agency_csv_row_idx: '101'
+  parent_ids: ''

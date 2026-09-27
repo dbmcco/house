@@ -1,0 +1,28 @@
+id: 8ffe0893f82818f199dab1dc2fc5803f7fdb7a18ce80d494f2e444a84f5702a4
+name: derive-state-at-query-time-over-stored-state
+description: 'When state can be derived from existing data via JOINs: prefer query-time derivation over a stored state column. Stored state requires synchronisation logic and can drift; derived state is always consistent with the source data.'
+domain_specificity: 30
+domain:
+- software
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:07.436210Z
+access_control:
+  owner: bundled-starter
+  policy: open
+domain_tags:
+- software
+metadata:
+  domain_specificity: '30'
+  agency_quality: '100'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  parent_ids: ''
+  domain_raw: software
+  agency_csv_row_idx: '170'
+  scope: task

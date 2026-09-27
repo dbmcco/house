@@ -1,0 +1,26 @@
+id: 90da6e1533e5925f9db02ac678a7ee2cdb00e0e8c9e6f042884f08b6da41189f
+name: detect-inert-selections
+description: When a selected component has no semantic relationship to the task, mark it as inert and leave the slot empty rather than forcing a passthrough.
+domain_specificity: 15
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline When a selected component has no semantic relationship to the task, mark it as inert and leave the slot empty rather than forcing a passthrough.
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:08.232894Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  scope: task
+  parent_ids: ''
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  domain_raw: ''
+  agency_csv_row_idx: '316'
+  domain_specificity: '15'
+  agency_quality: '100'

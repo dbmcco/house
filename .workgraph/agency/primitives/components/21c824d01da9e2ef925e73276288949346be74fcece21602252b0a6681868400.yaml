@@ -1,0 +1,26 @@
+id: 21c824d01da9e2ef925e73276288949346be74fcece21602252b0a6681868400
+name: apply-extracted-patterns-to-future-outputs
+description: Update the generating process to incorporate structural patterns extracted from user revisions
+domain_specificity: 15
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline Update the generating process to incorporate structural patterns extracted from user revisions
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:08.405165Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  agency_quality: '100'
+  domain_specificity: '15'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  scope: task
+  parent_ids: ''
+  agency_csv_row_idx: '349'
+  domain_raw: ''

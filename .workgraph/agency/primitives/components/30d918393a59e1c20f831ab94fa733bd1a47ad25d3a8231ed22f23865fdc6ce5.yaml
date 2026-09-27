@@ -1,0 +1,35 @@
+id: 30d918393a59e1c20f831ab94fa733bd1a47ad25d3a8231ed22f23865fdc6ce5
+name: source-pre-digester
+description: Reads and summarises long documents into structured findings with location references, producing condensed input for downstream analysis agents.
+quality: 85
+domain_specificity: 20
+domain:
+- source-material
+- summarisation
+- agent-dispatch
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline Reads and summarises long documents into structured findings with location references, producing condensed input for downstream analysis agents.
+performance:
+  task_count: 0
+  avg_score: 0.85
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:09.537085Z
+access_control:
+  owner: bundled-starter
+  policy: open
+domain_tags:
+- source-material
+- summarisation
+- agent-dispatch
+metadata:
+  scope: task
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  domain_raw: source-material,summarisation,agent-dispatch
+  domain_specificity: '20'
+  agency_csv_row_idx: '587'
+  parent_ids: ''
+  agency_quality: '85'

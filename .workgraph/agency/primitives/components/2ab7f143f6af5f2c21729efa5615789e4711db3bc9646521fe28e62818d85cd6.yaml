@@ -1,0 +1,26 @@
+id: 2ab7f143f6af5f2c21729efa5615789e4711db3bc9646521fe28e62818d85cd6
+name: retirement-identification
+description: Identify and retire underperforming primitives based on evaluation data and usage patterns.
+domain_specificity: 10
+domain:
+- general
+scope: meta:evolver
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: novel
+content: !name retirement-identification
+performance:
+  task_count: 0
+  avg_score: null
+lineage:
+  generation: 0
+  created_by: human
+  created_at: 2026-06-21T22:07:05.849038Z
+access_control:
+  owner: local
+  policy: open
+domain_tags:
+- general
+metadata:
+  domain_specificity: '10'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  scope: meta:evolver

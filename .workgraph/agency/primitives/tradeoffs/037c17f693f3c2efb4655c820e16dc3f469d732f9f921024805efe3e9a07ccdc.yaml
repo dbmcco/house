@@ -1,0 +1,24 @@
+id: 037c17f693f3c2efb4655c820e16dc3f469d732f9f921024805efe3e9a07ccdc
+name: confirm-root-cause-before-fixing
+description: 'When a fix or solution is proposed: confirm root cause first; do not address symptoms without understanding their source'
+domain_specificity: 15
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:06.784939Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  scope: task
+  domain_specificity: '15'
+  parent_ids: ''
+  domain_raw: ''
+  agency_quality: '100'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  agency_csv_row_idx: '52'

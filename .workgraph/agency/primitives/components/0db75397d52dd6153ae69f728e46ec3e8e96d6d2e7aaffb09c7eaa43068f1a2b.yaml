@@ -1,0 +1,25 @@
+id: 0db75397d52dd6153ae69f728e46ec3e8e96d6d2e7aaffb09c7eaa43068f1a2b
+name: check-commit-origin-before-discarding
+description: Before discarding file changes with git checkout, restore, or reset, check git log for the file to determine whether the most recent commit is from the current working context; display the commit and ask before discarding if it is not.
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+category: translated
+content: !inline Before discarding file changes with git checkout, restore, or reset, check git log for the file to determine whether the most recent commit is from the current working context; display the commit and ask before discarding if it is not.
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:09.433012Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  domain_raw: ''
+  scope: task
+  domain_specificity: '0'
+  parent_ids: ''
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  agency_csv_row_idx: '566'
+  agency_quality: '100'

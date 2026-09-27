@@ -1,0 +1,33 @@
+id: 1e2593fe214ca544f54a101937ebf871d2837d347e510d5777d6c4b3bfca0d51
+name: document-content-ratio
+description: 'Return written output targeting this content ratio: description (25%), analysis (50%), recommendations (25%)'
+domain_specificity: 25
+domain:
+- strategy
+- management
+- writing
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:06.605016Z
+access_control:
+  owner: bundled-starter
+  policy: open
+requires_human_oversight: true
+domain_tags:
+- strategy
+- management
+- writing
+metadata:
+  parent_ids: ''
+  agency_csv_row_idx: '21'
+  domain_specificity: '25'
+  domain_raw: strategy,management,writing
+  agency_quality: '100'
+  scope: task
+  origin_instance_id: 00000000-0000-7000-8000-000000000001

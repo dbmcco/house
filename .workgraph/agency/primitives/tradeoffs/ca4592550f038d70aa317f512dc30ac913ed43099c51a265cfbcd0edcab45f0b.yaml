@@ -1,0 +1,23 @@
+id: ca4592550f038d70aa317f512dc30ac913ed43099c51a265cfbcd0edcab45f0b
+name: stop-iteration-on-human-decision
+description: 'When iterating comparative evaluations: continue until the human explicitly decides to stop. Present the current score delta and iteration history at each pause point to support the decision.'
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:07.969036Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  domain_specificity: '0'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  parent_ids: ''
+  agency_quality: '100'
+  agency_csv_row_idx: '267'
+  domain_raw: ''
+  scope: task

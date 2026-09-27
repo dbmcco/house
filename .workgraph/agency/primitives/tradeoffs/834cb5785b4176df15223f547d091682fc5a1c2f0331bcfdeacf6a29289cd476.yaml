@@ -1,0 +1,30 @@
+id: 834cb5785b4176df15223f547d091682fc5a1c2f0331bcfdeacf6a29289cd476
+name: classify-uncertain-claims-conservatively
+description: 'When uncertain whether a statement qualifies as a claim: classify it as a claim rather than omitting it'
+domain_specificity: 40
+domain:
+- research
+- analysis
+scope: task
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 1.0
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:06.622855Z
+access_control:
+  owner: bundled-starter
+  policy: open
+domain_tags:
+- research
+- analysis
+metadata:
+  parent_ids: ''
+  domain_raw: research,analysis
+  agency_csv_row_idx: '24'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
+  scope: task
+  domain_specificity: '40'
+  agency_quality: '100'

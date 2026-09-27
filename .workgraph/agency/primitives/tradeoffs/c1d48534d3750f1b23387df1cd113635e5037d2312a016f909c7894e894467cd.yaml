@@ -1,0 +1,24 @@
+id: c1d48534d3750f1b23387df1cd113635e5037d2312a016f909c7894e894467cd
+name: step-boundary-by-output-format-change
+description: Place a step boundary where the output format changes (e.g. text to image, metadata to prose). Combining format-heterogeneous operations into one step produces tangled error handling and makes the step unreviewable by a single method.
+quality: 80
+scope: meta
+origin_instance_id: 00000000-0000-7000-8000-000000000001
+performance:
+  task_count: 0
+  avg_score: 0.8
+lineage:
+  generation: 0
+  created_by: import
+  created_at: 2026-06-21T22:07:09.096634Z
+access_control:
+  owner: bundled-starter
+  policy: open
+metadata:
+  scope: meta
+  agency_quality: '80'
+  parent_ids: ''
+  domain_raw: ''
+  agency_csv_row_idx: '496'
+  domain_specificity: '0'
+  origin_instance_id: 00000000-0000-7000-8000-000000000001
