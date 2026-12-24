@@ -93,6 +93,11 @@ class SignalConditioner:
         """Adaptive-layer hook: retune one signal's hysteresis band."""
         self._bands[kind] = band
 
+    @property
+    def dwell_seconds(self) -> float:
+        """Current dwell window (read-only; the adaptive layer tunes it)."""
+        return self._dwell_seconds
+
     def update(self, kind: str, value: float) -> str:
         """Condition one reading; return the kind's current level."""
         band = self._bands[kind]  # unknown kinds raise KeyError
