@@ -143,6 +143,63 @@ class AeacTuningPolicyContract(unittest.TestCase):
         self.assertEqual(meta.tune(), 3600.0)  # never exceeds the cap
 
 
+class AeacAdaptiveRegression(unittest.TestCase):
+    """Regression tests for the roborev 14981 Low findings.
+
+    Added 2026-12-24 after the post-gate review of 953304b (job
+    14981): the meta counted every kind into one shared bounce
+    threshold and never pruned aged-out transitions.
+    """
+
+    def setUp(self):
+        self.clock = FakeClock(T0)
+        self.conditioner = make_conditioner(self.clock)
+        self.meta = make_meta(self.conditioner, self.clock)
+
+    def test_mixed_kind_burst_does_not_trip_tuning(self):
+        # 3 price flips plus 2 SoC flips inside the window is not a
+        # bounce of either signal: neither kind exceeds the threshold
+        # of 4 on its own, so no tuning may be applied.
+        for i in range(3):
+            self.meta.note_transition(
+                PRICE, T0 - timedelta(seconds=30 * i)
+            )
+        for i in range(2):
+            self.meta.note_transition(
+                SOC, T0 - timedelta(seconds=30 * i)
+            )
+        result = self.meta.tune()
+        self.assertIsNone(
+            result,
+            "a mixed burst across kinds must not trip tuning when "
+            "neither signal bounced on its own (roborev 14981 "
+            "finding 2)",
+        )
+
+    def test_single_kind_burst_still_trips_tuning(self):
+        burst(self.meta, 5, T0)
+        result = self.meta.tune()
+        self.assertIsNotNone(
+            result,
+            "one kind exceeding the threshold on its own still tunes",
+        )
+
+    def test_aged_transitions_are_pruned(self):
+        # Memory-bound pin (roborev 14981 finding 1): entries aged out
+        # of the observation window must not stay resident forever.
+        burst(self.meta, 5, T0)
+        self.meta.tune()
+        self.assertEqual(len(self.meta._transitions), 5)
+        self.clock.advance(601)
+        self.meta.tune()
+        self.assertEqual(
+            len(self.meta._transitions),
+            0,
+            "tune() must prune transitions aged out of the window "
+            "(roborev 14981 finding 1)",
+        )
+
+
 class AeacSafetyBoundaryContract(unittest.TestCase):
     """Adaptation never touches hysteresis bands or safety reserve."""
 

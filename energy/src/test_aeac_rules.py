@@ -92,7 +92,10 @@ class AeacRuleOrderContract(unittest.TestCase):
     def test_rule_order_declared(self):
         rules = require_aeac("rules")
         order = getattr(rules, "RULE_ORDER", None)
-        self.assertIsNotNone(rules.RULE_ORDER, "aeac.rules.RULE_ORDER missing")
+        # Corrected 2026-12-24 (roborev 14967/14971): assert on the
+        # getattr result -- the direct attribute access raised
+        # AttributeError before this message could ever fire.
+        self.assertIsNotNone(order, "aeac.rules.RULE_ORDER missing")
         self.assertEqual(
             tuple(order),
             (

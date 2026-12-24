@@ -53,11 +53,31 @@ class MetaController:
         at the cap), or None when the controller is stable.  Dwell is
         never decreased here: stability is rewarded by leaving the
         widened window in place.
+
+        Corrected 2026-12-24 (roborev 14981): transitions are counted
+        per kind -- a mixed burst across price and SoC must not trip
+        tuning when neither signal bounced on its own -- and entries
+        aged out of the window are pruned so the observation log stays
+        bounded in a long-running pipeline.
         """
         now = self._clock()
         window_start = now - timedelta(seconds=self._window_seconds)
-        recent = [at for _kind, at in self._transitions if at >= window_start]
-        if len(recent) <= self._bounce_threshold:
+        # Prune aged-out entries first; the list stays bounded by the
+        # observation rate inside one window (roborev 14981 finding 1).
+        self._transitions = [
+            (kind, at)
+            for kind, at in self._transitions
+            if at >= window_start
+        ]
+        counts = {}
+        for kind, _at in self._transitions:
+            counts[kind] = counts.get(kind, 0) + 1
+        hottest_kind = None
+        hottest = 0
+        for kind, count in counts.items():
+            if count > hottest:
+                hottest_kind, hottest = kind, count
+        if hottest <= self._bounce_threshold:
             return None
         current = self._conditioner.dwell_seconds
         new_dwell = min(
@@ -65,8 +85,10 @@ class MetaController:
         )
         self._conditioner.set_dwell(new_dwell)
         reason = (
-            "transition frequency %d above threshold %d inside %rs window"
-            % (len(recent), self._bounce_threshold, self._window_seconds)
+            "transition frequency %d on %s above threshold %d "
+            "inside %rs window"
+            % (hottest, hottest_kind, self._bounce_threshold,
+               self._window_seconds)
         )
         self.tuning_log.append((now, current, new_dwell, reason))
         return new_dwell
