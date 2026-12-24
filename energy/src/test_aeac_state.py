@@ -119,6 +119,19 @@ class AeacSanitizationContract(unittest.TestCase):
         self.assertTrue(result.accepted, "equal timestamps are not regressive")
         self.assertEqual(self.store.snapshot().watermark, T0)
 
+    def test_non_numeric_value_rejected_safely(self):
+        # Added 2026-12-24 (roborev 15004, Medium): a non-numeric
+        # value must be refused as data by the sanitizer, not crash
+        # the range checks with a TypeError -- the malformed-rejection
+        # pin has to hold for any caller, not only well-typed floats.
+        result = self.store.ingest(reading(SOC, "55", T0))
+        self.assertFalse(
+            result.accepted,
+            "a non-numeric value must be rejected as invalid, not "
+            "raise TypeError (roborev 15004)",
+        )
+        self.assertEqual(result.reason, "invalid value")
+
     def test_future_skew_rejected(self):
         result = self.store.ingest(
             reading(SOC, 55.0, T0 + timedelta(seconds=61))

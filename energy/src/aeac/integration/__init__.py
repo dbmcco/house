@@ -18,7 +18,7 @@ aeac-08 tests), so no rule waits on a conditioned signal.
 """
 
 from datetime import datetime
-from typing import Callable, FrozenSet, Optional, Union
+from typing import Callable, FrozenSet, Optional
 
 from aeac.conditioning import (
     DIRECTION_ABOVE,
@@ -77,7 +77,11 @@ class Controller:
     def handle_reading(
         self,
         kind: str,
-        value: Union[float, str],
+        # Corrected 2026-12-24 (roborev 15004): telemetry values are
+        # floats only. The Union[float, str] was copied from
+        # CommandIntent.value, where str carries set_mode names; here
+        # it misled callers into expecting gateway-parsed strings.
+        value: float,
         timestamp: datetime,
         source: str = "enphase_iq_gateway",
     ) -> IngestResult:

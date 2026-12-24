@@ -145,6 +145,28 @@ class AeacFailSafeCycleContract(unittest.TestCase):
         )
 
 
+class AeacIngestSanitizationRegression(unittest.TestCase):
+    """Regression for the roborev 15004 Medium finding.
+
+    The seam must not leak a TypeError to a caller passing a
+    gateway-parsed numeric string; the sanitizer refuses it as
+    data like any other malformed value.
+    """
+
+    def setUp(self):
+        self.clock = FakeClock(T0)
+        self.controller = make_controller(self.clock)
+
+    def test_string_value_refused_sanitized(self):
+        result = self.controller.handle_reading(SOC, "55", T0)
+        self.assertFalse(
+            result.accepted,
+            "a non-numeric value must be refused as invalid data, "
+            "not raise TypeError (roborev 15004)",
+        )
+        self.assertEqual(result.reason, "invalid value")
+
+
 class AeacCapabilityFallbackContract(unittest.TestCase):
     """An empty capability map refuses everything; the pipeline survives."""
 

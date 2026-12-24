@@ -110,6 +110,11 @@ class StateStore:
         kind_watermark = self._kind_watermarks.get(reading.kind)
         if kind_watermark is not None and reading.timestamp < kind_watermark:
             return "out-of-order"
+        # Corrected 2026-12-24 (roborev 15004): refuse non-numeric
+        # values as data before the range checks, so a malformed
+        # value can never raise TypeError inside the sanitizer.
+        if not isinstance(reading.value, (int, float)):
+            return "invalid value"
         if not _VALUE_VALID[reading.kind](reading.value):
             return "invalid value"
         return None
