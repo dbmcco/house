@@ -96,3 +96,42 @@ every commit followed the same ruling.
 **Handoff verdict: the AEAC chain is complete and verified.** All
 implementable tests green, harness green, boundaries pinned by
 tests, residual risks and owners named above.
+
+## Post-gate review update — 24 December 2026
+
+The roborev queue (stalled at handoff time) drained the same day and
+reviewed the whole chain plus three follow-up fix commits. Findings
+and their resolutions, all landed and pushed:
+
+- **14949 (state, two Medium):** the watermark was global and
+  uncapped — one future-dated reading inside the skew tolerance
+  rejected up to 60s of fresh telemetry, and a lagging feed had
+  every reading rejected as out-of-order. Fixed in 54a1a70:
+  per-kind watermarks capped at the ingest-time clock, two
+  regression tests added.
+- **14956 (conditioning tests, Fail):** the pinned dwell
+  contradiction was already corrected in-tree at aeac-06 (dated
+  comments); the triplicated require_aeac helper lifted into
+  energy/src/_aeac_test_support.py in 54a1a70, now probing find_spec
+  so real ImportErrors are not masked as tests-first noise.
+- **14981 (adaptive, two Low):** tune() counted every kind into one
+  shared bounce threshold and never pruned aged transitions. Fixed
+  in be5b101: per-kind counting, window pruning, three regression
+  tests; the rules test dead diagnostic guard fixed in the same
+  commit (14967/14971).
+- **15004 (integration seam, Medium):** handle_reading declared
+  value Union[float, str], so a gateway-parsed numeric string hit a
+  TypeError instead of a sanitized refusal. Fixed in c8cb200: the
+  sanitizer refuses non-numeric values as data; the seam pinned to
+  float; two regression tests added.
+- All other verdicts were clean passes or carried items resolved by
+  the commits above; every job was commented and closed.
+
+**Verification re-measured against the updated tree (2026-12-24):**
+discovery reports **104 tests, 103 green, 1 pre-existing error**
+(the test_soc_event bus-shadowing import, unchanged, core owner's
+lane). Per suite: contracts 12, state 28, conditioning 17, rules 12,
+adaptive 12, dispatch 12, integration 10. The integration harness
+exits 0. The figures recorded above at handoff time (97/96/1)
+described the tree at 681c3ab, before the review-driven regression
+tests; this section supersedes them for the current tree.
