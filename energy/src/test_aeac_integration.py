@@ -35,19 +35,7 @@ PRICE = "grid_price"
 WEATHER = "weather"
 
 
-def require_aeac(submodule):
-    """Import aeac.<submodule> or fail with the missing-contract message."""
-    import importlib
-
-    try:
-        return importlib.import_module("aeac." + submodule)
-    except ImportError as exc:
-        raise AssertionError(
-            "AEAC contract missing: aeac.%s is not implemented yet. "
-            "This failure is expected before aeac-14-integration-"
-            "implementation lands energy/src/aeac/integration/ "
-            "(tests-first)." % submodule
-        ) from exc
+from _aeac_test_support import require_aeac
 
 
 class FakeClock:

@@ -71,6 +71,10 @@ class StateStore:
         self._max_future_skew_seconds = max_future_skew_seconds
         self._readings: Dict[str, TelemetryReading] = {}
         self._watermark: Optional[datetime] = None
+        # Corrected 2026-12-24 (roborev 14949): out-of-order gating is
+        # tracked per kind. The single global watermark let one lagging
+        # feed reject fresh readings of every other kind.
+        self._kind_watermarks: Dict[str, datetime] = {}
 
     def ingest(self, reading: TelemetryReading) -> IngestResult:
         """Sanitize one reading; accept it into the snapshot or reject."""
@@ -78,8 +82,18 @@ class StateStore:
         if reason is not None:
             return IngestResult(False, reason)
         self._readings[reading.kind] = reading
-        if self._watermark is None or reading.timestamp > self._watermark:
-            self._watermark = reading.timestamp
+        # Corrected 2026-12-24 (roborev 14949 findings 1 and 2): the
+        # per-kind watermark is capped at the ingest-time clock, so a
+        # future-dated reading inside the skew tolerance can never
+        # push the gate past the clock and drop subsequent fresh
+        # telemetry. It was global and uncapped before.
+        now = self._clock()
+        capped = min(reading.timestamp, now)
+        kind_watermark = self._kind_watermarks.get(reading.kind)
+        if kind_watermark is None or capped > kind_watermark:
+            self._kind_watermarks[reading.kind] = capped
+            if self._watermark is None or capped > self._watermark:
+                self._watermark = capped
         return IngestResult(True, "accepted")
 
     def _rejection_reason(self, reading: TelemetryReading) -> Optional[str]:
@@ -93,10 +107,8 @@ class StateStore:
             return "stale"
         if -age_seconds > self._max_future_skew_seconds:
             return "future timestamp beyond skew tolerance"
-        if (
-            self._watermark is not None
-            and reading.timestamp < self._watermark
-        ):
+        kind_watermark = self._kind_watermarks.get(reading.kind)
+        if kind_watermark is not None and reading.timestamp < kind_watermark:
             return "out-of-order"
         if not _VALUE_VALID[reading.kind](reading.value):
             return "invalid value"

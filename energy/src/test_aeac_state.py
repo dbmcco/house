@@ -27,18 +27,7 @@ SOC = "battery_soc"
 PRICE = "grid_price"
 
 
-def require_aeac(submodule):
-    """Import aeac.<submodule> or fail with the missing-contract message."""
-    import importlib
-
-    try:
-        return importlib.import_module("aeac." + submodule)
-    except ImportError as exc:
-        raise AssertionError(
-            "AEAC contract missing: aeac.%s is not implemented yet. "
-            "This failure is expected before aeac-04-state-implementation "
-            "lands energy/src/aeac/state/ (tests-first)." % submodule
-        ) from exc
+from _aeac_test_support import require_aeac
 
 
 class FakeClock:
@@ -189,6 +178,55 @@ class AeacWatermarkContract(unittest.TestCase):
         store.ingest(reading(PRICE, 0.38, T0))
         store.ingest(reading(PRICE, 0.10, T0 - timedelta(seconds=1)))
         self.assertEqual(store.snapshot().watermark, T0)
+
+
+class AeacWatermarkRegression(unittest.TestCase):
+    """Regression tests for the two roborev 14949 Medium findings.
+
+    Added 2026-12-24 after the post-gate roborev review of 4f3e495
+    (job 14949): the global uncapped watermark let one skewed or
+    lagging feed poison ingestion for every other reading.
+    """
+
+    def test_skewed_reading_does_not_poison_watermark(self):
+        # roborev 14949 finding 1: a reading accepted within the
+        # future-skew tolerance must not push the watermark past the
+        # clock and reject the next fresh telemetry of its kind.
+        clock = FakeClock(T0)
+        store = make_store(clock)
+        skewed = store.ingest(reading(SOC, 55.0, T0 + timedelta(seconds=30)))
+        self.assertTrue(skewed.accepted, "bounded clock skew is tolerated")
+        clock.advance(1)
+        fresh = store.ingest(reading(SOC, 56.0, T0 + timedelta(seconds=1)))
+        self.assertTrue(
+            fresh.accepted,
+            "a future-dated reading within skew must not advance the "
+            "watermark past the clock and reject fresh telemetry "
+            "(roborev 14949 finding 1)",
+        )
+
+    def test_out_of_order_gating_is_per_kind(self):
+        # roborev 14949 finding 2: a feed stamped a few seconds behind
+        # another kind's must still be accepted; only a reading behind
+        # its own kind's history is regressive.
+        clock = FakeClock(T0)
+        store = make_store(clock)
+        first = store.ingest(reading(SOC, 55.0, T0))
+        self.assertTrue(first.accepted)
+        lagging = store.ingest(reading(PRICE, 0.38, T0 - timedelta(seconds=2)))
+        self.assertTrue(
+            lagging.accepted,
+            "out-of-order gating must compare against the reading's own "
+            "kind history, not the global max watermark "
+            "(roborev 14949 finding 2)",
+        )
+        regressive = store.ingest(
+            reading(PRICE, 0.35, T0 - timedelta(seconds=3))
+        )
+        self.assertFalse(
+            regressive.accepted,
+            "same-kind regressive timestamps are still rejected",
+        )
 
 
 class AeacSnapshotContract(unittest.TestCase):

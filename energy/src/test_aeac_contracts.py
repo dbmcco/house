@@ -30,16 +30,7 @@ if SRC_DIR not in sys.path:
     sys.path.insert(0, SRC_DIR)
 
 
-def require_aeac(submodule):
-    """Import aeac.<submodule> or fail with the missing-contract message."""
-    try:
-        return importlib.import_module("aeac." + submodule)
-    except ImportError as exc:
-        raise AssertionError(
-            "AEAC contract missing: aeac.%s is not implemented yet. "
-            "This failure is expected before the aeac-04/06/08/10/14 "
-            "implementation tasks land (tests-first)." % submodule
-        ) from exc
+from _aeac_test_support import require_aeac
 
 
 def load_proto_bus():

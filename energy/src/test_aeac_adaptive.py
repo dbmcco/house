@@ -31,19 +31,7 @@ PRICE = "grid_price"
 SOC = "battery_soc"
 
 
-def require_aeac(submodule):
-    """Import aeac.<submodule> or fail with the missing-contract message."""
-    import importlib
-
-    try:
-        return importlib.import_module("aeac." + submodule)
-    except ImportError as exc:
-        raise AssertionError(
-            "AEAC contract missing: aeac.%s is not implemented yet. "
-            "This failure is expected before aeac-10-adaptive-"
-            "implementation lands energy/src/aeac/adaptive/ "
-            "(tests-first)." % submodule
-        ) from exc
+from _aeac_test_support import require_aeac
 
 
 class FakeClock:
