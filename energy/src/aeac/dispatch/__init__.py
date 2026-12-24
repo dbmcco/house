@@ -16,7 +16,7 @@ Pinned by energy/src/test_aeac_dispatch.py.
 """
 
 from dataclasses import dataclass
-from datetime import datetime, timedelta
+from datetime import datetime
 from typing import Callable, Dict, FrozenSet, List, Optional, Union
 
 from aeac.contracts import CommandIntent
