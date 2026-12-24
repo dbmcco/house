@@ -20,6 +20,7 @@ and module-local; PERSISTENCE_DIR is declared in aeac.contracts for
 any future local persistence.
 """
 
+from collections.abc import Mapping
 from dataclasses import dataclass
 from datetime import datetime
 from typing import Callable, Dict, Optional
@@ -108,8 +109,14 @@ class TelemetryListener:
 
     @classmethod
     def _field(cls, event, name):
-        """Read one field from a mapping or an attribute object."""
-        if hasattr(event, "get"):
+        """Read one field from a mapping or an attribute object.
+
+        Corrected 2026-12-24 (roborev 15280): dispatch is by Mapping
+        membership, not hasattr(event, "get") — an attribute object
+        carrying an unrelated (or raising) get must not hijack field
+        reads or break the never-raise-on-shape promise.
+        """
+        if isinstance(event, Mapping):
             return event.get(name, cls._MISSING)
         return getattr(event, name, cls._MISSING)
 

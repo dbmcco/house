@@ -280,6 +280,37 @@ class AeacListenerContract(unittest.TestCase):
         self.assertEqual(result.reason, "unknown kind")
 
 
+    def test_listener_routes_object_with_incidental_get_attribute(self):
+        # roborev 15280 Low: dispatch must be isinstance(event, Mapping),
+        # not hasattr(event, "get") — an unrelated get attribute must not
+        # hijack field reads on a valid attribute object.
+        class Widget:
+            def get(self):  # unrelated method, not a mapping protocol
+                return "widget-count"
+
+        event = Widget()
+        event.kind = SOC
+        event.value = 55.0
+        event.timestamp = T0
+        result = self.listener.listen(event)
+        self.assertTrue(result.accepted)
+        self.assertEqual(self.store.snapshot().readings[SOC].value, 55.0)
+
+    def test_listener_never_raises_when_get_attribute_raises(self):
+        # roborev 15280 Low: a get that raises must never propagate out
+        # of listen() — the never-raise-on-shape promise.
+        class BadGet:
+            def get(self, *args):
+                raise RuntimeError("get must not be called")
+
+        event = BadGet()
+        event.kind = SOC
+        event.value = 55.0
+        event.timestamp = T0
+        result = self.listener.listen(event)
+        self.assertTrue(result.accepted)
+        self.assertEqual(self.store.snapshot().readings[SOC].value, 55.0)
+
 class AeacWatermarkRegression(unittest.TestCase):
     """Regression tests for the two roborev 14949 Medium findings.
 
