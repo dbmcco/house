@@ -107,8 +107,13 @@ class AeacHysteresisContract(unittest.TestCase):
         self.assertEqual(level, "high")
 
     def test_exit_crossing_goes_low(self):
-        self.conditioner.update(PRICE, 0.38)
-        level = self.conditioner.update(PRICE, 0.32)
+        # Correction (2026-12-24, caught at aeac-06 implementation): the
+        # band-semantics tests run with dwell_seconds=0.0 — a dwell-gated
+        # conditioner correctly holds a same-instant exit crossing
+        # (see AeacDwellContract), so this test needs its own store.
+        conditioner = make_conditioner(self.clock, dwell_seconds=0.0)
+        conditioner.update(PRICE, 0.38)
+        level = conditioner.update(PRICE, 0.32)
         self.assertEqual(level, "low")
 
     def test_in_band_holds_low(self):
@@ -133,10 +138,17 @@ class AeacHysteresisContract(unittest.TestCase):
             )
 
     def test_soc_reserve_boundary(self):
-        """Below-direction band: breach at entry, clear at exit, hold between."""
-        self.assertEqual(self.conditioner.update(SOC, 30.0), "high")
-        self.assertEqual(self.conditioner.update(SOC, 33.0), "high")  # in band
-        self.assertEqual(self.conditioner.update(SOC, 35.0), "low")
+        """Below-direction band: breach at entry, clear at exit, hold between.
+
+        Correction (2026-12-24, caught at aeac-06 implementation): runs
+        with dwell_seconds=0.0 — the clear-at-exit crossing happens at
+        the same clock instant as the breach, which the dwell gate (60s
+        in setUp) must hold; the band itself is what this test pins.
+        """
+        conditioner = make_conditioner(self.clock, dwell_seconds=0.0)
+        self.assertEqual(conditioner.update(SOC, 30.0), "high")
+        self.assertEqual(conditioner.update(SOC, 33.0), "high")  # in band
+        self.assertEqual(conditioner.update(SOC, 35.0), "low")
 
 
 class AeacDwellContract(unittest.TestCase):
