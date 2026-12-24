@@ -39,7 +39,7 @@ class EnergySimulator:
             # Simulate Solar change - NOW DRIVEN BY CLOUD COVER
             # Max potential power is 5000W, reduced by cloud cover
             max_power = 5000.0
-            potential_power = max_power * (1.0 - self.cloud_bar_cover_multiplier()) # Helper or inline? Let's do inline for simplicity
+            potential_power = max_power * self._get_cloud_multiplier()
             # Actually let me refactor this properly in the write call below
             
             # I will rewrite this with a slightly cleaner logic.
@@ -62,8 +62,7 @@ class EnergySimulator:
 
             # Solar production depends on cloud cover
             power = 5000.0 * (1.0 - self.cloud_cover) * random.uniform(0.8, 1.2)
-            bus.emit(EnergySolarProductionChanged_ChangedEvent( # Wait, I have a typo here in my thought process... 
-                array_id=self.solar_array_id,
+            bus.emit(EnergySolarProductionChangedEvent( array_id=self.solar_array_id,
                 power_watts=power,
                 timestamp=datetime.now()
             ))

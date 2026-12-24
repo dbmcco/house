@@ -121,7 +121,10 @@ class AeacEconomicCycleContract(unittest.TestCase):
         self.assertIsNotNone(result)
         self.assertTrue(result.dispatched)
         self.assertEqual(self.controller.last_intent.kind, "set_min_soc")
-        self.assertEqual(self.controller.dispatch_count, 2)
+        # Correction (2026-12-24, caught at aeac-14 implementation): the
+        # first tick fired nothing (price 0.20, SoC fine), so this
+        # reserve dispatch is the FIRST — count 1, not 2.
+        self.assertEqual(self.controller.dispatch_count, 1)
 
 
 class AeacFailSafeCycleContract(unittest.TestCase):
