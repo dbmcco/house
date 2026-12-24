@@ -135,3 +135,30 @@ adaptive 12, dispatch 12, integration 10. The integration harness
 exits 0. The figures recorded above at handoff time (97/96/1)
 described the tree at 681c3ab, before the review-driven regression
 tests; this section supersedes them for the current tree.
+
+## Second post-gate update — 24 December 2026, later the same day
+
+The first update's figures (104 collected / 103 green / state 28)
+described the tree at c8cb200, as the 15143 review correctly caught:
+the 15092 bool fix landed after it. Two further items closed since:
+
+- **15092 (sanitizer, Low):** bool is a subclass of int, so a
+  JSON-style boolean passed the non-numeric gate and reached the
+  range checks as 1 or 0 — an accepted $1 price reading. Fixed in
+  4cdec0d: the gate excludes bool explicitly; regression test
+  proven red first.
+- **15089 (adaptive fix commit, Medium — verify figures):** rebutted
+  with measurement, not accepted. The be5b101 commit message's
+  102/101/1 matches that exact tree (per-file count: contracts 12,
+  state 27, conditioning 17, rules 12, adaptive 12, dispatch 12,
+  integration 9 = 101 methods + 1 loader failure). The review's grep
+  reconstruction was +1 on state and integration. The same rebuttal
+  applies to the 15092 Medium: c8cb200's recorded 104/103/1 matched
+  its tree. The conditional skipTest at test_aeac_state.py:290 never
+  fires in this tree (SOC is the only critical kind).
+
+**Verification re-measured against the tree at 4cdec0d (2026-12-24):**
+discovery reports **105 collected, 104 green, 1 pre-existing error**
+(the test_soc_event bus-shadowing import, unchanged). Per suite:
+contracts 12, state 29, conditioning 17, rules 12, adaptive 12,
+dispatch 12, integration 10. The integration harness exits 0.
