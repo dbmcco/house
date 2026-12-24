@@ -9,6 +9,7 @@ boundary (Layer 2).
 import os
 from dataclasses import dataclass
 from datetime import datetime
+from typing import Union
 
 # State persistence is module-local: energy/src/aeac/state (pinned by
 # test_aeac_contracts.py; nothing outside this package is written).
@@ -35,9 +36,13 @@ class TelemetryReading:
 
 @dataclass(frozen=True)
 class CommandIntent:
-    """One idempotent configuration intent, auditable by construction."""
+    """One idempotent configuration intent, auditable by construction.
+
+    value is numeric for set_min_soc/set_max_soc and a mode name for
+    set_mode (SAFE_MODE/ECONOMIC_MODE in aeac.rules).
+    """
 
     kind: str
-    value: float
+    value: Union[float, str]
     command_id: str
     reason: str
