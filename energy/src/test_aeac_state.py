@@ -14,6 +14,7 @@ all timestamps explicit; nothing here touches real telemetry.
 import os
 import sys
 import unittest
+from types import SimpleNamespace
 from dataclasses import fields
 from datetime import datetime, timedelta, timezone
 
@@ -204,6 +205,79 @@ class AeacWatermarkContract(unittest.TestCase):
         store.ingest(reading(PRICE, 0.38, T0))
         store.ingest(reading(PRICE, 0.10, T0 - timedelta(seconds=1)))
         self.assertEqual(store.snapshot().watermark, T0)
+
+
+class AeacListenerContract(unittest.TestCase):
+    """Layer 1 event listener: adapt raw telemetry events to the store.
+
+    Added 2026-12-24 under the checker's rework judgment: the task
+    brief names a listener. This pins the bus-agnostic adapter -- the
+    core-bus subscription stays at the composition root because
+    core/bus.py shadows the core/bus/ package -- so the listener
+    accepts any object or mapping with telemetry fields and never
+    imports a bus.
+    """
+
+    def setUp(self):
+        self.clock = FakeClock(T0)
+        self.store = make_store(self.clock, ttl_seconds=300.0)
+        state = require_aeac("state")
+        self.listener = state.TelemetryListener(store=self.store)
+
+    def test_listener_routes_object_event(self):
+        event = SimpleNamespace(
+            kind=SOC, value=55.0, timestamp=T0, source="enphase_iq_gateway"
+        )
+        result = self.listener.listen(event)
+        self.assertTrue(result.accepted)
+        self.assertEqual(
+            self.store.snapshot().readings[SOC].value, 55.0
+        )
+
+    def test_listener_routes_mapping_event(self):
+        result = self.listener.listen(
+            {"kind": PRICE, "value": 0.38, "timestamp": T0}
+        )
+        self.assertTrue(result.accepted)
+        self.assertEqual(self.store.snapshot().watermark, T0)
+
+    def test_listener_defaults_missing_source(self):
+        result = self.listener.listen(
+            {
+                "kind": SOC,
+                "value": 55.0,
+                "timestamp": T0 - timedelta(seconds=10),
+            }
+        )
+        self.assertTrue(result.accepted)
+        self.assertEqual(
+            self.store.snapshot().readings[SOC].source,
+            "enphase_iq_gateway",
+        )
+
+    def test_listener_refuses_malformed_envelope(self):
+        naive = datetime(2026, 6, 21, 12, 0, 0)
+        for bad in (
+            {"value": 55.0, "timestamp": T0},
+            {"kind": SOC, "timestamp": T0},
+            {"kind": SOC, "value": 55.0},
+            {"kind": SOC, "value": 55.0, "timestamp": "now"},
+            {"kind": SOC, "value": 55.0, "timestamp": naive},
+        ):
+            result = self.listener.listen(bad)
+            self.assertFalse(
+                result.accepted,
+                "malformed envelopes must be refused, never raised",
+            )
+            self.assertEqual(result.reason, "malformed event")
+        self.assertIsNone(self.store.snapshot().watermark)
+
+    def test_listener_delegates_rejection_to_sanitizer(self):
+        result = self.listener.listen(
+            {"kind": "weather", "value": 0.5, "timestamp": T0}
+        )
+        self.assertFalse(result.accepted)
+        self.assertEqual(result.reason, "unknown kind")
 
 
 class AeacWatermarkRegression(unittest.TestCase):
