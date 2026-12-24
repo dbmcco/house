@@ -132,6 +132,19 @@ class AeacSanitizationContract(unittest.TestCase):
         )
         self.assertEqual(result.reason, "invalid value")
 
+    def test_bool_value_rejected_safely(self):
+        # Added 2026-12-24 (roborev 15092, Low): bool is a subclass of
+        # int, so a JSON-style boolean passed the isinstance gate and
+        # reached the range checks as 1 or 0 -- a $1 price reading from
+        # a gateway decoding a numeric field as true/false.
+        result = self.store.ingest(reading(PRICE, True, T0))
+        self.assertFalse(
+            result.accepted,
+            "a boolean value must be rejected as invalid, not "
+            "accepted as 1 (roborev 15092)",
+        )
+        self.assertEqual(result.reason, "invalid value")
+
     def test_future_skew_rejected(self):
         result = self.store.ingest(
             reading(SOC, 55.0, T0 + timedelta(seconds=61))

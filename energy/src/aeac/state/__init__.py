@@ -113,7 +113,12 @@ class StateStore:
         # Corrected 2026-12-24 (roborev 15004): refuse non-numeric
         # values as data before the range checks, so a malformed
         # value can never raise TypeError inside the sanitizer.
-        if not isinstance(reading.value, (int, float)):
+        # Corrected 2026-12-24 (roborev 15092): bool is a subclass of
+        # int, so a JSON-style boolean passed the isinstance gate and
+        # reached the range checks as 1 or 0; exclude it explicitly.
+        if not isinstance(reading.value, (int, float)) or isinstance(
+            reading.value, bool
+        ):
             return "invalid value"
         if not _VALUE_VALID[reading.kind](reading.value):
             return "invalid value"
