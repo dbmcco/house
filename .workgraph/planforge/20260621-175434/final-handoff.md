@@ -154,7 +154,7 @@ the 15092 bool fix landed after it. Two further items closed since:
   integration 9 = 101 methods + 1 loader failure). The review's grep
   reconstruction was +1 on state and integration. The same rebuttal
   applies to the 15092 Medium: c8cb200's recorded 104/103/1 matched
-  its tree. The conditional skipTest at test_aeac_state.py:290 never
+  its tree. The conditional skipTest at test_aeac_state.py:377 never (corrected 2026-12-24, roborev 15222: earlier drafts of this record cited line 290)
   fires in this tree (SOC is the only critical kind).
 
 **Verification re-measured against the tree at 4cdec0d (2026-12-24):**
