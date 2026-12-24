@@ -1,0 +1,122 @@
+"""AEAC state layer: sanitizer, watermark, and module-local snapshot.
+
+Implements Layers 1 and 2 of the design spec: telemetry sanitization
+(stale/regressive/malformed rejection with reasons), a timestamp
+watermark that only advances on accepted readings, and a coherent
+snapshot with an explicit fail-safe flag set whenever a critical
+source is stale or missing (the Preserve Reserve protocol, spec §4).
+
+Pinned by energy/src/test_aeac_state.py.  The bus-facing listener is
+deliberately NOT wired here: core/bus.py (an older prototype) shadows
+the core/bus/ package, so any 'from core.bus.proto_bus import ...'
+inside aeac would fail at import time.  ingest() is the bus-agnostic
+seam; the composition root (integration) injects the bus.  All state
+is in-memory and module-local; PERSISTENCE_DIR is declared in
+aeac.contracts for any future local persistence.
+"""
+
+from dataclasses import dataclass
+from datetime import datetime
+from typing import Callable, Dict, Optional
+
+from aeac.contracts import TelemetryReading
+
+# V1 telemetry vocabulary (design spec §2: solar, battery SoC proxy,
+# grid price — exactly the IQ Gateway feeds in scope).
+KNOWN_KINDS = frozenset(
+    {"solar_production", "battery_soc", "grid_price"}
+)
+
+# Sources whose staleness forces the fail-safe state (spec §4: halt
+# discharge, protect reserve and grid stability).
+CRITICAL_KINDS = frozenset({"battery_soc", "grid_price"})
+
+# Per-kind value validity (physical bounds).
+_VALUE_VALID = {
+    "solar_production": lambda value: value >= 0,
+    "battery_soc": lambda value: 0 <= value <= 100,
+    "grid_price": lambda value: value >= 0,
+}
+
+
+@dataclass(frozen=True)
+class IngestResult:
+    """Audit trail of one ingest decision: accepted, and why or why not."""
+
+    accepted: bool
+    reason: str
+
+
+@dataclass(frozen=True)
+class StateSnapshot:
+    """Coherent module-local snapshot at one clock reading."""
+
+    readings: Dict[str, TelemetryReading]
+    watermark: Optional[datetime]
+    fail_safe: bool
+    as_of: datetime
+
+
+class StateStore:
+    """Sanitizing store: Layer 1 rejection rules plus Layer 2 snapshot."""
+
+    def __init__(
+        self,
+        clock: Callable[[], datetime],
+        ttl_seconds: float,
+        max_future_skew_seconds: float = 60.0,
+    ):
+        self._clock = clock
+        self._ttl_seconds = ttl_seconds
+        self._max_future_skew_seconds = max_future_skew_seconds
+        self._readings: Dict[str, TelemetryReading] = {}
+        self._watermark: Optional[datetime] = None
+
+    def ingest(self, reading: TelemetryReading) -> IngestResult:
+        """Sanitize one reading; accept it into the snapshot or reject."""
+        reason = self._rejection_reason(reading)
+        if reason is not None:
+            return IngestResult(False, reason)
+        self._readings[reading.kind] = reading
+        if self._watermark is None or reading.timestamp > self._watermark:
+            self._watermark = reading.timestamp
+        return IngestResult(True, "accepted")
+
+    def _rejection_reason(self, reading: TelemetryReading) -> Optional[str]:
+        if reading.kind not in KNOWN_KINDS:
+            return "unknown kind"
+        if not reading.source:
+            return "missing source"
+        now = self._clock()
+        age_seconds = (now - reading.timestamp).total_seconds()
+        if age_seconds > self._ttl_seconds:
+            return "stale"
+        if -age_seconds > self._max_future_skew_seconds:
+            return "future timestamp beyond skew tolerance"
+        if (
+            self._watermark is not None
+            and reading.timestamp < self._watermark
+        ):
+            return "out-of-order"
+        if not _VALUE_VALID[reading.kind](reading.value):
+            return "invalid value"
+        return None
+
+    def snapshot(self) -> StateSnapshot:
+        """Build the coherent snapshot; fail-safe if a critical is stale."""
+        now = self._clock()
+        fail_safe = False
+        for kind in CRITICAL_KINDS:
+            latest = self._readings.get(kind)
+            if latest is None:
+                fail_safe = True
+                break
+            if (now - latest.timestamp).total_seconds() > self._ttl_seconds:
+                fail_safe = True
+                break
+        return StateSnapshot(
+            readings=dict(self._readings),
+            watermark=self._watermark,
+            fail_safe=fail_safe,
+            as_of=now,
+        )
